@@ -196,7 +196,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'serenity',
     panelText:
       'El estrés mantenido y el mal descanso aceleran el envejecimiento y afectan a tu energía, tu humor y tu salud. En SERENITY analizamos tu cortisol y tu ritmo de sueño, y combinamos apoyo médico y psicológico para que vuelvas a dormir bien y gestionar el estrés con más calma.',
-    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077158/Peaceful_Sleep_in_Warm_Bedroom_rq3tqj.png',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077813/Serene_Moonlit_Bedroom_Rest_x2onvc.png',
   },
   {
     id: 'shape',
