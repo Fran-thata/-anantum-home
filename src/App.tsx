@@ -19,6 +19,12 @@ import {
   MapPinned,
   Video,
   HeartPulse,
+  Brain,
+  SquareActivity,
+  MoonStar,
+  TrendingUp,
+  Dna,
+  ArrowUpRight,
 } from 'lucide-react';
 import {
   ANANTUM_IMAGES,
@@ -54,6 +60,7 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // FAQ state: todas cerradas al cargar; se abren una a una o todas con el botón
+  const [activeModuleId, setActiveModuleId] = useState<string>('focus');
   const [openFaqIds, setOpenFaqIds] = useState<string[]>([]);
 
   // Inline contact form state
@@ -487,60 +494,101 @@ export default function App() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 mt-12">
-              {LONGEVITY_MODULES.map((mod) => (
-                <article
-                  key={mod.id}
-                  onClick={() =>
-                    setActiveDetail({
-                      kicker: mod.programTag,
-                      title: mod.title,
-                      description: mod.description,
-                      extra: mod.details,
-                      bullets: mod.focusPoints,
-                      interestPreset: 'Programas y módulos',
-                    })
-                  }
-                  className="group bg-white rounded-2xl p-6 border border-[#EEE5D7] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C9AB72] hover:shadow-md cursor-pointer"
-                >
-                  <div>
-                    <div className="text-[#C9AB72] mb-5">
-                      <ModuleLineIcon type={mod.iconType} className="w-10 h-10" />
-                    </div>
-                    <p className="text-xs font-semibold text-[#8C7444] tracking-wide">
-                      {mod.programTag}
-                    </p>
-                    <h3 className="font-display text-base font-semibold text-[#2D2D2D] leading-snug mt-1.5">
-                      {mod.title}
-                    </h3>
-                    <p className="text-sm text-[#6B5C4E] leading-relaxed mt-2.5">
-                      {mod.description}
-                    </p>
+            {(() => {
+              const icons = {
+                focus: Brain,
+                reset: SquareActivity,
+                serenity: MoonStar,
+                shape: TrendingUp,
+                prevent: Dna,
+              } as const;
+              const idx = Math.max(
+                0,
+                LONGEVITY_MODULES.findIndex((m) => m.id === activeModuleId),
+              );
+              const mod = LONGEVITY_MODULES[idx];
+              const shortName = mod.programTag.replace(/^Programa\s+/i, '');
+              const openDetail = () =>
+                setActiveDetail({
+                  kicker: mod.programTag,
+                  title: mod.title,
+                  description: mod.description,
+                  extra: mod.details,
+                  bullets: mod.focusPoints,
+                  interestPreset: 'Programas y módulos',
+                });
+              return (
+                <div className="mt-10">
+                  <div
+                    role="tablist"
+                    aria-label="Módulos de longevidad"
+                    className="grid grid-cols-5 border-b border-[#D4C4B0]"
+                  >
+                    {LONGEVITY_MODULES.map((m) => {
+                      const Icon = icons[m.iconType];
+                      const active = m.id === mod.id;
+                      return (
+                        <button
+                          key={m.id}
+                          type="button"
+                          role="tab"
+                          aria-selected={active}
+                          onClick={() => setActiveModuleId(m.id)}
+                          className={`relative flex flex-col items-center gap-2 pt-2 pb-3.5 cursor-pointer transition-colors ${
+                            active ? 'text-[#8C7444]' : 'text-[#8D8D8D] hover:text-[#2D2D2D]'
+                          }`}
+                        >
+                          <Icon className="w-6 h-6" strokeWidth={1.5} />
+                          <span className={`text-[11px] sm:text-[13px] tracking-[0.06em] uppercase ${active ? 'font-semibold' : 'font-medium'}`}>
+                            {m.programTag.replace(/^Programa\s+/i, '')}
+                          </span>
+                          <span
+                            className={`absolute left-0 right-0 -bottom-px h-[2px] transition-colors ${
+                              active ? 'bg-[#C9AB72]' : 'bg-transparent'
+                            }`}
+                          />
+                        </button>
+                      );
+                    })}
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-[#F7F0EB]">
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        setActiveDetail({
-                          kicker: mod.programTag,
-                          title: mod.title,
-                          description: mod.description,
-                          extra: mod.details,
-                          bullets: mod.focusPoints,
-                          interestPreset: 'Programas y módulos',
-                        });
-                      }}
-                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8C7444] group-hover:text-[#2D2D2D] transition-colors cursor-pointer"
-                    >
-                      <span>{mod.linkLabel}</span>
-                      <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
-                    </button>
+                  <div
+                    key={mod.id}
+                    role="tabpanel"
+                    className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center mt-7 animate-[fadeIn_0.35s_ease]"
+                  >
+                    <div className="overflow-hidden rounded-lg bg-[#EEE5D7]">
+                      <SafeImage
+                        src={mod.image || ANANTUM_IMAGES.heroClinic}
+                        alt={`${mod.title} — ${mod.programTag} en ANANTUM Clinics, Alicante`}
+                        className="w-full aspect-[4/3] object-cover"
+                      />
+                    </div>
+                    <div>
+                      <p className="text-xs font-medium tracking-[0.1em] uppercase text-[#8C7444]">
+                        {String(idx + 1).padStart(2, '0')} — {mod.programTag}
+                      </p>
+                      <h3 className="font-display text-[clamp(1.6rem,2.6vw,2.1rem)] font-semibold text-[#2D2D2D] tracking-tight leading-tight mt-3">
+                        {mod.title}
+                      </h3>
+                      <p className="text-[16px] text-[#6B5C4E] leading-[1.65] mt-3">
+                        {mod.description}
+                      </p>
+                      <div className="mt-6 pt-6 border-t border-[#D4C4B0]">
+                        <button
+                          type="button"
+                          onClick={openDetail}
+                          className="inline-flex items-center gap-2 text-[16px] font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer group/link"
+                        >
+                          Descubrir {shortName}
+                          <ArrowUpRight className="w-4 h-4 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
+                        </button>
+                      </div>
+                    </div>
                   </div>
-                </article>
-              ))}
-            </div>
+                </div>
+              );
+            })()}
           </div>
         </section>
 

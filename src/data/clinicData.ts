@@ -20,6 +20,7 @@ export interface LongevityModule {
   details: string;
   focusPoints: string[];
   iconType: 'focus' | 'reset' | 'serenity' | 'shape' | 'prevent';
+  image?: string;
 }
 
 export interface LongevityTreatment {
@@ -156,6 +157,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Seguimiento de energía cognitiva a lo largo del día',
     ],
     iconType: 'focus',
+    image: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
   },
   {
     id: 'reset',
@@ -171,6 +173,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Mejora de la absorción de nutrientes y bienestar diario',
     ],
     iconType: 'reset',
+    image: '/src/assets/images/anantum_hyperbaric_wellness_1796045460316.jpg',
   },
   {
     id: 'serenity',
@@ -186,6 +189,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Protocolos prácticos para higiene y arquitectura del sueño',
     ],
     iconType: 'serenity',
+    image: '/src/assets/images/anantum_therapy_nad_1796045459191.jpg',
   },
   {
     id: 'shape',
@@ -201,6 +205,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Protección de masa muscular y vitalidad a largo plazo',
     ],
     iconType: 'shape',
+    image: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
   },
   {
     id: 'prevent',
@@ -216,6 +221,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Estrategia anticipatoria antes de que aparezcan síntomas',
     ],
     iconType: 'prevent',
+    image: '/src/assets/images/anantum_doctor_erika_1796045451065.jpg',
   },
 ];
 
