@@ -237,7 +237,7 @@ export default function App() {
         {/* =====================================================================
             HERO SECTION — Vídeo de fondo de la clínica + capa oscura para leer el texto
         ===================================================================== */}
-        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-28 lg:pb-44 overflow-hidden bg-[#2D2D2D]">
+        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-24 lg:pb-36 overflow-hidden bg-[#2D2D2D]">
           <div className="absolute inset-0">
             <video
               className="w-full h-full object-cover object-center"
@@ -301,7 +301,7 @@ export default function App() {
         ===================================================================== */}
         <section className="relative z-20">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 -mt-20 lg:-mt-32">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-5 -mt-16 lg:-mt-24">
               {HERO_PILLARS.map((pillar, idx) => (
                 <button
                   key={pillar.id}
@@ -311,18 +311,18 @@ export default function App() {
                     if (pillar.action === 'open-cases') setCasesOpen(true);
                     if (pillar.action === 'open-biotest') setBioTestOpen(true);
                   }}
-                  className="flex items-start gap-4 p-6 lg:p-7 text-left group cursor-pointer bg-[#FFF9F3] border border-[#EEE5D7] rounded-2xl shadow-[0_18px_40px_-20px_rgba(45,45,45,0.35)] hover:-translate-y-0.5 hover:shadow-[0_22px_44px_-18px_rgba(45,45,45,0.4)] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9AB72]"
+                  className="flex items-start gap-3.5 p-5 lg:p-5 text-left group cursor-pointer bg-[#FFF9F3] border border-[#EEE5D7] rounded-2xl shadow-[0_18px_40px_-20px_rgba(45,45,45,0.35)] hover:-translate-y-0.5 hover:shadow-[0_22px_44px_-18px_rgba(45,45,45,0.4)] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9AB72]"
                 >
-                  <div className="w-12 h-12 rounded-full bg-[#F7F0EB] border border-[#C9AB72]/40 flex items-center justify-center text-[#8C7444] shrink-0 group-hover:bg-[#C9AB72] group-hover:text-white transition-colors">
+                  <div className="w-10 h-10 rounded-full bg-[#F7F0EB] border border-[#C9AB72]/40 flex items-center justify-center text-[#8C7444] shrink-0 group-hover:bg-[#C9AB72] group-hover:text-white transition-colors">
                     {idx === 0 && <Award className="w-5 h-5" />}
                     {idx === 1 && <Activity className="w-5 h-5" />}
                     {idx === 2 && <Sparkles className="w-5 h-5" />}
                   </div>
                   <div>
-                    <p className="text-base font-semibold text-[#2D2D2D] group-hover:text-[#8C7444] transition-colors">
+                    <p className="text-[15px] font-semibold text-[#2D2D2D] leading-snug group-hover:text-[#8C7444] transition-colors">
                       {pillar.label}
                     </p>
-                    <p className="text-sm text-[#6B5C4E] mt-1 leading-relaxed">{pillar.sublabel}</p>
+                    <p className="text-[13px] text-[#6B5C4E] mt-1 leading-relaxed">{pillar.sublabel}</p>
                   </div>
                 </button>
               ))}
