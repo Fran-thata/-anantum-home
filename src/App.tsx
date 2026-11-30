@@ -338,21 +338,12 @@ export default function App() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               {/* Left: Staggered Portrait of Cristina Sánchez + Clinic Consultation Suite */}
               <div className="lg:col-span-5">
-                <div className="grid grid-cols-12 gap-4 items-start">
-                  <div className="col-span-7 rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
-                    <SafeImage
-                      src={ANANTUM_IMAGES.cristina}
-                      alt="Cristina Sánchez en ANANTUM Clinics"
-                      className="w-full aspect-[3/4] object-cover object-top"
-                    />
-                  </div>
-                  <div className="col-span-5 rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB] mt-12 sm:mt-16">
-                    <SafeImage
-                      src={ANANTUM_IMAGES.consultationSuite}
-                      alt="Sala de consulta médica de longevidad en ANANTUM Clinics"
-                      className="w-full aspect-[3/4.3] object-cover object-center"
-                    />
-                  </div>
+                <div className="rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
+                  <SafeImage
+                    src="https://res.cloudinary.com/ddpujsrsg/image/upload/v1796068501/Gemini_Generated_Image_b2hfpdb2hfpdb2hf_h9w9q4.jpg"
+                    alt="ANANTUM Clinics, clínica de longevidad en Alicante"
+                    className="w-full aspect-[4/5] object-cover object-center"
+                  />
                 </div>
               </div>
 
