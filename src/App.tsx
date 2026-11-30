@@ -18,6 +18,7 @@ import {
   Building2,
   MapPinned,
   Video,
+  HeartPulse,
 } from 'lucide-react';
 import {
   ANANTUM_IMAGES,
@@ -400,59 +401,73 @@ export default function App() {
         <section id="programas" className="py-20 lg:py-28 bg-[#F7F0EB]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
-              <p className="text-sm font-medium text-[#8C7444]">Programas</p>
+              <p className="text-xs font-medium tracking-[0.14em] uppercase text-[#8C7444]">Programas</p>
               <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Programas de longevidad
               </h2>
-              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3.5">
-                Planes completos de 3, 6 y 12 meses con médico, analíticas y Care Manager.
+              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3">
+                Un enfoque médico personalizado para vivir más y mejor.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-7 mt-12">
-              {LONGEVITY_PROGRAMS.map((program) => (
-                <article
-                  key={program.id}
-                  className="bg-white rounded-2xl p-8 sm:p-9 border border-[#EEE5D7] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C9AB72] hover:shadow-md"
-                >
-                  <div>
-                    <p className="text-xs font-medium text-[#8C7444]">{program.duration}</p>
-                    <h3 className="font-display text-2xl font-semibold text-[#2D2D2D] tracking-tight mt-2">
-                      {program.title}
-                    </h3>
-                    <p className="text-[15px] text-[#6B5C4E] leading-[1.7] mt-4">
-                      {program.description}
-                    </p>
-
-                    <div className="mt-6 pt-6 border-t border-[#EEE5D7] space-y-2.5">
-                      {program.includes.map((point) => (
-                        <div key={point} className="flex items-start gap-2.5 text-sm text-[#3A3A36]">
-                          <Check className="w-4 h-4 text-[#C9AB72] shrink-0 mt-0.5" />
-                          <span>{point}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div className="mt-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12 mt-12">
+              {LONGEVITY_PROGRAMS.map((program, index) => {
+                const openDetail = () =>
+                  setActiveDetail({
+                    kicker: program.duration,
+                    title: program.title,
+                    description: program.description,
+                    bullets: program.includes,
+                    interestPreset: 'Programas y módulos',
+                  });
+                return (
+                  <article key={program.id} className="group flex flex-col">
                     <button
                       type="button"
-                      onClick={() =>
-                        setActiveDetail({
-                          kicker: program.duration,
-                          title: program.title,
-                          description: program.description,
-                          bullets: program.includes,
-                          interestPreset: 'Programas y módulos',
-                        })
-                      }
-                      className="px-6 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
+                      onClick={openDetail}
+                      className="block overflow-hidden rounded-lg bg-[#EEE5D7] cursor-pointer"
+                      aria-label={`Ver ${program.title}`}
                     >
-                      {program.ctaLabel}
+                      <SafeImage
+                        src={program.image}
+                        alt={`Programa ${program.title} en ANANTUM Clinics, Alicante`}
+                        className="w-full aspect-[16/9] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                      />
                     </button>
-                  </div>
-                </article>
-              ))}
+
+                    <p className="text-xs font-medium tracking-[0.1em] uppercase text-[#8C7444] mt-5">
+                      {String(index + 1).padStart(2, '0')} / {program.duration}
+                    </p>
+                    <h3 className="font-display text-[1.6rem] font-semibold text-[#2D2D2D] tracking-tight mt-2">
+                      {program.title}
+                    </h3>
+                    <p className="text-[15px] text-[#3A3A36] leading-[1.65] mt-2.5">
+                      {program.shortDescription}
+                    </p>
+
+                    <div className="mt-auto">
+                      <div className="mt-6 pt-5 border-t border-[#D4C4B0] flex items-center gap-3">
+                        {program.statValue ? (
+                          <span className="font-serif text-2xl font-semibold text-[#8C7444] leading-none">
+                            {program.statValue}
+                          </span>
+                        ) : (
+                          <HeartPulse className="w-7 h-7 text-[#8C7444]" strokeWidth={1.5} />
+                        )}
+                        <span className="text-sm text-[#2D2D2D]">{program.statLabel}</span>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={openDetail}
+                        className="mt-5 inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer group/link"
+                      >
+                        Descubrir programa
+                        <ArrowRight className="w-4 h-4 transition-transform group-hover/link:translate-x-1" />
+                      </button>
+                    </div>
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>

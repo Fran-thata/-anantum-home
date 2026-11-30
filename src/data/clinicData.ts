@@ -5,6 +5,10 @@ export interface LongevityProgram {
   ctaLabel: string;
   duration: string;
   includes: string[];
+  shortDescription: string;
+  image: string;
+  statValue?: string;
+  statLabel: string;
 }
 
 export interface LongevityModule {
@@ -106,12 +110,17 @@ export const LONGEVITY_PROGRAMS: LongevityProgram[] = [
     description:
       'Programa de rejuvenecimiento biológico de 6 meses, con analítica de más de 80 biomarcadores y genómica, para reducir tu edad biológica.',
     ctaLabel: 'Ver Soberanía Biológica',
-    duration: '6 meses de seguimiento médico',
+    duration: '6 meses',
     includes: [
       'Analítica avanzada de más de 80 biomarcadores y estudio genómico',
       'Evaluación y seguimiento continuo con el equipo médico y Care Manager',
       'Comparativa de evolución biológica antes y después del programa',
     ],
+    shortDescription:
+      'Conoce tu edad biológica y trabaja sobre los factores que influyen en tu envejecimiento.',
+    image: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
+    statValue: '+80',
+    statLabel: 'Biomarcadores y estudio genómico',
   },
   {
     id: 'optimizacion-a-medida',
@@ -119,12 +128,16 @@ export const LONGEVITY_PROGRAMS: LongevityProgram[] = [
     description:
       'El plan principal de ANANTUM: partimos de tus síntomas, tus analíticas y tu contexto para diseñar un abordaje médico personalizado, sin protocolos cerrados.',
     ctaLabel: 'Ver plan a medida',
-    duration: 'Planes de 3, 6 y 12 meses',
+    duration: '3, 6 y 12 meses',
     includes: [
       'Diseño médico individualizado según tus objetivos y analíticas previas',
       'Integración de nutrición, psicología, preparación física y módulos específicos',
       'Acompañamiento cercano de tu Care Manager durante todo el recorrido',
     ],
+    shortDescription:
+      'Un programa médico adaptado a tus necesidades, tu salud y tus objetivos personales.',
+    image: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
+    statLabel: 'Seguimiento médico y Care Manager',
   },
 ];
 
