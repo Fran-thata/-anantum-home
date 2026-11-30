@@ -271,7 +271,7 @@ export default function App() {
                 tu medida, con seguimiento continuo.
               </p>
 
-              <p className="text-sm sm:text-[15px] text-[#D4C4B0] leading-[1.7] mt-4">
+              <p className="text-base sm:text-[17px] text-[#F7F0EB] leading-[1.7] mt-4">
                 La longevidad no es solo vivir más años: es aumentar tu esperanza de vida saludable,
                 el tiempo que vives con autonomía, vitalidad y buenas facultades físicas y mentales.
               </p>
