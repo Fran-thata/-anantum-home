@@ -555,16 +555,16 @@ export default function App() {
                   <div
                     key={mod.id}
                     role="tabpanel"
-                    className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center mt-7 animate-[fadeIn_0.35s_ease]"
+                    className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-stretch mt-7 animate-[fadeIn_0.35s_ease]"
                   >
-                    <div className="overflow-hidden rounded-lg bg-[#EEE5D7]">
+                    <div className="overflow-hidden rounded-lg bg-[#EEE5D7] md:h-full">
                       <SafeImage
                         src={mod.image || ANANTUM_IMAGES.heroClinic}
                         alt={`${mod.title} — ${mod.programTag} en ANANTUM Clinics, Alicante`}
-                        className="w-full aspect-[4/3] object-cover"
+                        className="w-full aspect-[4/3] md:aspect-auto md:h-full md:min-h-[460px] object-cover"
                       />
                     </div>
-                    <div>
+                    <div className="md:py-4 flex flex-col justify-center">
                       <p className="text-xs font-medium tracking-[0.1em] uppercase text-[#8C7444]">
                         {String(idx + 1).padStart(2, '0')} — {mod.programTag}
                       </p>
@@ -574,6 +574,19 @@ export default function App() {
                       <p className="text-[16px] text-[#6B5C4E] leading-[1.65] mt-3">
                         {mod.description}
                       </p>
+                      {mod.panelText && (
+                        <p className="text-[15px] text-[#3A3A36] leading-[1.7] mt-4">
+                          {mod.panelText}
+                        </p>
+                      )}
+                      <ul className="mt-5 space-y-2.5">
+                        {mod.focusPoints.map((point) => (
+                          <li key={point} className="flex items-start gap-2.5 text-[14.5px] text-[#3A3A36]">
+                            <Check className="w-4 h-4 text-[#C9AB72] shrink-0 mt-[3px]" />
+                            <span>{point}</span>
+                          </li>
+                        ))}
+                      </ul>
                       <div className="mt-6 pt-6 border-t border-[#D4C4B0]">
                         <button
                           type="button"

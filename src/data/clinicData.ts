@@ -21,6 +21,7 @@ export interface LongevityModule {
   focusPoints: string[];
   iconType: 'focus' | 'reset' | 'serenity' | 'shape' | 'prevent';
   image?: string;
+  panelText?: string;
 }
 
 export interface LongevityTreatment {
@@ -157,6 +158,8 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Seguimiento de energía cognitiva a lo largo del día',
     ],
     iconType: 'focus',
+    panelText:
+      'Si te cuesta concentrarte, olvidas cosas o sientes la mente lenta y cansada, no tienes por qué asumirlo como algo normal de la edad. En FOCUS buscamos qué hay detrás (inflamación, déficits de micronutrientes, alteraciones metabólicas o falta de descanso) para que recuperes la claridad mental y la energía durante el día.',
     image: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
   },
   {
@@ -173,6 +176,8 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Mejora de la absorción de nutrientes y bienestar diario',
     ],
     iconType: 'reset',
+    panelText:
+      'Hinchazón, digestiones pesadas, cansancio o inflamación que no se va suelen tener su origen en el intestino. En RESET estudiamos tu microbiota y tu digestión para reequilibrarla, reforzar la barrera intestinal y reducir la inflamación que afecta a todo tu organismo.',
     image: '/src/assets/images/anantum_hyperbaric_wellness_1796045460316.jpg',
   },
   {
@@ -189,6 +194,8 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Protocolos prácticos para higiene y arquitectura del sueño',
     ],
     iconType: 'serenity',
+    panelText:
+      'El estrés mantenido y el mal descanso aceleran el envejecimiento y afectan a tu energía, tu humor y tu salud. En SERENITY analizamos tu cortisol y tu ritmo de sueño, y combinamos apoyo médico y psicológico para que vuelvas a dormir bien y gestionar el estrés con más calma.',
     image: '/src/assets/images/anantum_therapy_nad_1796045459191.jpg',
   },
   {
@@ -205,6 +212,8 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Protección de masa muscular y vitalidad a largo plazo',
     ],
     iconType: 'shape',
+    panelText:
+      'Si acumulas grasa en el abdomen aunque cuides lo que comes, puede haber una resistencia a la insulina detrás. En SHAPE medimos tus marcadores metabólicos y diseñamos nutrición y ejercicio a tu medida para mejorar tu composición corporal sin perder músculo, con resultados que se pueden medir.',
     image: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
   },
   {
@@ -221,6 +230,8 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
       'Estrategia anticipatoria antes de que aparezcan síntomas',
     ],
     iconType: 'prevent',
+    panelText:
+      'La mejor medicina es la que se adelanta. En PREVENT analizamos tus biomarcadores, tu genética y tu epigenética para detectar a tiempo qué factores están acelerando tu envejecimiento y actuar sobre ellos antes de que aparezcan los síntomas.',
     image: '/src/assets/images/anantum_doctor_erika_1796045451065.jpg',
   },
 ];
