@@ -555,13 +555,13 @@ export default function App() {
                   <div
                     key={mod.id}
                     role="tabpanel"
-                    className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-stretch mt-7 animate-[fadeIn_0.35s_ease]"
+                    className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center mt-7 animate-[fadeIn_0.35s_ease]"
                   >
-                    <div className="overflow-hidden rounded-lg bg-[#EEE5D7] md:h-full">
+                    <div className="overflow-hidden rounded-lg bg-[#EEE5D7]">
                       <SafeImage
                         src={mod.image || ANANTUM_IMAGES.heroClinic}
                         alt={`${mod.title} — ${mod.programTag} en ANANTUM Clinics, Alicante`}
-                        className="w-full aspect-[4/3] md:aspect-auto md:h-full md:min-h-[460px] object-cover"
+                        className="w-full aspect-[9/8] object-cover"
                       />
                     </div>
                     <div className="md:py-4 flex flex-col justify-center">
