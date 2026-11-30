@@ -1184,23 +1184,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* =====================================================================
-            PRE-FOOTER GOLDEN CTA BAND (Signature Dentia Satin Gold Band)
-        ===================================================================== */}
-        <section className="bg-gradient-to-r from-[#C9AB72] via-[#C9AB72] to-[#8C7444] py-12 lg:py-14">
-          <div className="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-            <h2 className="font-serif text-2xl sm:text-[26px] font-semibold text-white tracking-tight text-center sm:text-left">
-              Empieza hoy a sumar años de vida con salud
-            </h2>
-            <button
-              type="button"
-              onClick={() => openBooking('Valoración inicial')}
-              className="px-6 py-3 rounded-md border border-white/70 text-white hover:bg-white hover:text-[#2D2D2D] text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
-            >
-              Reservar valoración inicial
-            </button>
-          </div>
-        </section>
       </main>
 
       {/* =====================================================================
