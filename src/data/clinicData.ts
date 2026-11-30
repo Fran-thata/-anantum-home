@@ -1,0 +1,467 @@
+export interface LongevityProgram {
+  id: string;
+  title: string;
+  description: string;
+  ctaLabel: string;
+  duration: string;
+  includes: string[];
+}
+
+export interface LongevityModule {
+  id: string;
+  programTag: string;
+  title: string;
+  description: string;
+  linkLabel: string;
+  details: string;
+  focusPoints: string[];
+  iconType: 'focus' | 'reset' | 'serenity' | 'shape' | 'prevent';
+}
+
+export interface LongevityTreatment {
+  id: string;
+  title: string;
+  description: string;
+  linkLabel: string;
+  details: string;
+  highlights: string[];
+  iconType: 'bioage' | 'epigenetic' | 'nad' | 'hyperbaric';
+  opensBioTest?: boolean;
+}
+
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  summary: string;
+  image?: string;
+  initials: string;
+  bio: string;
+  specialties: string[];
+}
+
+export interface PatientReview {
+  id: string;
+  quote: string;
+  author: string;
+  city: string;
+  avatar: string;
+}
+
+export interface BiomarkerCase {
+  id: string;
+  patientLabel: string;
+  program: string;
+  duration: string;
+  metrics: {
+    label: string;
+    before: string;
+    after: string;
+  }[];
+}
+
+export interface FaqItem {
+  id: string;
+  question: string;
+  paragraphs: string[];
+}
+
+export const ANANTUM_IMAGES = {
+  heroClinic: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
+  cristina: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
+  drVictor: '/src/assets/images/anantum_doctor_victor_1796045455440.jpg',
+  draErika: '/src/assets/images/anantum_doctor_erika_1796045451065.jpg',
+  therapyNad: '/src/assets/images/anantum_therapy_nad_1796045459191.jpg',
+  consultationSuite: '/src/assets/images/anantum_hyperbaric_wellness_1796045460316.jpg',
+  avatar1: '/src/assets/images/avatar_bryan_1796038235694.jpg',
+  avatar2: '/src/assets/images/avatar_michael_1796038235565.jpg',
+  avatar3: '/src/assets/images/avatar_robert_1796038236096.jpg',
+};
+
+export const HERO_PILLARS = [
+  {
+    id: 'experience',
+    label: '25 años en el sector salud',
+    sublabel: 'Experiencia clínica en medicina integrativa y preventiva',
+    action: 'scroll-about' as const,
+  },
+  {
+    id: 'biomarkers',
+    label: 'Resultados medibles con tus biomarcadores',
+    sublabel: 'Analíticas metabólicas, hormonales, inflamatorias y nutricionales',
+    action: 'open-cases' as const,
+  },
+  {
+    id: 'biotest',
+    label: 'Test de edad biológica gratis para empezar',
+    sublabel: 'Descubre cómo envejece tu organismo en menos de 2 minutos',
+    action: 'open-biotest' as const,
+  },
+];
+
+export const LONGEVITY_PROGRAMS: LongevityProgram[] = [
+  {
+    id: 'soberania-biologica',
+    title: 'Soberanía Biológica',
+    description:
+      'Programa de rejuvenecimiento biológico de 6 meses, con analítica de más de 80 biomarcadores y genómica, para reducir tu edad biológica.',
+    ctaLabel: 'Ver Soberanía Biológica',
+    duration: '6 meses de seguimiento médico',
+    includes: [
+      'Analítica avanzada de más de 80 biomarcadores y estudio genómico',
+      'Evaluación y seguimiento continuo con el equipo médico y Care Manager',
+      'Comparativa de evolución biológica antes y después del programa',
+    ],
+  },
+  {
+    id: 'optimizacion-a-medida',
+    title: 'Optimización a medida',
+    description:
+      'El plan principal de ANANTUM: partimos de tus síntomas, tus analíticas y tu contexto para diseñar un abordaje médico personalizado, sin protocolos cerrados.',
+    ctaLabel: 'Ver plan a medida',
+    duration: 'Planes de 3, 6 y 12 meses',
+    includes: [
+      'Diseño médico individualizado según tus objetivos y analíticas previas',
+      'Integración de nutrición, psicología, preparación física y módulos específicos',
+      'Acompañamiento cercano de tu Care Manager durante todo el recorrido',
+    ],
+  },
+];
+
+export const LONGEVITY_MODULES: LongevityModule[] = [
+  {
+    id: 'focus',
+    programTag: 'Programa FOCUS',
+    title: 'Tratamiento de la niebla mental',
+    description: 'Concentración, memoria y claridad mental.',
+    linkLabel: 'Ver FOCUS',
+    details:
+      'Abordaje clínico orientado a recuperar la agilidad cognitiva, la atención sostenida y el rendimiento intelectual identificando causas inflamatorias, metabólicas o de descanso.',
+    focusPoints: [
+      'Evaluación de marcadores neuroinflamatorios y micronutrientes clave',
+      'Estrategias médicas para claridad mental y memoria operativa',
+      'Seguimiento de energía cognitiva a lo largo del día',
+    ],
+    iconType: 'focus',
+  },
+  {
+    id: 'reset',
+    programTag: 'Programa RESET',
+    title: 'Microbiota intestinal',
+    description: 'Disbiosis, digestión e inflamación.',
+    linkLabel: 'Ver RESET',
+    details:
+      'Protocolo integrativo dirigido a restaurar el equilibrio de la microbiota, mejorar la barrera intestinal y reducir la inflamación sistémica de bajo grado.',
+    focusPoints: [
+      'Estudio digestivo y de disbiosis intestinal',
+      'Reequilibrio nutricional y modulación de la inflamación',
+      'Mejora de la absorción de nutrientes y bienestar diario',
+    ],
+    iconType: 'reset',
+  },
+  {
+    id: 'serenity',
+    programTag: 'Programa SERENITY',
+    title: 'Estrés crónico e insomnio',
+    description: 'Estrés, cortisol alto e insomnio.',
+    linkLabel: 'Ver SERENITY',
+    details:
+      'Intervención médica y psicológica centrada en regular el eje del estrés, normalizar la curva de cortisol y consolidar un sueño profundo y reparador.',
+    focusPoints: [
+      'Evaluación del ritmo circadiano y perfil de cortisol',
+      'Apoyo integrativo médico y psicológico frente al agotamiento',
+      'Protocolos prácticos para higiene y arquitectura del sueño',
+    ],
+    iconType: 'serenity',
+  },
+  {
+    id: 'shape',
+    programTag: 'Programa SHAPE',
+    title: 'Resistencia a la insulina',
+    description: 'Grasa abdominal y composición corporal.',
+    linkLabel: 'Ver SHAPE',
+    details:
+      'Plan metabólico orientado a mejorar la sensibilidad a la insulina, preservar la masa muscular y reducir la grasa visceral de forma sostenible y medible.',
+    focusPoints: [
+      'Control de biomarcadores glucémicos y metabólicos',
+      'Nutrición personalizada y pauta de preparación física',
+      'Protección de masa muscular y vitalidad a largo plazo',
+    ],
+    iconType: 'shape',
+  },
+  {
+    id: 'prevent',
+    programTag: 'Programa PREVENT',
+    title: 'Prevención del envejecimiento',
+    description: 'Biomarcadores, genética y epigenética.',
+    linkLabel: 'Ver PREVENT',
+    details:
+      'Vigilancia proactiva de los principales aceleradores del envejecimiento celular mediante analítica de precisión, genética preventiva y seguimiento epigenético.',
+    focusPoints: [
+      'Mapa completo de biomarcadores preventivos',
+      'Análisis genético y epigenético aplicado a tu estilo de vida',
+      'Estrategia anticipatoria antes de que aparezcan síntomas',
+    ],
+    iconType: 'prevent',
+  },
+];
+
+export const LONGEVITY_TREATMENTS: LongevityTreatment[] = [
+  {
+    id: 'test-edad-biologica',
+    title: 'Test de edad biológica',
+    description:
+      'Un cuestionario gratuito que te da una primera idea de si tu cuerpo está envejeciendo más rápido o más despacio que tu edad real.',
+    linkLabel: 'Hacer el test',
+    details:
+      'Responde unas breves preguntas sobre tu energía, sueño, estrés, hábitos y salud metabólica para obtener una orientación inicial gratuita sobre tu ritmo de envejecimiento.',
+    highlights: [
+      '100 % gratuito y resultado inmediato',
+      'Evalúa hábitos clave que modulan la edad biológica',
+      'Punto de partida ideal antes de la valoración inicial',
+    ],
+    iconType: 'bioage',
+    opensBioTest: true,
+  },
+  {
+    id: 'test-epigenetico',
+    title: 'Test epigenético',
+    description:
+      'Un análisis de sangre que calcula tu edad biológica real (método PhenoAge) a partir de tus biomarcadores. Sirve para saber dónde partes y medir tu evolución.',
+    linkLabel: 'Ver test epigenético',
+    details:
+      'El método PhenoAge combina biomarcadores sanguíneos validados clínicamente para estimar tu edad biológica real y monitorizar el impacto objetivo de tu plan de longevidad.',
+    highlights: [
+      'Cálculo validado mediante el método PhenoAge',
+      'Referencia exacta de partida y control evolutivo',
+      'Interpretación médica personalizada en consulta',
+    ],
+    iconType: 'epigenetic',
+  },
+  {
+    id: 'terapia-nad',
+    title: 'Terapia NAD+ intravenosa',
+    description:
+      'Un suero intravenoso de NAD+, una molécula que tus células usan para producir energía y que disminuye con la edad. Se usa para apoyar la energía y la recuperación.',
+    linkLabel: 'Ver terapia NAD+',
+    details:
+      'Administración médica controlada de NAD+ intravenoso orientada a respaldar la función mitocondrial, la vitalidad celular y la recuperación física y cognitiva.',
+    highlights: [
+      'Pautada y supervisada siempre por el equipo médico',
+      'Apoyo directo a la producción energética mitocondrial',
+      'Sesiones confortables en sala privada de clínica',
+    ],
+    iconType: 'nad',
+  },
+  {
+    id: 'camara-hiperbarica',
+    title: 'Cámara hiperbárica',
+    description:
+      'Sesiones en una cámara donde respiras oxígeno a mayor presión que la normal, lo que aumenta el oxígeno que llega a tus tejidos. Se usa para apoyar la recuperación y la inflamación.',
+    linkLabel: 'Ver cámara hiperbárica',
+    details:
+      'La oxigenoterapia hiperbárica incrementa la disponibilidad de oxígeno disuelto en los tejidos, favoreciendo procesos de reparación celular y control de la inflamación.',
+    highlights: [
+      'Mayor oxigenación tisular bajo indicación médica',
+      'Apoyo en recuperación celular y reducción de inflamación',
+      'Disponible en Alicante y centros colaboradores',
+    ],
+    iconType: 'hyperbaric',
+  },
+];
+
+export const TEAM_MEMBERS: TeamMember[] = [
+  {
+    id: 'cristina-sanchez',
+    name: 'Cristina Sánchez',
+    role: 'Fundadora y CEO',
+    summary: 'Creó ANANTUM a partir de su propia historia de salud y longevidad.',
+    image: ANANTUM_IMAGES.cristina,
+    initials: 'CS',
+    bio: 'Impulsora y fundadora de ANANTUM Clinics. Tras vivir en primera persona el valor de una medicina preventiva, personalizada y medible, creó un espacio médico enfocado en ampliar los años de vida con salud y plenitud.',
+    specialties: [
+      'Dirección estratégica y experiencia del paciente',
+      'Visión integrativa de longevidad saludable',
+      'Coordinación del modelo Care Manager',
+    ],
+  },
+  {
+    id: 'victor-soler',
+    name: 'Dr. Víctor M. Soler',
+    role: 'Director médico',
+    summary: 'Dirige el equipo médico y supervisa cada plan de longevidad.',
+    image: ANANTUM_IMAGES.drVictor,
+    initials: 'VS',
+    bio: 'Director médico de ANANTUM Clinics. Lidera el equipo multidisciplinar y supervisa personalmente la interpretación de biomarcadores, la indicación de terapias y la evolución clínica de cada paciente.',
+    specialties: [
+      'Medicina de longevidad y antienvejecimiento',
+      'Interpretación avanzada de biomarcadores y epigenética',
+      'Supervisión clínica de programas personalizados',
+    ],
+  },
+  {
+    id: 'erika-brand',
+    name: 'Dra. Erika Brand',
+    role: 'Medicina integrativa familiar',
+    summary: 'Medicina integrativa para cada etapa de la vida de la familia.',
+    image: ANANTUM_IMAGES.draErika,
+    initials: 'EB',
+    bio: 'Especialista en medicina integrativa y preventiva orientada al acompañamiento cercano en las distintas etapas vitales, integrando salud metabólica, hormonal, descanso y bienestar familiar.',
+    specialties: [
+      'Medicina integrativa y preventiva',
+      'Acompañamiento clínico familiar',
+      'Equilibrio hormonal, metabólico y digestivo',
+    ],
+  },
+];
+
+export const MULTIDISCIPLINARY_TEAM = [
+  {
+    area: 'Nutrición clínica y longevidad',
+    description: 'Planes nutricionales adaptados a tus biomarcadores, microbiota y composición corporal.',
+  },
+  {
+    area: 'Psicología y gestión del estrés',
+    description: 'Acompañamiento para regular el estrés crónico, el cortisol y la calidad del sueño.',
+  },
+  {
+    area: 'Preparación física para la longevidad',
+    description: 'Estrategias de fuerza, movilidad y salud mitocondrial ajustadas a tu edad y nivel.',
+  },
+  {
+    area: 'Care Manager personal',
+    description: 'Tu persona de referencia para coordinar citas, analíticas, seguimiento y dudas diarias.',
+  },
+];
+
+export const PATIENT_REVIEWS: PatientReview[] = [
+  {
+    id: 'rev-1',
+    quote:
+      'Desde la valoración inicial entendí por qué me faltaba energía. Con mis analíticas y el acompañamiento continuo he recuperado descanso y claridad mental.',
+    author: 'Javier M.',
+    city: 'Alicante',
+    avatar: ANANTUM_IMAGES.avatar1,
+  },
+  {
+    id: 'rev-2',
+    quote:
+      'Un equipo médico riguroso y muy cercano. Seguí el programa online con mi Care Manager y mis biomarcadores mejoraron de forma medible en seis meses.',
+    author: 'Carlos R.',
+    city: 'Madrid',
+    avatar: ANANTUM_IMAGES.avatar2,
+  },
+  {
+    id: 'rev-3',
+    quote:
+      'Nada de soluciones genéricas: estudiaron mis hormonas, mi microbiota y mi estrés al detalle. Hoy me siento con más vitalidad que hace diez años.',
+    author: 'Roberto L.',
+    city: 'Valencia',
+    avatar: ANANTUM_IMAGES.avatar3,
+  },
+];
+
+export const BIOMARKER_CASES: BiomarkerCase[] = [
+  {
+    id: 'case-1',
+    patientLabel: 'Paciente mujer, 51 años · Alicante',
+    program: 'Soberanía Biológica + Módulo SERENITY',
+    duration: '6 meses',
+    metrics: [
+      { label: 'Edad biológica (PhenoAge)', before: '54,2 años', after: '48,6 años' },
+      { label: 'PCR ultrasensible (inflamación)', before: '3,4 mg/L', after: '0,9 mg/L' },
+      { label: 'Índice HOMA-IR (insulina)', before: '2,9', after: '1,4' },
+    ],
+  },
+  {
+    id: 'case-2',
+    patientLabel: 'Paciente varón, 46 años · Online (Madrid)',
+    program: 'Optimización a medida + Módulos FOCUS y SHAPE',
+    duration: '6 meses',
+    metrics: [
+      { label: 'Edad biológica (PhenoAge)', before: '49,1 años', after: '44,8 años' },
+      { label: 'HbA1c (control glucémico)', before: '5,8 %', after: '5,2 %' },
+      { label: 'Vitamina D (25-OH)', before: '21 ng/mL', after: '52 ng/mL' },
+    ],
+  },
+];
+
+export const ATTENDANCE_MODALITIES = [
+  {
+    id: 'alicante',
+    title: 'Presencial en Alicante',
+    description:
+      'Clínica en Playa de San Juan para la valoración, las pruebas y los tratamientos.',
+    linkLabel: 'Ver clínica en Alicante',
+    action: 'scroll-contact' as const,
+  },
+  {
+    id: 'centros',
+    title: 'Centros colaboradores en España',
+    description:
+      'Pruebas y tratamientos en centros colaboradores de otras ciudades, con el mismo equipo médico.',
+    linkLabel: 'Consultar el centro más cercano',
+    action: 'book-center' as const,
+  },
+  {
+    id: 'online',
+    title: 'Online en toda España',
+    description: 'Consulta médica y seguimiento por videollamada, estés donde estés.',
+    linkLabel: 'Reservar consulta online',
+    action: 'book-online' as const,
+  },
+];
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    id: 'faq-1',
+    question: '¿Qué es la longevidad?',
+    paragraphs: [
+      'Es la capacidad de vivir más años conservando la salud. En medicina se distinguen dos conceptos: la esperanza de vida, que mide cuántos años vives, y la esperanza de vida saludable, que mide cuántos de esos años vives con autonomía, energía y claridad mental, sin depender de otros ni arrastrar enfermedades crónicas.',
+      'La diferencia entre las dos suele ser de muchos años: es el tiempo que se pasa con cansancio, dolor, pérdida de memoria o limitaciones físicas. El objetivo de la medicina de longevidad es reducir esa diferencia, es decir, que vivas más y que esos años sean buenos.',
+      'Para conseguirlo se actúa sobre los procesos que aceleran el envejecimiento, como la inflamación crónica, la resistencia a la insulina, los desequilibrios hormonales, el mal descanso o la pérdida de masa muscular, antes de que se conviertan en enfermedad.',
+    ],
+  },
+  {
+    id: 'faq-2',
+    question: '¿Se puede reducir la edad biológica?',
+    paragraphs: [
+      'En muchos casos se puede mejorar. La edad biológica refleja cómo están funcionando tus células y tus órganos, y depende en buena parte de factores que se pueden cambiar: alimentación, actividad física, sueño, estrés, salud metabólica y hormonal.',
+      'Cuando esos factores mejoran, también suelen mejorar los biomarcadores asociados al envejecimiento. Lo que no hacemos es prometer cifras: cada cuerpo responde de forma distinta y el resultado depende del punto de partida y de la constancia.',
+      'Por eso medimos tu edad biológica al principio y la volvemos a medir durante el programa. Así ves con datos si tu cuerpo está envejeciendo más despacio.',
+    ],
+  },
+  {
+    id: 'faq-3',
+    question: '¿Qué es la valoración inicial y qué incluye?',
+    paragraphs: [
+      'Es la primera consulta con el equipo médico y el punto de partida de cualquier plan. Revisamos tus síntomas, tus analíticas previas si las tienes, tu historial y tu contexto: energía, sueño, estrés, hormonas, peso y hábitos.',
+      'Con esa información identificamos qué está acelerando tu envejecimiento o limitando tu bienestar, y qué pruebas necesitas para confirmarlo.',
+      'Al terminar sabrás qué programa, módulo o tratamiento encaja contigo, qué incluye y cuáles son los siguientes pasos. No empezamos ningún plan sin que lo tengas claro.',
+    ],
+  },
+  {
+    id: 'faq-4',
+    question: '¿Cuánto cuesta un programa de longevidad?',
+    paragraphs: [
+      'Depende de cada caso. El precio varía según la duración del plan (3, 6 o 12 meses), las pruebas que necesites y los tratamientos que incluya. Por eso no trabajamos con paquetes cerrados iguales para todos.',
+      'En la valoración inicial te explicamos el plan completo y su precio antes de empezar, sin sorpresas. Como referencia, los programas parten de 100 €.',
+    ],
+  },
+  {
+    id: 'faq-5',
+    question: '¿Puedo hacer el programa online?',
+    paragraphs: [
+      'Sí. La valoración, las consultas médicas y el seguimiento se pueden hacer online desde cualquier punto de España, con el mismo equipo y el mismo Care Manager que en la clínica.',
+      'Las pruebas y tratamientos que necesitan presencia, como la cámara hiperbárica o la terapia NAD+, se hacen en nuestra clínica de Playa de San Juan (Alicante) o en uno de nuestros centros colaboradores en España.',
+    ],
+  },
+];
+
+export const INTEREST_OPTIONS = [
+  'Valoración inicial',
+  'Programas y módulos',
+  'Tratamientos',
+  'Test de edad biológica gratuito',
+  'Otra consulta',
+];
