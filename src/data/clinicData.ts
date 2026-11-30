@@ -160,7 +160,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'focus',
     panelText:
       'Si te cuesta concentrarte, olvidas cosas o sientes la mente lenta y cansada, no tienes por qué asumirlo como algo normal de la edad. En FOCUS buscamos qué hay detrás (inflamación, déficits de micronutrientes, alteraciones metabólicas o falta de descanso) para que recuperes la claridad mental y la energía durante el día.',
-    image: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796076488/niebla-mental-1_xxxtje.jpg',
   },
   {
     id: 'reset',
