@@ -254,13 +254,13 @@ export default function App() {
               className="absolute inset-0"
               style={{
                 background:
-                  'linear-gradient(95deg, rgba(26,26,26,0.93) 0%, rgba(45,45,45,0.84) 48%, rgba(45,45,45,0.42) 82%, rgba(45,45,45,0.22) 100%)',
+                  'linear-gradient(95deg, rgba(26,26,26,0.62) 0%, rgba(45,45,45,0.45) 42%, rgba(45,45,45,0.12) 70%, rgba(45,45,45,0) 100%)',
               }}
             />
           </div>
 
           <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
-            <div className="max-w-2xl">
+            <div className="max-w-2xl lg:max-w-[50%] [text-shadow:0_1px_12px_rgba(0,0,0,0.35)]">
               <h1 className="font-serif text-[clamp(2.2rem,4.2vw,3.5rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
                 Clínica de longevidad y medicina antienvejecimiento
               </h1>
