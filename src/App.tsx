@@ -287,7 +287,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => setBioTestOpen(true)}
-                  className="px-7 py-3.5 rounded-md border border-white/45 text-white hover:bg-white/10 text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap"
+                  className="px-7 py-3.5 rounded-md border border-white/45 text-white hover:bg-white/10 text-base font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap"
                 >
                   Test de edad biológica gratis
                 </button>
