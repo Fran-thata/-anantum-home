@@ -237,7 +237,7 @@ export default function App() {
         {/* =====================================================================
             HERO SECTION — Vídeo de fondo de la clínica + capa oscura para leer el texto
         ===================================================================== */}
-        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-24 lg:pb-28 overflow-hidden bg-[#2D2D2D]">
+        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-28 lg:pb-44 overflow-hidden bg-[#2D2D2D]">
           <div className="absolute inset-0">
             <video
               className="w-full h-full object-cover object-center"
@@ -299,9 +299,9 @@ export default function App() {
         {/* =====================================================================
             HERO BOTTOM BAR — The 3 Key Value Pillars (Exact Dentia 3-col strip)
         ===================================================================== */}
-        <section className="relative z-20 bg-[#FAFAF8]">
+        <section className="relative z-20">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 -mt-12 lg:-mt-16">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 lg:gap-6 -mt-20 lg:-mt-32">
               {HERO_PILLARS.map((pillar, idx) => (
                 <button
                   key={pillar.id}
