@@ -118,7 +118,7 @@ export const LONGEVITY_PROGRAMS: LongevityProgram[] = [
     ],
     shortDescription:
       'Conoce tu edad biológica y trabaja sobre los factores que influyen en tu envejecimiento.',
-    image: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796075084/Captura_de_pantalla_2026-11-30_224354_fbnlgu.png',
     statValue: '+80',
     statLabel: 'Biomarcadores y estudio genómico',
   },
@@ -136,7 +136,7 @@ export const LONGEVITY_PROGRAMS: LongevityProgram[] = [
     ],
     shortDescription:
       'Un programa médico adaptado a tus necesidades, tu salud y tus objetivos personales.',
-    image: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796075039/Gemini_Generated_Image_9qlwi49qlwi49qlw_ff5nhc.jpg',
     statLabel: 'Seguimiento médico y Care Manager',
   },
 ];
