@@ -261,22 +261,22 @@ export default function App() {
 
           <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
             <div className="max-w-2xl lg:max-w-[50%] [text-shadow:0_1px_12px_rgba(0,0,0,0.35)]">
-              <h1 className="font-serif text-[clamp(2.2rem,4.2vw,3.5rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
+              <h1 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
                 Clínica de longevidad y medicina antienvejecimiento
               </h1>
 
-              <p className="text-base sm:text-[17px] text-[#F7F0EB] leading-[1.7] mt-5">
+              <p className="text-[15px] sm:text-base text-[#F7F0EB] leading-[1.65] mt-4">
                 Te ayudamos a sumar años de vida con salud: más energía, autonomía y claridad mental
                 a cualquier edad. Estudiamos tu biología y diseñamos un plan médico de longevidad a
                 tu medida, con seguimiento continuo.
               </p>
 
-              <p className="text-base sm:text-[17px] text-[#F7F0EB] leading-[1.7] mt-4">
+              <p className="text-[15px] sm:text-base text-[#F7F0EB] leading-[1.65] mt-3">
                 La longevidad no es solo vivir más años: es aumentar tu esperanza de vida saludable,
                 el tiempo que vives con autonomía, vitalidad y buenas facultades físicas y mentales.
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-6 flex flex-wrap items-center gap-4">
                 <button
                   type="button"
                   onClick={() => openBooking('Valoración inicial')}
