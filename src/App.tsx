@@ -383,7 +383,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => scrollToSection('como-te-atendemos')}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer group"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#2D2D2D] hover:text-[#C9AB72] transition-colors cursor-pointer group"
                   >
                     <span>Conocer la clínica</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
