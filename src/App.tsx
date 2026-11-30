@@ -235,15 +235,20 @@ export default function App() {
 
       <main>
         {/* =====================================================================
-            HERO SECTION — Full-bleed warm clinic photography + golden-bronze scrim
+            HERO SECTION — Vídeo de fondo de la clínica + capa oscura para leer el texto
         ===================================================================== */}
         <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-16 overflow-hidden bg-[#2D2D2D]">
           <div className="absolute inset-0">
-            <SafeImage
-              src={ANANTUM_IMAGES.heroClinic}
-              alt="ANANTUM Clinics — Clínica de longevidad y medicina antienvejecimiento en Alicante"
+            <video
               className="w-full h-full object-cover object-center"
-              fallbackLabel="ANANTUM Clinics"
+              src="https://res.cloudinary.com/ddpujsrsg/video/upload/v1796065542/anantum_room_rhos1u.mp4"
+              poster={ANANTUM_IMAGES.heroClinic}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-hidden="true"
             />
             <div
               className="absolute inset-0"
