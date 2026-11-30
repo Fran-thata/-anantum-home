@@ -232,7 +232,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'prevent',
     panelText:
       'La mejor medicina es la que se adelanta. En PREVENT analizamos tus biomarcadores, tu genética y tu epigenética para detectar a tiempo qué factores están acelerando tu envejecimiento y actuar sobre ellos antes de que aparezcan los síntomas.',
-    image: '/src/assets/images/anantum_doctor_erika_1796045451065.jpg',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077550/Serene_Coastal_Sunset_Portrait_moqwtf.png',
   },
 ];
 
