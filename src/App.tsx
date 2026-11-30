@@ -241,7 +241,7 @@ export default function App() {
           <div className="absolute inset-0">
             <video
               className="w-full h-full object-cover object-center"
-              src="https://res.cloudinary.com/ddpujsrsg/video/upload/v1796065542/anantum_room_rhos1u.mp4"
+              src="https://res.cloudinary.com/ddpujsrsg/video/upload/v1796071301/gemini_generated_video_f9963399_mxe2ld.mp4"
               poster={ANANTUM_IMAGES.heroClinic}
               autoPlay
               muted
