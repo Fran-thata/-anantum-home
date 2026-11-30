@@ -135,7 +135,7 @@ export default function App() {
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-all duration-200 ${
           scrolled
-            ? 'bg-[#2D2D2D]/95 backdrop-blur-md border-b border-[#E8D4A8]/20 py-3 shadow-sm'
+            ? 'bg-[#FFF9F3]/95 backdrop-blur-md border-b border-[#D4C4B0] py-3 shadow-sm'
             : 'bg-transparent py-4'
         }`}
       >
@@ -143,9 +143,9 @@ export default function App() {
           {/* Zone 1: Brand */}
           <a
             href="#inicio"
-            className="flex items-center gap-2.5 text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8] rounded-md"
+            className={`flex items-center gap-2.5 ${scrolled ? 'text-[#2D2D2D]' : 'text-white'} whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8] rounded-md`}
           >
-            <BrandLogoMark className="w-7 h-7 text-[#E8D4A8]" />
+            <BrandLogoMark className={`w-7 h-7 ${scrolled ? 'text-[#C9AB72]' : 'text-[#E8D4A8]'}`} />
             <span className="font-display text-lg sm:text-xl font-semibold tracking-tight">
               ANANTUM Clinics
             </span>
@@ -154,35 +154,35 @@ export default function App() {
           {/* Zone 2: 5 Single-Line Navigation Links */}
           <nav
             aria-label="Menú principal"
-            className="hidden lg:flex items-center gap-6 text-sm font-medium text-white/90"
+            className={`hidden lg:flex items-center gap-6 text-sm font-medium ${scrolled ? 'text-[#2D2D2D]' : 'text-white/90'}`}
           >
             <a
               href="#sobre-anantum"
-              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
+              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
             >
               Sobre ANANTUM
             </a>
             <a
               href="#programas"
-              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
+              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
             >
               Programas
             </a>
             <a
               href="#tratamientos"
-              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
+              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
             >
               Tratamientos
             </a>
             <a
               href="#casos-exito"
-              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
+              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
             >
               Casos de éxito
             </a>
             <a
               href="#preguntas"
-              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
+              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
             >
               Blog
             </a>
@@ -202,7 +202,7 @@ export default function App() {
               onClick={() => setMobileMenuOpen((v) => !v)}
               aria-label={mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
               aria-expanded={mobileMenuOpen}
-              className="lg:hidden w-10 h-10 rounded-md flex items-center justify-center text-white hover:bg-white/10 transition-colors cursor-pointer"
+              className={`lg:hidden w-10 h-10 rounded-md flex items-center justify-center ${scrolled ? 'text-[#2D2D2D] hover:bg-[#EEE5D7]' : 'text-white hover:bg-white/10'} transition-colors cursor-pointer`}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -211,7 +211,7 @@ export default function App() {
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-[#2D2D2D] border-t border-[#E8D4A8]/20 px-6 py-5 space-y-3">
+          <div className="lg:hidden bg-[#FFF9F3] border-t border-[#D4C4B0] px-6 py-5 space-y-3">
             {[
               { href: '#sobre-anantum', label: 'Sobre ANANTUM' },
               { href: '#programas', label: 'Programas' },
@@ -224,7 +224,7 @@ export default function App() {
                 key={item.label}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="block py-2 text-sm font-medium text-white/90 hover:text-[#E8D4A8] transition-colors"
+                className="block py-2 text-sm font-medium text-[#2D2D2D] hover:text-[#8C7444] transition-colors"
               >
                 {item.label}
               </a>
@@ -299,9 +299,9 @@ export default function App() {
         {/* =====================================================================
             HERO BOTTOM BAR — The 3 Key Value Pillars (Exact Dentia 3-col strip)
         ===================================================================== */}
-        <section className="bg-[#2D2D2D] border-t border-[#E8D4A8]/20">
+        <section className="bg-[#FFF9F3] border-y border-[#D4C4B0]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10">
+            <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-[#D4C4B0]">
               {HERO_PILLARS.map((pillar, idx) => (
                 <button
                   key={pillar.id}
@@ -315,16 +315,16 @@ export default function App() {
                     idx === 0 ? 'md:pr-8' : idx === 1 ? 'md:px-8' : 'md:pl-8'
                   }`}
                 >
-                  <div className="w-11 h-11 rounded-full bg-white/5 border border-[#E8D4A8]/30 flex items-center justify-center text-[#E8D4A8] shrink-0 group-hover:bg-[#C9AB72] group-hover:text-white transition-colors">
+                  <div className="w-11 h-11 rounded-full bg-[#F7F0EB] border border-[#C9AB72]/40 flex items-center justify-center text-[#8C7444] shrink-0 group-hover:bg-[#C9AB72] group-hover:text-white transition-colors">
                     {idx === 0 && <Award className="w-5 h-5" />}
                     {idx === 1 && <Activity className="w-5 h-5" />}
                     {idx === 2 && <Sparkles className="w-5 h-5" />}
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-white group-hover:text-[#E8D4A8] transition-colors">
+                    <p className="text-sm font-semibold text-[#2D2D2D] group-hover:text-[#8C7444] transition-colors">
                       {pillar.label}
                     </p>
-                    <p className="text-xs text-[#D4C4B0] mt-0.5 leading-snug">{pillar.sublabel}</p>
+                    <p className="text-xs text-[#6B5C4E] mt-0.5 leading-snug">{pillar.sublabel}</p>
                   </div>
                 </button>
               ))}
