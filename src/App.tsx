@@ -52,8 +52,8 @@ export default function App() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  // FAQ state: keep all open or toggle individual items cleanly
-  const [openFaqIds, setOpenFaqIds] = useState<string[]>(FAQ_ITEMS.map((f) => f.id));
+  // FAQ state: todas cerradas al cargar; se abren una a una o todas con el botón
+  const [openFaqIds, setOpenFaqIds] = useState<string[]>([]);
 
   // Inline contact form state
   const [contactName, setContactName] = useState('');
@@ -898,7 +898,7 @@ export default function App() {
                   type="button"
                   onClick={() =>
                     setOpenFaqIds((prev) =>
-                      prev.length === FAQ_ITEMS.length ? [FAQ_ITEMS[0].id] : FAQ_ITEMS.map((f) => f.id),
+                      prev.length === FAQ_ITEMS.length ? [] : FAQ_ITEMS.map((f) => f.id),
                     )
                   }
                   className="mt-5 text-xs font-semibold text-[#8C7444] hover:text-[#2D2D2D] underline underline-offset-4 cursor-pointer"
