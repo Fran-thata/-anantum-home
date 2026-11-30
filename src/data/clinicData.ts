@@ -178,7 +178,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'reset',
     panelText:
       'Hinchazón, digestiones pesadas, cansancio o inflamación que no se va suelen tener su origen en el intestino. En RESET estudiamos tu microbiota y tu digestión para reequilibrarla, reforzar la barrera intestinal y reducir la inflamación que afecta a todo tu organismo.',
-    image: '/src/assets/images/anantum_hyperbaric_wellness_1796045460316.jpg',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077081/microbiota_s1ysgo.png',
   },
   {
     id: 'serenity',
