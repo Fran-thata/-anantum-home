@@ -135,8 +135,8 @@ export default function App() {
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-all duration-200 ${
           scrolled
-            ? 'bg-[#2F2518]/95 backdrop-blur-md border-b border-[#D9B668]/20 py-3.5 shadow-sm'
-            : 'bg-transparent py-5'
+            ? 'bg-[#2F2518]/95 backdrop-blur-md border-b border-[#D9B668]/20 py-3 shadow-sm'
+            : 'bg-transparent py-4'
         }`}
       >
         <div className="max-w-6xl mx-auto px-5 sm:px-8 flex items-center justify-between gap-6">
@@ -237,7 +237,7 @@ export default function App() {
         {/* =====================================================================
             HERO SECTION — Full-bleed warm clinic photography + golden-bronze scrim
         ===================================================================== */}
-        <section className="relative min-h-[640px] lg:min-h-[700px] flex items-center pt-28 pb-20 overflow-hidden bg-[#2F2518]">
+        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-16 overflow-hidden bg-[#2F2518]">
           <div className="absolute inset-0">
             <SafeImage
               src={ANANTUM_IMAGES.heroClinic}
@@ -256,7 +256,7 @@ export default function App() {
 
           <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
             <div className="max-w-2xl">
-              <h1 className="font-display text-[clamp(2.2rem,4.2vw,3.5rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
+              <h1 className="font-serif text-[clamp(2.2rem,4.2vw,3.5rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
                 Clínica de longevidad y medicina antienvejecimiento
               </h1>
 
@@ -356,7 +356,7 @@ export default function App() {
               {/* Right: Complete Verbatim Copy */}
               <div className="lg:col-span-7">
                 <p className="text-sm font-medium text-[#8F6B28]">Sobre ANANTUM</p>
-                <h2 className="font-display text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                   Expertos en longevidad con 25 años en el sector salud
                 </h2>
 
@@ -407,7 +407,7 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
               <p className="text-sm font-medium text-[#8F6B28]">Programas</p>
-              <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                 Programas de longevidad
               </h2>
               <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
@@ -470,7 +470,7 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
               <p className="text-sm font-medium text-[#8F6B28]">Personalización clínica</p>
-              <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                 Módulos de longevidad
               </h2>
               <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
@@ -542,7 +542,7 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-3xl mx-auto">
               <p className="text-sm font-medium text-[#8F6B28]">Diagnóstico y terapias</p>
-              <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                 Tratamientos y pruebas de longevidad
               </h2>
               <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
@@ -624,7 +624,7 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
-                <h2 className="font-display text-[clamp(1.75rem,3vw,2.45rem)] font-semibold text-white leading-[1.2] tracking-tight text-balance">
+                <h2 className="font-serif text-[clamp(1.75rem,3vw,2.45rem)] font-semibold text-white leading-[1.2] tracking-tight text-balance">
                   Empieza hoy a sumar años de vida con salud
                 </h2>
                 <p className="text-[15px] text-[#E4D9C6] leading-[1.7] mt-4 max-w-2xl">
@@ -662,7 +662,7 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
               <p className="text-sm font-medium text-[#8F6B28]">Nuestro equipo</p>
-              <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                 Equipo médico experto en longevidad
               </h2>
               <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
@@ -723,7 +723,7 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
               <p className="text-sm font-medium text-[#8F6B28]">Casos de éxito</p>
-              <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                 Opiniones de pacientes
               </h2>
             </div>
@@ -793,7 +793,7 @@ export default function App() {
               {/* Left Copy + 3 Attendance Modalities */}
               <div className="lg:col-span-7">
                 <p className="text-sm font-medium text-[#8F6B28]">Atención flexible</p>
-                <h2 className="font-display text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                   Cómo te atendemos: en clínica, en centros colaboradores u online
                 </h2>
                 <p className="text-[15px] text-[#5C5246] leading-[1.7] mt-4">
@@ -886,7 +886,7 @@ export default function App() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
               <div className="lg:col-span-4 lg:sticky lg:top-28">
                 <p className="text-sm font-medium text-[#8F6B28]">Todo lo que necesitas saber</p>
-                <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                   Preguntas frecuentes
                 </h2>
                 <button
@@ -948,7 +948,7 @@ export default function App() {
               {/* Left: Clinic Address, Contact & Exact Hours */}
               <div className="lg:col-span-5">
                 <p className="text-sm font-medium text-[#8F6B28]">Contacto directo</p>
-                <h2 className="font-display text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
                   Pide información
                 </h2>
                 <p className="text-[15px] text-[#5C5246] leading-[1.7] mt-3.5">
@@ -1184,7 +1184,7 @@ export default function App() {
         ===================================================================== */}
         <section className="bg-gradient-to-r from-[#C89F4B] via-[#B88E3C] to-[#A47C2F] py-12 lg:py-14">
           <div className="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-            <h2 className="font-display text-2xl sm:text-[26px] font-semibold text-white tracking-tight text-center sm:text-left">
+            <h2 className="font-serif text-2xl sm:text-[26px] font-semibold text-white tracking-tight text-center sm:text-left">
               Empieza hoy a sumar años de vida con salud
             </h2>
             <button
