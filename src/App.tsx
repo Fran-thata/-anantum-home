@@ -237,7 +237,7 @@ export default function App() {
         {/* =====================================================================
             HERO SECTION — Vídeo de fondo de la clínica + capa oscura para leer el texto
         ===================================================================== */}
-        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-24 lg:pb-36 overflow-hidden bg-[#2D2D2D]">
+        <section className="relative min-h-[100svh] flex items-center pt-24 pb-24 lg:pb-36 overflow-hidden bg-[#2D2D2D]">
           <div className="absolute inset-0">
             <video
               className="w-full h-full object-cover object-center"
