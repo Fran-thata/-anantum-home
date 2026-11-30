@@ -128,14 +128,14 @@ export default function App() {
   };
 
   return (
-    <div id="inicio" className="min-h-screen bg-[#FBF8F3] text-[#2B2217] overflow-x-clip">
+    <div id="inicio" className="min-h-screen bg-[#FAFAF8] text-[#2D2D2D] overflow-x-clip">
       {/* =====================================================================
           MENÚ — Strict 3-zone top bar contract
       ===================================================================== */}
       <header
         className={`fixed top-0 inset-x-0 z-40 transition-all duration-200 ${
           scrolled
-            ? 'bg-[#2F2518]/95 backdrop-blur-md border-b border-[#D9B668]/20 py-3 shadow-sm'
+            ? 'bg-[#2D2D2D]/95 backdrop-blur-md border-b border-[#E8D4A8]/20 py-3 shadow-sm'
             : 'bg-transparent py-4'
         }`}
       >
@@ -143,9 +143,9 @@ export default function App() {
           {/* Zone 1: Brand */}
           <a
             href="#inicio"
-            className="flex items-center gap-2.5 text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2C073] rounded-md"
+            className="flex items-center gap-2.5 text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8] rounded-md"
           >
-            <BrandLogoMark className="w-7 h-7 text-[#E2C073]" />
+            <BrandLogoMark className="w-7 h-7 text-[#E8D4A8]" />
             <span className="font-display text-lg sm:text-xl font-semibold tracking-tight">
               ANANTUM Clinics
             </span>
@@ -158,31 +158,31 @@ export default function App() {
           >
             <a
               href="#sobre-anantum"
-              className="hover:text-[#E2C073] transition-colors whitespace-nowrap shrink-0"
+              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
             >
               Sobre ANANTUM
             </a>
             <a
               href="#programas"
-              className="hover:text-[#E2C073] transition-colors whitespace-nowrap shrink-0"
+              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
             >
               Programas
             </a>
             <a
               href="#tratamientos"
-              className="hover:text-[#E2C073] transition-colors whitespace-nowrap shrink-0"
+              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
             >
               Tratamientos
             </a>
             <a
               href="#casos-exito"
-              className="hover:text-[#E2C073] transition-colors whitespace-nowrap shrink-0"
+              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
             >
               Casos de éxito
             </a>
             <a
               href="#preguntas"
-              className="hover:text-[#E2C073] transition-colors whitespace-nowrap shrink-0"
+              className="hover:text-[#E8D4A8] transition-colors whitespace-nowrap shrink-0"
             >
               Blog
             </a>
@@ -193,7 +193,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => openBooking('Valoración inicial')}
-              className="px-4 sm:px-5 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2C073]"
+              className="px-4 sm:px-5 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-xs sm:text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8]"
             >
               Reservar valoración inicial
             </button>
@@ -211,7 +211,7 @@ export default function App() {
 
         {/* Mobile Drawer */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-[#2F2518] border-t border-[#D9B668]/20 px-6 py-5 space-y-3">
+          <div className="lg:hidden bg-[#2D2D2D] border-t border-[#E8D4A8]/20 px-6 py-5 space-y-3">
             {[
               { href: '#sobre-anantum', label: 'Sobre ANANTUM' },
               { href: '#programas', label: 'Programas' },
@@ -224,7 +224,7 @@ export default function App() {
                 key={item.label}
                 href={item.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="block py-2 text-sm font-medium text-white/90 hover:text-[#E2C073] transition-colors"
+                className="block py-2 text-sm font-medium text-white/90 hover:text-[#E8D4A8] transition-colors"
               >
                 {item.label}
               </a>
@@ -237,7 +237,7 @@ export default function App() {
         {/* =====================================================================
             HERO SECTION — Full-bleed warm clinic photography + golden-bronze scrim
         ===================================================================== */}
-        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-16 overflow-hidden bg-[#2F2518]">
+        <section className="relative min-h-[500px] lg:min-h-[540px] flex items-center pt-24 pb-16 overflow-hidden bg-[#2D2D2D]">
           <div className="absolute inset-0">
             <SafeImage
               src={ANANTUM_IMAGES.heroClinic}
@@ -249,7 +249,7 @@ export default function App() {
               className="absolute inset-0"
               style={{
                 background:
-                  'linear-gradient(95deg, rgba(44,34,20,0.93) 0%, rgba(56,43,25,0.84) 48%, rgba(56,43,25,0.42) 82%, rgba(56,43,25,0.22) 100%)',
+                  'linear-gradient(95deg, rgba(26,26,26,0.93) 0%, rgba(45,45,45,0.84) 48%, rgba(45,45,45,0.42) 82%, rgba(45,45,45,0.22) 100%)',
               }}
             />
           </div>
@@ -260,13 +260,13 @@ export default function App() {
                 Clínica de longevidad y medicina antienvejecimiento
               </h1>
 
-              <p className="text-base sm:text-[17px] text-[#F3ECE0] leading-[1.7] mt-5">
+              <p className="text-base sm:text-[17px] text-[#F7F0EB] leading-[1.7] mt-5">
                 Te ayudamos a sumar años de vida con salud: más energía, autonomía y claridad mental
                 a cualquier edad. Estudiamos tu biología y diseñamos un plan médico de longevidad a
                 tu medida, con seguimiento continuo.
               </p>
 
-              <p className="text-sm sm:text-[15px] text-[#DDD2BF] leading-[1.7] mt-4">
+              <p className="text-sm sm:text-[15px] text-[#D4C4B0] leading-[1.7] mt-4">
                 La longevidad no es solo vivir más años: es aumentar tu esperanza de vida saludable,
                 el tiempo que vives con autonomía, vitalidad y buenas facultades físicas y mentales.
               </p>
@@ -275,7 +275,7 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => openBooking('Valoración inicial')}
-                  className="px-6 py-3 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2C073]"
+                  className="px-6 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8]"
                 >
                   Reservar valoración inicial
                 </button>
@@ -294,7 +294,7 @@ export default function App() {
         {/* =====================================================================
             HERO BOTTOM BAR — The 3 Key Value Pillars (Exact Dentia 3-col strip)
         ===================================================================== */}
-        <section className="bg-[#2F2518] border-t border-[#D9B668]/20">
+        <section className="bg-[#2D2D2D] border-t border-[#E8D4A8]/20">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10">
               {HERO_PILLARS.map((pillar, idx) => (
@@ -310,16 +310,16 @@ export default function App() {
                     idx === 0 ? 'md:pr-8' : idx === 1 ? 'md:px-8' : 'md:pl-8'
                   }`}
                 >
-                  <div className="w-11 h-11 rounded-full bg-white/5 border border-[#E2C073]/30 flex items-center justify-center text-[#E2C073] shrink-0 group-hover:bg-[#C29843] group-hover:text-white transition-colors">
+                  <div className="w-11 h-11 rounded-full bg-white/5 border border-[#E8D4A8]/30 flex items-center justify-center text-[#E8D4A8] shrink-0 group-hover:bg-[#C9AB72] group-hover:text-white transition-colors">
                     {idx === 0 && <Award className="w-5 h-5" />}
                     {idx === 1 && <Activity className="w-5 h-5" />}
                     {idx === 2 && <Sparkles className="w-5 h-5" />}
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-white group-hover:text-[#E2C073] transition-colors">
+                    <p className="text-sm font-semibold text-white group-hover:text-[#E8D4A8] transition-colors">
                       {pillar.label}
                     </p>
-                    <p className="text-xs text-[#D6CBB8] mt-0.5 leading-snug">{pillar.sublabel}</p>
+                    <p className="text-xs text-[#D4C4B0] mt-0.5 leading-snug">{pillar.sublabel}</p>
                   </div>
                 </button>
               ))}
@@ -330,20 +330,20 @@ export default function App() {
         {/* =====================================================================
             SOBRE ANANTUM — Exact Dentia Staggered Two-Photo Editorial Split
         ===================================================================== */}
-        <section id="sobre-anantum" className="py-20 lg:py-28 bg-[#FBF8F3]">
+        <section id="sobre-anantum" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               {/* Left: Staggered Portrait of Cristina Sánchez + Clinic Consultation Suite */}
               <div className="lg:col-span-5">
                 <div className="grid grid-cols-12 gap-4 items-start">
-                  <div className="col-span-7 rounded-2xl overflow-hidden shadow-md border border-[#E6DAC4] bg-[#F2EADF]">
+                  <div className="col-span-7 rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
                     <SafeImage
                       src={ANANTUM_IMAGES.cristina}
                       alt="Cristina Sánchez en ANANTUM Clinics"
                       className="w-full aspect-[3/4] object-cover object-top"
                     />
                   </div>
-                  <div className="col-span-5 rounded-2xl overflow-hidden shadow-md border border-[#E6DAC4] bg-[#F2EADF] mt-12 sm:mt-16">
+                  <div className="col-span-5 rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB] mt-12 sm:mt-16">
                     <SafeImage
                       src={ANANTUM_IMAGES.consultationSuite}
                       alt="Sala de consulta médica de longevidad en ANANTUM Clinics"
@@ -355,12 +355,12 @@ export default function App() {
 
               {/* Right: Complete Verbatim Copy */}
               <div className="lg:col-span-7">
-                <p className="text-sm font-medium text-[#8F6B28]">Sobre ANANTUM</p>
-                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <p className="text-sm font-medium text-[#8C7444]">Sobre ANANTUM</p>
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                   Expertos en longevidad con 25 años en el sector salud
                 </h2>
 
-                <div className="mt-5 space-y-4 text-[15px] text-[#5C5246] leading-[1.72]">
+                <div className="mt-5 space-y-4 text-[15px] text-[#6B5C4E] leading-[1.72]">
                   <p>
                     ANANTUM Clinics es una clínica de medicina integrativa y longevidad. Nuestro
                     objetivo es que vivas más años conservando tu energía, tu autonomía y tu
@@ -389,7 +389,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => scrollToSection('como-te-atendemos')}
-                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#8F6B28] hover:text-[#2B2217] transition-colors cursor-pointer group"
+                    className="inline-flex items-center gap-2 text-sm font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer group"
                   >
                     <span>Conocer la clínica</span>
                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -401,16 +401,16 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            PROGRAMAS DE LONGEVIDAD — Sand Beige Canvas #F2EADF
+            PROGRAMAS DE LONGEVIDAD — Sand Beige Canvas #F7F0EB
         ===================================================================== */}
-        <section id="programas" className="py-20 lg:py-28 bg-[#F2EADF]">
+        <section id="programas" className="py-20 lg:py-28 bg-[#F7F0EB]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
-              <p className="text-sm font-medium text-[#8F6B28]">Programas</p>
-              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <p className="text-sm font-medium text-[#8C7444]">Programas</p>
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Programas de longevidad
               </h2>
-              <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
+              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3.5">
                 Planes completos de 3, 6 y 12 meses con médico, analíticas y Care Manager.
               </p>
             </div>
@@ -419,21 +419,21 @@ export default function App() {
               {LONGEVITY_PROGRAMS.map((program) => (
                 <article
                   key={program.id}
-                  className="bg-white rounded-2xl p-8 sm:p-9 border border-[#E6DAC4] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C89F4B] hover:shadow-md"
+                  className="bg-white rounded-2xl p-8 sm:p-9 border border-[#EEE5D7] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C9AB72] hover:shadow-md"
                 >
                   <div>
-                    <p className="text-xs font-medium text-[#8F6B28]">{program.duration}</p>
-                    <h3 className="font-display text-2xl font-semibold text-[#2B2217] tracking-tight mt-2">
+                    <p className="text-xs font-medium text-[#8C7444]">{program.duration}</p>
+                    <h3 className="font-display text-2xl font-semibold text-[#2D2D2D] tracking-tight mt-2">
                       {program.title}
                     </h3>
-                    <p className="text-[15px] text-[#5C5246] leading-[1.7] mt-4">
+                    <p className="text-[15px] text-[#6B5C4E] leading-[1.7] mt-4">
                       {program.description}
                     </p>
 
-                    <div className="mt-6 pt-6 border-t border-[#F0E7D8] space-y-2.5">
+                    <div className="mt-6 pt-6 border-t border-[#EEE5D7] space-y-2.5">
                       {program.includes.map((point) => (
-                        <div key={point} className="flex items-start gap-2.5 text-sm text-[#3F3528]">
-                          <Check className="w-4 h-4 text-[#C29843] shrink-0 mt-0.5" />
+                        <div key={point} className="flex items-start gap-2.5 text-sm text-[#3A3A36]">
+                          <Check className="w-4 h-4 text-[#C9AB72] shrink-0 mt-0.5" />
                           <span>{point}</span>
                         </div>
                       ))}
@@ -452,7 +452,7 @@ export default function App() {
                           interestPreset: 'Programas y módulos',
                         })
                       }
-                      className="px-6 py-3 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
+                      className="px-6 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
                     >
                       {program.ctaLabel}
                     </button>
@@ -464,16 +464,16 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            MÓDULOS DE LONGEVIDAD — Warm Ivory Canvas #FBF8F3
+            MÓDULOS DE LONGEVIDAD — Warm Ivory Canvas #FAFAF8
         ===================================================================== */}
-        <section id="modulos" className="py-20 lg:py-28 bg-[#FBF8F3]">
+        <section id="modulos" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
-              <p className="text-sm font-medium text-[#8F6B28]">Personalización clínica</p>
-              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <p className="text-sm font-medium text-[#8C7444]">Personalización clínica</p>
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Módulos de longevidad
               </h2>
-              <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
+              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3.5">
                 Profundizaciones que personalizan tu programa según lo que más te limita.
               </p>
             </div>
@@ -492,24 +492,24 @@ export default function App() {
                       interestPreset: 'Programas y módulos',
                     })
                   }
-                  className="group bg-white rounded-2xl p-6 border border-[#E6DAC4] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C89F4B] hover:shadow-md cursor-pointer"
+                  className="group bg-white rounded-2xl p-6 border border-[#EEE5D7] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C9AB72] hover:shadow-md cursor-pointer"
                 >
                   <div>
-                    <div className="text-[#C29843] mb-5">
+                    <div className="text-[#C9AB72] mb-5">
                       <ModuleLineIcon type={mod.iconType} className="w-10 h-10" />
                     </div>
-                    <p className="text-xs font-semibold text-[#8F6B28] tracking-wide">
+                    <p className="text-xs font-semibold text-[#8C7444] tracking-wide">
                       {mod.programTag}
                     </p>
-                    <h3 className="font-display text-base font-semibold text-[#2B2217] leading-snug mt-1.5">
+                    <h3 className="font-display text-base font-semibold text-[#2D2D2D] leading-snug mt-1.5">
                       {mod.title}
                     </h3>
-                    <p className="text-sm text-[#665B4E] leading-relaxed mt-2.5">
+                    <p className="text-sm text-[#6B5C4E] leading-relaxed mt-2.5">
                       {mod.description}
                     </p>
                   </div>
 
-                  <div className="mt-6 pt-4 border-t border-[#F3ECE0]">
+                  <div className="mt-6 pt-4 border-t border-[#F7F0EB]">
                     <button
                       type="button"
                       onClick={(e) => {
@@ -523,7 +523,7 @@ export default function App() {
                           interestPreset: 'Programas y módulos',
                         });
                       }}
-                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8F6B28] group-hover:text-[#2B2217] transition-colors cursor-pointer"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8C7444] group-hover:text-[#2D2D2D] transition-colors cursor-pointer"
                     >
                       <span>{mod.linkLabel}</span>
                       <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
@@ -538,14 +538,14 @@ export default function App() {
         {/* =====================================================================
             TRATAMIENTOS Y PRUEBAS DE LONGEVIDAD — Exact Dentia 4-Card Services Grid
         ===================================================================== */}
-        <section id="tratamientos" className="py-20 lg:py-28 bg-[#F2EADF]">
+        <section id="tratamientos" className="py-20 lg:py-28 bg-[#F7F0EB]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-3xl mx-auto">
-              <p className="text-sm font-medium text-[#8F6B28]">Diagnóstico y terapias</p>
-              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <p className="text-sm font-medium text-[#8C7444]">Diagnóstico y terapias</p>
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Tratamientos y pruebas de longevidad
               </h2>
-              <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
+              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3.5">
                 Pruebas para conocer tu edad biológica real y terapias antienvejecimiento que frenan
                 los procesos que aceleran el envejecimiento, siempre pautadas y supervisadas por
                 nuestro equipo médico.
@@ -570,22 +570,22 @@ export default function App() {
                       });
                     }
                   }}
-                  className="group bg-white rounded-2xl p-7 border border-[#E6DAC4] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C89F4B] hover:shadow-md cursor-pointer"
+                  className="group bg-white rounded-2xl p-7 border border-[#EEE5D7] flex flex-col justify-between transition-all duration-200 hover:-translate-y-1 hover:border-[#C9AB72] hover:shadow-md cursor-pointer"
                 >
                   <div>
-                    <div className="text-[#C29843] mb-6 transition-transform duration-200 group-hover:scale-105 origin-left">
+                    <div className="text-[#C9AB72] mb-6 transition-transform duration-200 group-hover:scale-105 origin-left">
                       <TreatmentLineIcon type={item.iconType} className="w-12 h-12" />
                     </div>
-                    <h3 className="font-display text-lg font-semibold text-[#2B2217] tracking-tight">
+                    <h3 className="font-display text-lg font-semibold text-[#2D2D2D] tracking-tight">
                       {item.title}
                     </h3>
-                    <p className="text-sm text-[#665B4E] leading-relaxed mt-3">
+                    <p className="text-sm text-[#6B5C4E] leading-relaxed mt-3">
                       {item.description}
                     </p>
                   </div>
 
-                  <div className="mt-7 pt-4 border-t border-[#F3ECE0] flex items-center justify-between gap-3">
-                    <span className="text-sm font-medium text-[#8F6B28] group-hover:text-[#2B2217] transition-colors">
+                  <div className="mt-7 pt-4 border-t border-[#F7F0EB] flex items-center justify-between gap-3">
+                    <span className="text-sm font-medium text-[#8C7444] group-hover:text-[#2D2D2D] transition-colors">
                       {item.linkLabel}
                     </span>
                     <button
@@ -606,7 +606,7 @@ export default function App() {
                         }
                       }}
                       aria-label={item.linkLabel}
-                      className="w-9 h-9 rounded-full border border-[#DFD5C3] flex items-center justify-center text-[#7A6F61] group-hover:bg-[#C29843] group-hover:border-[#C29843] group-hover:text-white transition-colors duration-150 shrink-0 cursor-pointer"
+                      className="w-9 h-9 rounded-full border border-[#D4C4B0] flex items-center justify-center text-[#8D8D8D] group-hover:bg-[#C9AB72] group-hover:border-[#C9AB72] group-hover:text-white transition-colors duration-150 shrink-0 cursor-pointer"
                     >
                       <Plus className="w-4 h-4" />
                     </button>
@@ -618,16 +618,16 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            CTA INTERMEDIA — Deep Warm Bronze Banner #2F2518
+            CTA INTERMEDIA — Deep Warm Bronze Banner #2D2D2D
         ===================================================================== */}
-        <section className="py-16 lg:py-20 bg-[#2F2518]">
+        <section className="py-16 lg:py-20 bg-[#2D2D2D]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
                 <h2 className="font-serif text-[clamp(1.75rem,3vw,2.45rem)] font-semibold text-white leading-[1.2] tracking-tight text-balance">
                   Empieza hoy a sumar años de vida con salud
                 </h2>
-                <p className="text-[15px] text-[#E4D9C6] leading-[1.7] mt-4 max-w-2xl">
+                <p className="text-[15px] text-[#EEE5D7] leading-[1.7] mt-4 max-w-2xl">
                   En la valoración inicial un médico estudia tus síntomas, tus analíticas y tus
                   objetivos, te dice qué está acelerando tu envejecimiento y te propone un plan
                   claro para recuperar energía y salud. Sales sabiendo qué hacer, aunque decidas no
@@ -639,13 +639,13 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => openBooking('Valoración inicial')}
-                  className="px-6 py-3.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
+                  className="px-6 py-3.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
                 >
                   Reservar valoración inicial
                 </button>
                 <a
                   href="tel:+34613807963"
-                  className="inline-flex items-center gap-2.5 text-sm font-medium text-[#E2C073] hover:text-white transition-colors tabular-nums"
+                  className="inline-flex items-center gap-2.5 text-sm font-medium text-[#E8D4A8] hover:text-white transition-colors tabular-nums"
                 >
                   <Phone className="w-4 h-4" />
                   <span>Teléfono +34 613 80 79 63</span>
@@ -658,14 +658,14 @@ export default function App() {
         {/* =====================================================================
             EQUIPO MÉDICO EXPERTO EN LONGEVIDAD — Dentia Floating Nameplate Portraits
         ===================================================================== */}
-        <section id="equipo" className="py-20 lg:py-28 bg-[#FBF8F3]">
+        <section id="equipo" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
-              <p className="text-sm font-medium text-[#8F6B28]">Nuestro equipo</p>
-              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <p className="text-sm font-medium text-[#8C7444]">Nuestro equipo</p>
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Equipo médico experto en longevidad
               </h2>
-              <p className="text-[15px] text-[#5C5246] leading-relaxed mt-3.5">
+              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3.5">
                 Médicos especialistas en medicina antienvejecimiento, integrativa y preventiva que
                 coordinan tu plan.
               </p>
@@ -676,9 +676,9 @@ export default function App() {
                 <article
                   key={member.id}
                   onClick={() => setSelectedDoctor(member)}
-                  className="group relative rounded-2xl overflow-hidden bg-[#F2EADF] border border-[#E6DAC4] shadow-sm transition-transform duration-200 hover:-translate-y-1 cursor-pointer flex flex-col"
+                  className="group relative rounded-2xl overflow-hidden bg-[#F7F0EB] border border-[#EEE5D7] shadow-sm transition-transform duration-200 hover:-translate-y-1 cursor-pointer flex flex-col"
                 >
-                  <div className="relative aspect-[4/4.6] overflow-hidden bg-[#ECE3D3]">
+                  <div className="relative aspect-[4/4.6] overflow-hidden bg-[#EEE5D7]">
                     {member.image && (
                       <SafeImage
                         src={member.image}
@@ -687,15 +687,15 @@ export default function App() {
                       />
                     )}
                     {/* Signature Floating White Nameplate Card */}
-                    <div className="absolute inset-x-4 bottom-4 rounded-xl bg-white/95 backdrop-blur-sm p-4 shadow-sm border border-[#EFE7D8]">
-                      <h3 className="font-display text-base font-semibold text-[#2B2217] leading-tight">
+                    <div className="absolute inset-x-4 bottom-4 rounded-xl bg-white/95 backdrop-blur-sm p-4 shadow-sm border border-[#EEE5D7]">
+                      <h3 className="font-display text-base font-semibold text-[#2D2D2D] leading-tight">
                         {member.name}
                       </h3>
-                      <p className="text-xs font-medium text-[#8F6B28] mt-0.5">{member.role}</p>
-                      <p className="text-xs text-[#5C5246] leading-relaxed mt-2">
+                      <p className="text-xs font-medium text-[#8C7444] mt-0.5">{member.role}</p>
+                      <p className="text-xs text-[#6B5C4E] leading-relaxed mt-2">
                         {member.summary}
                       </p>
-                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#2B2217] group-hover:text-[#8F6B28] mt-3 transition-colors">
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#2D2D2D] group-hover:text-[#8C7444] mt-3 transition-colors">
                         <span>Ver perfil →</span>
                       </span>
                     </div>
@@ -708,7 +708,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setShowFullTeam(true)}
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#8F6B28] hover:text-[#2B2217] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer"
               >
                 <span>Ver todo el equipo →</span>
               </button>
@@ -717,13 +717,13 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            OPINIONES DE PACIENTES — Sand Beige Canvas #F2EADF
+            OPINIONES DE PACIENTES — Sand Beige Canvas #F7F0EB
         ===================================================================== */}
-        <section id="casos-exito" className="py-20 lg:py-28 bg-[#F2EADF]">
+        <section id="casos-exito" className="py-20 lg:py-28 bg-[#F7F0EB]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="text-center max-w-2xl mx-auto">
-              <p className="text-sm font-medium text-[#8F6B28]">Casos de éxito</p>
-              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+              <p className="text-sm font-medium text-[#8C7444]">Casos de éxito</p>
+              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Opiniones de pacientes
               </h2>
             </div>
@@ -732,17 +732,17 @@ export default function App() {
               {PATIENT_REVIEWS.map((review) => (
                 <article
                   key={review.id}
-                  className="bg-white rounded-2xl p-8 border border-[#E6DAC4] relative text-center flex flex-col items-center justify-between shadow-sm"
+                  className="bg-white rounded-2xl p-8 border border-[#EEE5D7] relative text-center flex flex-col items-center justify-between shadow-sm"
                 >
                   <span
                     aria-hidden="true"
-                    className="absolute top-5 left-6 font-display text-4xl leading-none font-bold text-[#C9A458] select-none"
+                    className="absolute top-5 left-6 font-display text-4xl leading-none font-bold text-[#C9AB72] select-none"
                   >
                     “
                   </span>
 
                   <div className="flex flex-col items-center">
-                    <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-[#E2C894] bg-[#F2EADF] mt-1 shrink-0">
+                    <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-[#E8D4A8] bg-[#F7F0EB] mt-1 shrink-0">
                       <SafeImage
                         src={review.avatar}
                         alt={`Foto de ${review.author}`}
@@ -751,7 +751,7 @@ export default function App() {
                     </div>
 
                     <div
-                      className="flex items-center gap-0.5 text-[#D8AC4E] mt-3.5"
+                      className="flex items-center gap-0.5 text-[#C9AB72] mt-3.5"
                       aria-label="5 de 5 estrellas en Google"
                     >
                       {Array.from({ length: 5 }).map((_, i) => (
@@ -759,12 +759,12 @@ export default function App() {
                       ))}
                     </div>
 
-                    <p className="text-sm text-[#4A4035] leading-relaxed mt-4">
+                    <p className="text-sm text-[#3A3A36] leading-relaxed mt-4">
                       «{review.quote}»
                     </p>
                   </div>
 
-                  <p className="text-xs font-medium text-[#7A6F61] mt-6 pt-4 border-t border-[#F3ECE0] w-full">
+                  <p className="text-xs font-medium text-[#8D8D8D] mt-6 pt-4 border-t border-[#F7F0EB] w-full">
                     {review.author}, {review.city}, reseña en Google
                   </p>
                 </article>
@@ -775,7 +775,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setCasesOpen(true)}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-white border border-[#DECFA9] hover:border-[#C29843] text-sm font-medium text-[#2B2217] hover:text-[#8F6B28] transition-colors cursor-pointer shadow-xs"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-white border border-[#D4C4B0] hover:border-[#C9AB72] text-sm font-medium text-[#2D2D2D] hover:text-[#8C7444] transition-colors cursor-pointer shadow-xs"
               >
                 <span>Ver casos de éxito con biomarcadores antes y después</span>
                 <ArrowRight className="w-4 h-4" />
@@ -785,18 +785,18 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            CÓMO TE ATENDEMOS — Warm Ivory #FBF8F3 + Asymmetric Clinic Photography
+            CÓMO TE ATENDEMOS — Warm Ivory #FAFAF8 + Asymmetric Clinic Photography
         ===================================================================== */}
-        <section id="como-te-atendemos" className="py-20 lg:py-28 bg-[#FBF8F3]">
+        <section id="como-te-atendemos" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
               {/* Left Copy + 3 Attendance Modalities */}
               <div className="lg:col-span-7">
-                <p className="text-sm font-medium text-[#8F6B28]">Atención flexible</p>
-                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <p className="text-sm font-medium text-[#8C7444]">Atención flexible</p>
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                   Cómo te atendemos: en clínica, en centros colaboradores u online
                 </h2>
-                <p className="text-[15px] text-[#5C5246] leading-[1.7] mt-4">
+                <p className="text-[15px] text-[#6B5C4E] leading-[1.7] mt-4">
                   El mismo equipo médico y el mismo seguimiento, estés en Alicante o en cualquier
                   punto de España.
                 </p>
@@ -805,19 +805,19 @@ export default function App() {
                   {ATTENDANCE_MODALITIES.map((mod, idx) => (
                     <div
                       key={mod.id}
-                      className="p-6 rounded-2xl bg-white border border-[#E6DAC4] flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-[#C89F4B] transition-colors"
+                      className="p-6 rounded-2xl bg-white border border-[#EEE5D7] flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-[#C9AB72] transition-colors"
                     >
                       <div className="flex items-start gap-4">
-                        <div className="w-10 h-10 rounded-full bg-[#F2EADF] text-[#9E7832] flex items-center justify-center shrink-0 mt-0.5">
+                        <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0 mt-0.5">
                           {idx === 0 && <Building2 className="w-5 h-5" />}
                           {idx === 1 && <MapPinned className="w-5 h-5" />}
                           {idx === 2 && <Video className="w-5 h-5" />}
                         </div>
                         <div>
-                          <h3 className="font-display text-base font-semibold text-[#2B2217]">
+                          <h3 className="font-display text-base font-semibold text-[#2D2D2D]">
                             {mod.title}
                           </h3>
-                          <p className="text-sm text-[#5C5246] leading-relaxed mt-1">
+                          <p className="text-sm text-[#6B5C4E] leading-relaxed mt-1">
                             {mod.description}
                           </p>
                           <button
@@ -834,7 +834,7 @@ export default function App() {
                                 openBooking('Valoración inicial', 'Online en toda España');
                               }
                             }}
-                            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8F6B28] hover:text-[#2B2217] mt-2.5 transition-colors cursor-pointer"
+                            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8C7444] hover:text-[#2D2D2D] mt-2.5 transition-colors cursor-pointer"
                           >
                             <span>{mod.linkLabel}</span>
                             <ArrowRight className="w-3.5 h-3.5" />
@@ -849,7 +849,7 @@ export default function App() {
               {/* Right: Signature Staggered Luxury Clinic Photography */}
               <div className="lg:col-span-5">
                 <div className="space-y-5">
-                  <div className="rounded-2xl overflow-hidden shadow-md border border-[#E6DAC4] bg-[#F2EADF]">
+                  <div className="rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
                     <SafeImage
                       src={ANANTUM_IMAGES.therapyNad}
                       alt="Sala privada de terapias intravenosas NAD+ en ANANTUM Clinics Alicante"
@@ -857,17 +857,17 @@ export default function App() {
                     />
                   </div>
                   <div className="grid grid-cols-12 gap-4 items-center">
-                    <div className="col-span-7 rounded-2xl overflow-hidden shadow-md border border-[#E6DAC4] bg-[#F2EADF]">
+                    <div className="col-span-7 rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
                       <SafeImage
                         src={ANANTUM_IMAGES.consultationSuite}
                         alt="Consulta médica integrativa en Playa de San Juan, Alicante"
                         className="w-full aspect-[4/3] object-cover object-center"
                       />
                     </div>
-                    <div className="col-span-5 rounded-2xl bg-[#2F2518] text-white p-5 border border-[#D9B668]/25">
-                      <p className="text-xs font-medium text-[#E2C073]">Playa de San Juan</p>
+                    <div className="col-span-5 rounded-2xl bg-[#2D2D2D] text-white p-5 border border-[#E8D4A8]/25">
+                      <p className="text-xs font-medium text-[#E8D4A8]">Playa de San Juan</p>
                       <p className="font-display text-lg font-semibold mt-1">Alicante</p>
-                      <p className="text-xs text-[#DDD2BF] mt-1.5 leading-relaxed">
+                      <p className="text-xs text-[#D4C4B0] mt-1.5 leading-relaxed">
                         Atención presencial, centros en España y videoconsulta online.
                       </p>
                     </div>
@@ -879,14 +879,14 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            PREGUNTAS FRECUENTES — Sand Beige Canvas #F2EADF (All 5 Verbatim)
+            PREGUNTAS FRECUENTES — Sand Beige Canvas #F7F0EB (All 5 Verbatim)
         ===================================================================== */}
-        <section id="preguntas" className="py-20 lg:py-28 bg-[#F2EADF]">
+        <section id="preguntas" className="py-20 lg:py-28 bg-[#F7F0EB]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
               <div className="lg:col-span-4 lg:sticky lg:top-28">
-                <p className="text-sm font-medium text-[#8F6B28]">Todo lo que necesitas saber</p>
-                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <p className="text-sm font-medium text-[#8C7444]">Todo lo que necesitas saber</p>
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                   Preguntas frecuentes
                 </h2>
                 <button
@@ -896,7 +896,7 @@ export default function App() {
                       prev.length === FAQ_ITEMS.length ? [FAQ_ITEMS[0].id] : FAQ_ITEMS.map((f) => f.id),
                     )
                   }
-                  className="mt-5 text-xs font-semibold text-[#8F6B28] hover:text-[#2B2217] underline underline-offset-4 cursor-pointer"
+                  className="mt-5 text-xs font-semibold text-[#8C7444] hover:text-[#2D2D2D] underline underline-offset-4 cursor-pointer"
                 >
                   {openFaqIds.length === FAQ_ITEMS.length
                     ? 'Contraer respuestas'
@@ -904,7 +904,7 @@ export default function App() {
                 </button>
               </div>
 
-              <div className="lg:col-span-8 divide-y divide-[#DFD2BC] border-t border-b border-[#DFD2BC]">
+              <div className="lg:col-span-8 divide-y divide-[#D4C4B0] border-t border-b border-[#D4C4B0]">
                 {FAQ_ITEMS.map((faq) => {
                   const isOpen = openFaqIds.includes(faq.id);
                   return (
@@ -913,19 +913,19 @@ export default function App() {
                         type="button"
                         onClick={() => toggleFaq(faq.id)}
                         aria-expanded={isOpen}
-                        className="w-full py-5 flex items-center justify-between gap-4 text-left group cursor-pointer focus-visible:outline-none focus-visible:text-[#8F6B28]"
+                        className="w-full py-5 flex items-center justify-between gap-4 text-left group cursor-pointer focus-visible:outline-none focus-visible:text-[#8C7444]"
                       >
-                        <h3 className="font-display text-[16px] sm:text-[17px] font-semibold text-[#2B2217] group-hover:text-[#8F6B28] transition-colors">
+                        <h3 className="font-display text-[16px] sm:text-[17px] font-semibold text-[#2D2D2D] group-hover:text-[#8C7444] transition-colors">
                           {faq.question}
                         </h3>
                         <ChevronDown
-                          className={`w-4 h-4 text-[#9E7832] shrink-0 transition-transform duration-200 ${
+                          className={`w-4 h-4 text-[#8C7444] shrink-0 transition-transform duration-200 ${
                             isOpen ? 'rotate-180' : ''
                           }`}
                         />
                       </button>
                       {isOpen && (
-                        <div className="pb-6 pr-4 space-y-3 text-sm sm:text-[15px] text-[#4E4438] leading-[1.72]">
+                        <div className="pb-6 pr-4 space-y-3 text-sm sm:text-[15px] text-[#3A3A36] leading-[1.72]">
                           {faq.paragraphs.map((paragraph, pIdx) => (
                             <p key={pIdx}>{paragraph}</p>
                           ))}
@@ -940,29 +940,29 @@ export default function App() {
         </section>
 
         {/* =====================================================================
-            PIDE INFORMACIÓN — Contact Details + Full Validated Form (#FBF8F3)
+            PIDE INFORMACIÓN — Contact Details + Full Validated Form (#FAFAF8)
         ===================================================================== */}
-        <section id="pide-informacion" className="py-20 lg:py-28 bg-[#FBF8F3]">
+        <section id="pide-informacion" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
               {/* Left: Clinic Address, Contact & Exact Hours */}
               <div className="lg:col-span-5">
-                <p className="text-sm font-medium text-[#8F6B28]">Contacto directo</p>
-                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2B2217] leading-[1.18] tracking-tight mt-2 text-balance">
+                <p className="text-sm font-medium text-[#8C7444]">Contacto directo</p>
+                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                   Pide información
                 </h2>
-                <p className="text-[15px] text-[#5C5246] leading-[1.7] mt-3.5">
+                <p className="text-[15px] text-[#6B5C4E] leading-[1.7] mt-3.5">
                   Déjanos tus datos y el equipo médico te contacta para resolver tus dudas o
                   reservar tu valoración inicial.
                 </p>
 
-                <div className="mt-8 space-y-5 pt-7 border-t border-[#E6DAC4]">
+                <div className="mt-8 space-y-5 pt-7 border-t border-[#EEE5D7]">
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-full bg-[#F2EADF] text-[#9E7832] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0">
                       <MapPin className="w-4 h-4" />
                     </div>
-                    <div className="text-sm text-[#4A4035] leading-relaxed">
-                      <p className="font-semibold text-[#2B2217]">
+                    <div className="text-sm text-[#3A3A36] leading-relaxed">
+                      <p className="font-semibold text-[#2D2D2D]">
                         C/ Maestro José Garberí Serrano, 15, B
                       </p>
                       <p>03540 Alicante (Playa de San Juan)</p>
@@ -970,13 +970,13 @@ export default function App() {
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-full bg-[#F2EADF] text-[#9E7832] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div className="text-sm">
                       <a
                         href="tel:+34613807963"
-                        className="font-semibold text-[#2B2217] hover:text-[#8F6B28] transition-colors tabular-nums"
+                        className="font-semibold text-[#2D2D2D] hover:text-[#8C7444] transition-colors tabular-nums"
                       >
                         +34 613 80 79 63
                       </a>
@@ -984,13 +984,13 @@ export default function App() {
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-full bg-[#F2EADF] text-[#9E7832] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0">
                       <Mail className="w-4 h-4" />
                     </div>
                     <div className="text-sm">
                       <a
                         href="mailto:info@anantumclinics.com"
-                        className="font-semibold text-[#2B2217] hover:text-[#8F6B28] transition-colors"
+                        className="font-semibold text-[#2D2D2D] hover:text-[#8C7444] transition-colors"
                       >
                         info@anantumclinics.com
                       </a>
@@ -998,10 +998,10 @@ export default function App() {
                   </div>
 
                   <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-full bg-[#F2EADF] text-[#9E7832] flex items-center justify-center shrink-0">
+                    <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0">
                       <Clock className="w-4 h-4" />
                     </div>
-                    <div className="text-sm text-[#5C5246] space-y-1 leading-relaxed">
+                    <div className="text-sm text-[#6B5C4E] space-y-1 leading-relaxed">
                       <p>Lunes, martes, miércoles y viernes: 10:00 a 14:00 y 16:00 a 20:00</p>
                       <p>Jueves: 10:00 a 14:00</p>
                       <p>Sábado y domingo: cerrado</p>
@@ -1012,19 +1012,19 @@ export default function App() {
 
               {/* Right: Complete Contact Form */}
               <div className="lg:col-span-7">
-                <div className="bg-white rounded-2xl p-7 sm:p-9 border border-[#E6DAC4] shadow-sm">
+                <div className="bg-white rounded-2xl p-7 sm:p-9 border border-[#EEE5D7] shadow-sm">
                   {contactSubmitted ? (
                     <div className="py-10 text-center">
-                      <div className="w-14 h-14 mx-auto rounded-full bg-[#F2EADF] border border-[#DFD2BA] flex items-center justify-center text-[#9E7832] mb-4">
+                      <div className="w-14 h-14 mx-auto rounded-full bg-[#F7F0EB] border border-[#D4C4B0] flex items-center justify-center text-[#8C7444] mb-4">
                         <Check className="w-7 h-7" />
                       </div>
-                      <h3 className="font-display text-xl font-semibold text-[#2B2217]">
+                      <h3 className="font-display text-xl font-semibold text-[#2D2D2D]">
                         Mensaje enviado correctamente
                       </h3>
-                      <p className="text-sm text-[#5C5246] mt-2 max-w-md mx-auto leading-relaxed">
-                        Gracias, <span className="font-medium text-[#2B2217]">{contactName}</span>.
+                      <p className="text-sm text-[#6B5C4E] mt-2 max-w-md mx-auto leading-relaxed">
+                        Gracias, <span className="font-medium text-[#2D2D2D]">{contactName}</span>.
                         Hemos recibido tu consulta sobre{' '}
-                        <span className="font-medium text-[#2B2217]">{contactInterest}</span> y el
+                        <span className="font-medium text-[#2D2D2D]">{contactInterest}</span> y el
                         equipo médico de ANANTUM Clinics te contactará muy pronto.
                       </p>
                       <button
@@ -1037,7 +1037,7 @@ export default function App() {
                           setContactMessage('');
                           setContactPrivacy(false);
                         }}
-                        className="mt-6 px-5 py-2.5 rounded-md border border-[#DFD2BC] text-sm font-medium text-[#4A4035] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+                        className="mt-6 px-5 py-2.5 rounded-md border border-[#D4C4B0] text-sm font-medium text-[#3A3A36] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
                       >
                         Enviar otra consulta
                       </button>
@@ -1045,7 +1045,7 @@ export default function App() {
                   ) : (
                     <form onSubmit={handleContactSubmit} className="space-y-4" noValidate>
                       {contactError && (
-                        <div className="px-4 py-3 rounded-lg bg-[#F7ECE6] border border-[#DDBCA8] text-xs font-medium text-[#8B3E1E]">
+                        <div className="px-4 py-3 rounded-lg bg-[#F5E3D0] border border-[#F5E3D0] text-xs font-medium text-[#8B3E1E]">
                           {contactError}
                         </div>
                       )}
@@ -1054,7 +1054,7 @@ export default function App() {
                         <div>
                           <label
                             htmlFor="c-name"
-                            className="block text-xs font-medium text-[#4A4035] mb-1.5"
+                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
                           >
                             Nombre
                           </label>
@@ -1064,14 +1064,14 @@ export default function App() {
                             value={contactName}
                             onChange={(e) => setContactName(e.target.value)}
                             placeholder="Tu nombre"
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FBF8F3] border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:bg-white focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                           />
                         </div>
 
                         <div>
                           <label
                             htmlFor="c-phone"
-                            className="block text-xs font-medium text-[#4A4035] mb-1.5"
+                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
                           >
                             Teléfono
                           </label>
@@ -1081,7 +1081,7 @@ export default function App() {
                             value={contactPhone}
                             onChange={(e) => setContactPhone(e.target.value)}
                             placeholder="+34 600 000 000"
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FBF8F3] border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:bg-white focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                           />
                         </div>
                       </div>
@@ -1090,7 +1090,7 @@ export default function App() {
                         <div>
                           <label
                             htmlFor="c-email"
-                            className="block text-xs font-medium text-[#4A4035] mb-1.5"
+                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
                           >
                             Email
                           </label>
@@ -1100,14 +1100,14 @@ export default function App() {
                             value={contactEmail}
                             onChange={(e) => setContactEmail(e.target.value)}
                             placeholder="tu@email.com"
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FBF8F3] border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:bg-white focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                           />
                         </div>
 
                         <div>
                           <label
                             htmlFor="c-interest"
-                            className="block text-xs font-medium text-[#4A4035] mb-1.5"
+                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
                           >
                             ¿Qué te interesa?
                           </label>
@@ -1115,7 +1115,7 @@ export default function App() {
                             id="c-interest"
                             value={contactInterest}
                             onChange={(e) => setContactInterest(e.target.value)}
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FBF8F3] border border-[#E2D8C7] text-[#2B2217] focus:outline-none focus:bg-white focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                           >
                             {INTEREST_OPTIONS.map((opt) => (
                               <option key={opt} value={opt}>
@@ -1129,7 +1129,7 @@ export default function App() {
                       <div>
                         <label
                           htmlFor="c-message"
-                          className="block text-xs font-medium text-[#4A4035] mb-1.5"
+                          className="block text-xs font-medium text-[#3A3A36] mb-1.5"
                         >
                           Mensaje
                         </label>
@@ -1139,7 +1139,7 @@ export default function App() {
                           value={contactMessage}
                           onChange={(e) => setContactMessage(e.target.value)}
                           placeholder="Cuéntanos en qué podemos ayudarte..."
-                          className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FBF8F3] border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:bg-white focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20 resize-none"
+                          className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20 resize-none"
                         />
                       </div>
 
@@ -1149,14 +1149,14 @@ export default function App() {
                           type="checkbox"
                           checked={contactPrivacy}
                           onChange={(e) => setContactPrivacy(e.target.checked)}
-                          className="mt-1 rounded border-[#D4C6AE] accent-[#C29843] cursor-pointer"
+                          className="mt-1 rounded border-[#D4C4B0] accent-[#C9AB72] cursor-pointer"
                         />
-                        <label htmlFor="c-privacy" className="text-xs text-[#5C5246] leading-relaxed cursor-pointer">
+                        <label htmlFor="c-privacy" className="text-xs text-[#6B5C4E] leading-relaxed cursor-pointer">
                           He leído y acepto la{' '}
                           <button
                             type="button"
                             onClick={() => setLegalDoc('privacy')}
-                            className="underline text-[#8F6B28] hover:text-[#2B2217] cursor-pointer"
+                            className="underline text-[#8C7444] hover:text-[#2D2D2D] cursor-pointer"
                           >
                             política de privacidad
                           </button>
@@ -1166,7 +1166,7 @@ export default function App() {
                       <div className="pt-2">
                         <button
                           type="submit"
-                          className="px-8 py-3 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors duration-150 cursor-pointer shadow-sm whitespace-nowrap"
+                          className="px-8 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer shadow-sm whitespace-nowrap"
                         >
                           Enviar
                         </button>
@@ -1182,7 +1182,7 @@ export default function App() {
         {/* =====================================================================
             PRE-FOOTER GOLDEN CTA BAND (Signature Dentia Satin Gold Band)
         ===================================================================== */}
-        <section className="bg-gradient-to-r from-[#C89F4B] via-[#B88E3C] to-[#A47C2F] py-12 lg:py-14">
+        <section className="bg-gradient-to-r from-[#C9AB72] via-[#C9AB72] to-[#8C7444] py-12 lg:py-14">
           <div className="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
             <h2 className="font-serif text-2xl sm:text-[26px] font-semibold text-white tracking-tight text-center sm:text-left">
               Empieza hoy a sumar años de vida con salud
@@ -1190,7 +1190,7 @@ export default function App() {
             <button
               type="button"
               onClick={() => openBooking('Valoración inicial')}
-              className="px-6 py-3 rounded-md border border-white/70 text-white hover:bg-white hover:text-[#2B2217] text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
+              className="px-6 py-3 rounded-md border border-white/70 text-white hover:bg-white hover:text-[#2D2D2D] text-sm font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer"
             >
               Reservar valoración inicial
             </button>
@@ -1199,9 +1199,9 @@ export default function App() {
       </main>
 
       {/* =====================================================================
-          PIE DE PÁGINA — Deep Warm Bronze #231B11
+          PIE DE PÁGINA — Deep Warm Bronze #2D2D2D
       ===================================================================== */}
-      <footer className="bg-[#231B11] text-[#D2C5AE] pt-16 pb-8">
+      <footer className="bg-[#2D2D2D] text-[#D4C4B0] pt-16 pb-8">
         <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
             {/* Column 1: ANANTUM Clinics Contact */}
@@ -1210,18 +1210,18 @@ export default function App() {
                 href="#inicio"
                 className="inline-flex items-center gap-2.5 text-white whitespace-nowrap"
               >
-                <BrandLogoMark className="w-7 h-7 text-[#E2C073]" />
+                <BrandLogoMark className="w-7 h-7 text-[#E8D4A8]" />
                 <span className="font-display text-xl font-semibold tracking-tight">
                   ANANTUM Clinics
                 </span>
               </a>
 
-              <div className="mt-5 space-y-2 text-sm text-[#C4B7A0]">
+              <div className="mt-5 space-y-2 text-sm text-[#D4C4B0]">
                 <p>C/ Maestro José Garberí Serrano, 15, B, 03540 Alicante</p>
                 <p>
                   <a
                     href="tel:+34613807963"
-                    className="hover:text-[#E2C073] transition-colors tabular-nums"
+                    className="hover:text-[#E8D4A8] transition-colors tabular-nums"
                   >
                     +34 613 80 79 63
                   </a>
@@ -1229,7 +1229,7 @@ export default function App() {
                 <p>
                   <a
                     href="mailto:info@anantumclinics.com"
-                    className="hover:text-[#E2C073] transition-colors"
+                    className="hover:text-[#E8D4A8] transition-colors"
                   >
                     info@anantumclinics.com
                   </a>
@@ -1240,7 +1240,7 @@ export default function App() {
             {/* Column 2: Horario */}
             <div className="md:col-span-4">
               <h3 className="font-display text-sm font-semibold text-white mb-4">Horario</h3>
-              <div className="space-y-2 text-sm text-[#C4B7A0] leading-relaxed">
+              <div className="space-y-2 text-sm text-[#D4C4B0] leading-relaxed">
                 <p>Lunes, martes, miércoles y viernes: 10:00 a 14:00 y 16:00 a 20:00</p>
                 <p>Jueves: 10:00 a 14:00</p>
                 <p>Sábado y domingo: cerrado</p>
@@ -1250,29 +1250,29 @@ export default function App() {
             {/* Column 3: Quick Links */}
             <div className="md:col-span-3">
               <h3 className="font-display text-sm font-semibold text-white mb-4">Navegación</h3>
-              <ul className="space-y-2 text-sm text-[#C4B7A0]">
+              <ul className="space-y-2 text-sm text-[#D4C4B0]">
                 <li>
-                  <a href="#sobre-anantum" className="hover:text-[#E2C073] transition-colors">
+                  <a href="#sobre-anantum" className="hover:text-[#E8D4A8] transition-colors">
                     Sobre ANANTUM
                   </a>
                 </li>
                 <li>
-                  <a href="#programas" className="hover:text-[#E2C073] transition-colors">
+                  <a href="#programas" className="hover:text-[#E8D4A8] transition-colors">
                     Programas
                   </a>
                 </li>
                 <li>
-                  <a href="#tratamientos" className="hover:text-[#E2C073] transition-colors">
+                  <a href="#tratamientos" className="hover:text-[#E8D4A8] transition-colors">
                     Tratamientos
                   </a>
                 </li>
                 <li>
-                  <a href="#casos-exito" className="hover:text-[#E2C073] transition-colors">
+                  <a href="#casos-exito" className="hover:text-[#E8D4A8] transition-colors">
                     Casos de éxito
                   </a>
                 </li>
                 <li>
-                  <a href="#preguntas" className="hover:text-[#E2C073] transition-colors">
+                  <a href="#preguntas" className="hover:text-[#E8D4A8] transition-colors">
                     Preguntas frecuentes
                   </a>
                 </li>
@@ -1281,14 +1281,14 @@ export default function App() {
           </div>
 
           {/* Bottom Legal Row */}
-          <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#A89A84]">
+          <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8D8D8D]">
             <p>© 2026 ANANTUM Clinics</p>
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
-              <span className="text-[#C4B7A0]">Información legal:</span>
+              <span className="text-[#D4C4B0]">Información legal:</span>
               <button
                 type="button"
                 onClick={() => setLegalDoc('legal')}
-                className="hover:text-[#E2C073] transition-colors cursor-pointer"
+                className="hover:text-[#E8D4A8] transition-colors cursor-pointer"
               >
                 Aviso legal
               </button>
@@ -1296,7 +1296,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setLegalDoc('privacy')}
-                className="hover:text-[#E2C073] transition-colors cursor-pointer"
+                className="hover:text-[#E8D4A8] transition-colors cursor-pointer"
               >
                 Política de privacidad
               </button>
@@ -1304,7 +1304,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setLegalDoc('cookies')}
-                className="hover:text-[#E2C073] transition-colors cursor-pointer"
+                className="hover:text-[#E8D4A8] transition-colors cursor-pointer"
               >
                 Política de cookies
               </button>
@@ -1312,7 +1312,7 @@ export default function App() {
                 type="button"
                 onClick={scrollToTop}
                 aria-label="Volver arriba"
-                className="ml-2 w-9 h-9 rounded-full bg-[#C29843] hover:bg-[#A88134] text-white flex items-center justify-center transition-colors cursor-pointer shadow-sm"
+                className="ml-2 w-9 h-9 rounded-full bg-[#C9AB72] hover:bg-[#8C7444] text-white flex items-center justify-center transition-colors cursor-pointer shadow-sm"
               >
                 <ArrowUp className="w-4 h-4" />
               </button>

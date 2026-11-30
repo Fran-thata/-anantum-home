@@ -54,7 +54,7 @@ export function LongevityLineIcon({
             strokeWidth="1.6"
             strokeLinecap="round"
           />
-          <circle cx="28" cy="28" r="5" fill="#FBF8F3" stroke="currentColor" strokeWidth="1.65" />
+          <circle cx="28" cy="28" r="5" fill="#FAFAF8" stroke="currentColor" strokeWidth="1.65" />
           <path d="M28 10V14M28 42V46M10 28H14M42 28H46" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
         </svg>
       );
@@ -63,9 +63,9 @@ export function LongevityLineIcon({
         <svg viewBox="0 0 56 56" fill="none" className={className} aria-hidden="true">
           <rect x="11" y="11" width="34" height="34" rx="10" stroke="currentColor" strokeWidth="1.65" />
           <path d="M19 22H37M19 28H37M19 34H37" stroke="currentColor" strokeWidth="1.55" strokeLinecap="round" />
-          <circle cx="24" cy="22" r="2.6" fill="#FBF8F3" stroke="currentColor" strokeWidth="1.6" />
-          <circle cx="33" cy="28" r="2.6" fill="#FBF8F3" stroke="currentColor" strokeWidth="1.6" />
-          <circle cx="26" cy="34" r="2.6" fill="#FBF8F3" stroke="currentColor" strokeWidth="1.6" />
+          <circle cx="24" cy="22" r="2.6" fill="#FAFAF8" stroke="currentColor" strokeWidth="1.6" />
+          <circle cx="33" cy="28" r="2.6" fill="#FAFAF8" stroke="currentColor" strokeWidth="1.6" />
+          <circle cx="26" cy="34" r="2.6" fill="#FAFAF8" stroke="currentColor" strokeWidth="1.6" />
         </svg>
       );
     case 'focus':

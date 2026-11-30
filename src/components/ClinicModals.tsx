@@ -98,7 +98,7 @@ export function BookingModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1C160E]/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="booking-modal-title"
@@ -106,10 +106,10 @@ export function BookingModal({
         if (e.target === e.currentTarget) resetAndClose();
       }}
     >
-      <div className="relative w-full max-w-lg rounded-2xl bg-[#FBF8F3] border border-[#E5DCCB] shadow-2xl overflow-hidden">
-        <div className="flex items-center justify-between px-6 py-5 bg-[#2F2518] text-white">
+      <div className="relative w-full max-w-lg rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl overflow-hidden">
+        <div className="flex items-center justify-between px-6 py-5 bg-[#2D2D2D] text-white">
           <div>
-            <p className="text-xs font-medium text-[#E2C073]">ANANTUM Clinics</p>
+            <p className="text-xs font-medium text-[#E8D4A8]">ANANTUM Clinics</p>
             <h3 id="booking-modal-title" className="text-xl font-semibold tracking-tight mt-0.5">
               Reservar valoración inicial
             </h3>
@@ -127,19 +127,19 @@ export function BookingModal({
         <div className="p-6 max-h-[82vh] overflow-y-auto">
           {submitted ? (
             <div className="py-6 text-center">
-              <div className="w-14 h-14 mx-auto rounded-full bg-[#F2EADF] border border-[#DFD2BA] flex items-center justify-center text-[#9E7832] mb-4">
+              <div className="w-14 h-14 mx-auto rounded-full bg-[#F7F0EB] border border-[#D4C4B0] flex items-center justify-center text-[#8C7444] mb-4">
                 <Check className="w-7 h-7" />
               </div>
-              <h4 className="text-xl font-semibold text-[#2B2217]">Solicitud recibida</h4>
-              <p className="text-sm text-[#5C5246] mt-2 max-w-sm mx-auto leading-relaxed">
-                Gracias, <span className="font-medium text-[#2B2217]">{name}</span>. Nuestro equipo
+              <h4 className="text-xl font-semibold text-[#2D2D2D]">Solicitud recibida</h4>
+              <p className="text-sm text-[#6B5C4E] mt-2 max-w-sm mx-auto leading-relaxed">
+                Gracias, <span className="font-medium text-[#2D2D2D]">{name}</span>. Nuestro equipo
                 médico y Care Manager se pondrán en contacto contigo para coordinar tu{' '}
-                <span className="font-medium text-[#2B2217]">{interest}</span> ({modality}).
+                <span className="font-medium text-[#2D2D2D]">{interest}</span> ({modality}).
               </p>
               <button
                 type="button"
                 onClick={resetAndClose}
-                className="mt-6 px-6 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors cursor-pointer"
+                className="mt-6 px-6 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors cursor-pointer"
               >
                 Volver a ANANTUM Clinics
               </button>
@@ -147,59 +147,59 @@ export function BookingModal({
           ) : (
             <form onSubmit={handleSubmit} className="space-y-4" noValidate>
               {error && (
-                <div className="px-4 py-3 rounded-lg bg-[#F7ECE6] border border-[#DDBCA8] text-xs font-medium text-[#8B3E1E]">
+                <div className="px-4 py-3 rounded-lg bg-[#F5E3D0] border border-[#F5E3D0] text-xs font-medium text-[#8B3E1E]">
                   {error}
                 </div>
               )}
 
               <div>
-                <label htmlFor="modal-name" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                <label htmlFor="modal-name" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                   Nombre
                 </label>
                 <div className="relative">
-                  <User className="w-4 h-4 text-[#9E8A6E] absolute left-3.5 top-1/2 -translate-y-1/2" />
+                  <User className="w-4 h-4 text-[#8D8D8D] absolute left-3.5 top-1/2 -translate-y-1/2" />
                   <input
                     id="modal-name"
                     type="text"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Tu nombre completo"
-                    className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                    className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="modal-phone" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                  <label htmlFor="modal-phone" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                     Teléfono
                   </label>
                   <div className="relative">
-                    <Phone className="w-4 h-4 text-[#9E8A6E] absolute left-3.5 top-1/2 -translate-y-1/2" />
+                    <Phone className="w-4 h-4 text-[#8D8D8D] absolute left-3.5 top-1/2 -translate-y-1/2" />
                     <input
                       id="modal-phone"
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+34 600 000 000"
-                      className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                      className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label htmlFor="modal-email" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                  <label htmlFor="modal-email" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                     Email
                   </label>
                   <div className="relative">
-                    <Mail className="w-4 h-4 text-[#9E8A6E] absolute left-3.5 top-1/2 -translate-y-1/2" />
+                    <Mail className="w-4 h-4 text-[#8D8D8D] absolute left-3.5 top-1/2 -translate-y-1/2" />
                     <input
                       id="modal-email"
                       type="email"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="nombre@correo.com"
-                      className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                      className="w-full pl-10 pr-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                     />
                   </div>
                 </div>
@@ -207,14 +207,14 @@ export function BookingModal({
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="modal-interest" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                  <label htmlFor="modal-interest" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                     ¿Qué te interesa?
                   </label>
                   <select
                     id="modal-interest"
                     value={interest}
                     onChange={(e) => setInterest(e.target.value)}
-                    className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] focus:outline-none focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                    className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] focus:outline-none focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                   >
                     {INTEREST_OPTIONS.map((opt) => (
                       <option key={opt} value={opt}>
@@ -225,14 +225,14 @@ export function BookingModal({
                 </div>
 
                 <div>
-                  <label htmlFor="modal-modality" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                  <label htmlFor="modal-modality" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                     Modalidad
                   </label>
                   <select
                     id="modal-modality"
                     value={modality}
                     onChange={(e) => setModality(e.target.value)}
-                    className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] focus:outline-none focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20"
+                    className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] focus:outline-none focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
                   >
                     <option value="Presencial en Alicante">Presencial en Alicante</option>
                     <option value="Centros colaboradores en España">Centros colaboradores en España</option>
@@ -242,7 +242,7 @@ export function BookingModal({
               </div>
 
               <div>
-                <label htmlFor="modal-message" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                <label htmlFor="modal-message" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                   Mensaje
                 </label>
                 <textarea
@@ -251,16 +251,16 @@ export function BookingModal({
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="Cuéntanos brevemente tus objetivos o dudas..."
-                  className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] placeholder:text-[#A49888] focus:outline-none focus:border-[#C29843] focus:ring-2 focus:ring-[#C29843]/20 resize-none"
+                  className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20 resize-none"
                 />
               </div>
 
-              <label className="flex items-start gap-2.5 text-xs text-[#5C5246] cursor-pointer">
+              <label className="flex items-start gap-2.5 text-xs text-[#6B5C4E] cursor-pointer">
                 <input
                   type="checkbox"
                   checked={acceptedPrivacy}
                   onChange={(e) => setAcceptedPrivacy(e.target.checked)}
-                  className="mt-0.5 rounded border-[#D4C6AE] accent-[#C29843]"
+                  className="mt-0.5 rounded border-[#D4C4B0] accent-[#C9AB72]"
                 />
                 <span>He leído y acepto la política de privacidad</span>
               </label>
@@ -269,13 +269,13 @@ export function BookingModal({
                 <button
                   type="button"
                   onClick={resetAndClose}
-                  className="px-4 py-2.5 rounded-md text-sm font-medium text-[#5C5246] hover:text-[#2B2217] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+                  className="px-4 py-2.5 rounded-md text-sm font-medium text-[#6B5C4E] hover:text-[#2D2D2D] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
                 >
                   Cancelar
                 </button>
                 <button
                   type="submit"
-                  className="px-6 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors shadow-sm cursor-pointer whitespace-nowrap"
+                  className="px-6 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors shadow-sm cursor-pointer whitespace-nowrap"
                 >
                   Enviar
                 </button>
@@ -361,7 +361,7 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1C160E]/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="biotest-modal-title"
@@ -369,10 +369,10 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-xl rounded-2xl bg-[#FBF8F3] border border-[#E5DCCB] shadow-2xl overflow-hidden">
-        <div className="flex items-center justify-between px-6 py-5 bg-[#2F2518] text-white">
+      <div className="relative w-full max-w-xl rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl overflow-hidden">
+        <div className="flex items-center justify-between px-6 py-5 bg-[#2D2D2D] text-white">
           <div>
-            <p className="text-xs font-medium text-[#E2C073]">Cuestionario orientativo gratuito</p>
+            <p className="text-xs font-medium text-[#E8D4A8]">Cuestionario orientativo gratuito</p>
             <h3 id="biotest-modal-title" className="text-xl font-semibold tracking-tight mt-0.5">
               Test de edad biológica
             </h3>
@@ -390,24 +390,24 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
         <div className="p-6 max-h-[82vh] overflow-y-auto">
           {showResult ? (
             <div className="py-4 text-center">
-              <p className="text-xs font-medium text-[#8F6B28]">Estimación inicial orientativa</p>
-              <div className="mt-4 inline-flex items-baseline gap-6 px-8 py-5 rounded-2xl bg-[#F2EADF] border border-[#E2D4BC]">
+              <p className="text-xs font-medium text-[#8C7444]">Estimación inicial orientativa</p>
+              <div className="mt-4 inline-flex items-baseline gap-6 px-8 py-5 rounded-2xl bg-[#F7F0EB] border border-[#D4C4B0]">
                 <div>
-                  <p className="text-xs text-[#6E6253]">Edad cronológica</p>
-                  <p className="font-display text-2xl font-semibold text-[#2B2217] tabular-nums mt-1">
+                  <p className="text-xs text-[#6B5C4E]">Edad cronológica</p>
+                  <p className="font-display text-2xl font-semibold text-[#2D2D2D] tabular-nums mt-1">
                     {numericAge} años
                   </p>
                 </div>
-                <div className="h-10 w-px bg-[#D7C7AC]" />
+                <div className="h-10 w-px bg-[#D4C4B0]" />
                 <div>
-                  <p className="text-xs text-[#8F6B28]">Ritmo biológico estimado</p>
-                  <p className="font-display text-3xl font-bold text-[#9E7832] tabular-nums mt-1">
+                  <p className="text-xs text-[#8C7444]">Ritmo biológico estimado</p>
+                  <p className="font-display text-3xl font-bold text-[#8C7444] tabular-nums mt-1">
                     {estimatedBioAge} años
                   </p>
                 </div>
               </div>
 
-              <p className="text-sm text-[#5C5246] leading-relaxed mt-5 max-w-md mx-auto">
+              <p className="text-sm text-[#6B5C4E] leading-relaxed mt-5 max-w-md mx-auto">
                 {totalDelta <= 0
                   ? 'Tus hábitos actuales muestran una base favorable. Un estudio de biomarcadores y test epigenético (método PhenoAge) te permitirá confirmar tu estado celular real y prevenir el envejecimiento a largo plazo.'
                   : 'Algunos factores de descanso, estrés o energía podrían estar acelerando tu envejecimiento biológico. En la valoración inicial estudiamos tus analíticas para identificar qué está pasando y cómo revertirlo.'}
@@ -417,7 +417,7 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
                 <button
                   type="button"
                   onClick={resetTest}
-                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md border border-[#DDD0B9] text-sm font-medium text-[#5C5246] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md border border-[#D4C4B0] text-sm font-medium text-[#6B5C4E] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
                 >
                   <RotateCcw className="w-4 h-4" />
                   Repetir test
@@ -428,7 +428,7 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
                     onClose();
                     onBookAssessment();
                   }}
-                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-6 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors cursor-pointer"
                 >
                   Reservar valoración inicial
                   <ArrowRight className="w-4 h-4" />
@@ -438,7 +438,7 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
           ) : (
             <div className="space-y-5">
               <div>
-                <label htmlFor="bio-age" className="block text-xs font-medium text-[#4A4035] mb-1.5">
+                <label htmlFor="bio-age" className="block text-xs font-medium text-[#3A3A36] mb-1.5">
                   Tu edad actual (años)
                 </label>
                 <input
@@ -448,13 +448,13 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
                   max={95}
                   value={age}
                   onChange={(e) => setAge(e.target.value)}
-                  className="w-32 px-3.5 py-2 text-sm rounded-lg bg-white border border-[#E2D8C7] text-[#2B2217] tabular-nums focus:outline-none focus:border-[#C29843]"
+                  className="w-32 px-3.5 py-2 text-sm rounded-lg bg-white border border-[#EEE5D7] text-[#2D2D2D] tabular-nums focus:outline-none focus:border-[#C9AB72]"
                 />
               </div>
 
               {BIO_QUESTIONS.map((q, qIdx) => (
-                <div key={q.id} className="pt-4 border-t border-[#E8DFCE]">
-                  <p className="text-sm font-semibold text-[#2B2217]">
+                <div key={q.id} className="pt-4 border-t border-[#EEE5D7]">
+                  <p className="text-sm font-semibold text-[#2D2D2D]">
                     {qIdx + 1}. {q.question}
                   </p>
                   <div className="mt-2.5 space-y-2">
@@ -467,8 +467,8 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
                           onClick={() => setAnswers((prev) => ({ ...prev, [q.id]: opt.delta }))}
                           className={`w-full text-left px-4 py-2.5 rounded-lg border text-sm transition-colors cursor-pointer ${
                             selected
-                              ? 'bg-[#F2EADF] border-[#C29843] text-[#2B2217] font-medium'
-                              : 'bg-white border-[#E5DCCB] text-[#5C5246] hover:border-[#D4B574]'
+                              ? 'bg-[#F7F0EB] border-[#C9AB72] text-[#2D2D2D] font-medium'
+                              : 'bg-white border-[#EEE5D7] text-[#6B5C4E] hover:border-[#E8D4A8]'
                           }`}
                         >
                           {opt.label}
@@ -483,7 +483,7 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
                 <button
                   type="button"
                   onClick={onClose}
-                  className="px-4 py-2.5 rounded-md text-sm font-medium text-[#5C5246] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+                  className="px-4 py-2.5 rounded-md text-sm font-medium text-[#6B5C4E] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
                 >
                   Cerrar
                 </button>
@@ -493,8 +493,8 @@ export function BioAgeTestModal({ isOpen, onClose, onBookAssessment }: BioAgeTes
                   onClick={() => setShowResult(true)}
                   className={`px-6 py-2.5 rounded-md text-sm font-medium transition-colors whitespace-nowrap ${
                     allAnswered
-                      ? 'bg-[#C29843] hover:bg-[#A88134] text-white cursor-pointer'
-                      : 'bg-[#DFD5C3] text-[#8E816F] cursor-not-allowed'
+                      ? 'bg-[#C9AB72] hover:bg-[#8C7444] text-white cursor-pointer'
+                      : 'bg-[#D4C4B0] text-[#8D8D8D] cursor-not-allowed'
                   }`}
                 >
                   Ver mi resultado
@@ -528,7 +528,7 @@ export function DetailModal({ detail, onClose, onBookWithInterest }: DetailModal
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1C160E]/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-labelledby="detail-modal-title"
@@ -536,29 +536,29 @@ export function DetailModal({ detail, onClose, onBookWithInterest }: DetailModal
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-lg rounded-2xl bg-[#FBF8F3] border border-[#E5DCCB] shadow-2xl p-6 sm:p-7">
+      <div className="relative w-full max-w-lg rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl p-6 sm:p-7">
         <button
           type="button"
           onClick={onClose}
           aria-label="Cerrar detalle"
-          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#7A6F61] hover:text-[#2B2217] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#8D8D8D] hover:text-[#2D2D2D] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
 
-        <p className="text-xs font-medium text-[#8F6B28]">{detail.kicker}</p>
-        <h3 id="detail-modal-title" className="font-display text-2xl font-semibold text-[#2B2217] mt-1 tracking-tight">
+        <p className="text-xs font-medium text-[#8C7444]">{detail.kicker}</p>
+        <h3 id="detail-modal-title" className="font-display text-2xl font-semibold text-[#2D2D2D] mt-1 tracking-tight">
           {detail.title}
         </h3>
-        <p className="text-sm text-[#5C5246] leading-relaxed mt-3">{detail.description}</p>
+        <p className="text-sm text-[#6B5C4E] leading-relaxed mt-3">{detail.description}</p>
         {detail.extra && (
-          <p className="text-sm text-[#5C5246] leading-relaxed mt-2.5">{detail.extra}</p>
+          <p className="text-sm text-[#6B5C4E] leading-relaxed mt-2.5">{detail.extra}</p>
         )}
 
-        <div className="mt-5 pt-5 border-t border-[#E8DFCE] space-y-2.5">
+        <div className="mt-5 pt-5 border-t border-[#EEE5D7] space-y-2.5">
           {detail.bullets.map((b) => (
-            <div key={b} className="flex items-start gap-2.5 text-sm text-[#3A3024]">
-              <Check className="w-4 h-4 text-[#C29843] shrink-0 mt-0.5" />
+            <div key={b} className="flex items-start gap-2.5 text-sm text-[#2D2D2D]">
+              <Check className="w-4 h-4 text-[#C9AB72] shrink-0 mt-0.5" />
               <span>{b}</span>
             </div>
           ))}
@@ -568,7 +568,7 @@ export function DetailModal({ detail, onClose, onBookWithInterest }: DetailModal
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2.5 rounded-md text-sm font-medium text-[#5C5246] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-md text-sm font-medium text-[#6B5C4E] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
           >
             Cerrar
           </button>
@@ -578,7 +578,7 @@ export function DetailModal({ detail, onClose, onBookWithInterest }: DetailModal
               onClose();
               onBookWithInterest(detail.interestPreset);
             }}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
           >
             Reservar valoración inicial
             <ArrowRight className="w-4 h-4" />
@@ -615,19 +615,19 @@ export function DoctorModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1C160E]/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-xl rounded-2xl bg-[#FBF8F3] border border-[#E5DCCB] shadow-2xl p-6 sm:p-7 max-h-[85vh] overflow-y-auto">
+      <div className="relative w-full max-w-xl rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl p-6 sm:p-7 max-h-[85vh] overflow-y-auto">
         <button
           type="button"
           onClick={onClose}
           aria-label="Cerrar"
-          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#7A6F61] hover:text-[#2B2217] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#8D8D8D] hover:text-[#2D2D2D] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
@@ -640,23 +640,23 @@ export function DoctorModal({
                   src={member.image}
                   alt={member.name}
                   referrerPolicy="no-referrer"
-                  className="w-16 h-16 rounded-full object-cover object-top border border-[#E2D4BC]"
+                  className="w-16 h-16 rounded-full object-cover object-top border border-[#D4C4B0]"
                 />
               )}
               <div>
-                <p className="text-xs font-medium text-[#8F6B28]">{member.role}</p>
-                <h3 className="font-display text-xl font-semibold text-[#2B2217] tracking-tight">
+                <p className="text-xs font-medium text-[#8C7444]">{member.role}</p>
+                <h3 className="font-display text-xl font-semibold text-[#2D2D2D] tracking-tight">
                   {member.name}
                 </h3>
               </div>
             </div>
 
-            <p className="text-sm text-[#5C5246] leading-relaxed mt-5">{member.bio}</p>
+            <p className="text-sm text-[#6B5C4E] leading-relaxed mt-5">{member.bio}</p>
 
-            <div className="mt-5 pt-5 border-t border-[#E8DFCE] space-y-2.5">
+            <div className="mt-5 pt-5 border-t border-[#EEE5D7] space-y-2.5">
               {member.specialties.map((sp) => (
-                <div key={sp} className="flex items-start gap-2.5 text-sm text-[#3A3024]">
-                  <Check className="w-4 h-4 text-[#C29843] shrink-0 mt-0.5" />
+                <div key={sp} className="flex items-start gap-2.5 text-sm text-[#2D2D2D]">
+                  <Check className="w-4 h-4 text-[#C9AB72] shrink-0 mt-0.5" />
                   <span>{sp}</span>
                 </div>
               ))}
@@ -664,11 +664,11 @@ export function DoctorModal({
           </>
         ) : (
           <>
-            <p className="text-xs font-medium text-[#8F6B28]">Equipo multidisciplinar</p>
-            <h3 className="font-display text-2xl font-semibold text-[#2B2217] mt-1 tracking-tight">
+            <p className="text-xs font-medium text-[#8C7444]">Equipo multidisciplinar</p>
+            <h3 className="font-display text-2xl font-semibold text-[#2D2D2D] mt-1 tracking-tight">
               Todo el equipo de ANANTUM Clinics
             </h3>
-            <p className="text-sm text-[#5C5246] leading-relaxed mt-2">
+            <p className="text-sm text-[#6B5C4E] leading-relaxed mt-2">
               Dirección médica coordinada junto a especialistas en nutrición, psicología, preparación
               física y acompañamiento continuo por tu Care Manager.
             </p>
@@ -677,7 +677,7 @@ export function DoctorModal({
               {TEAM_MEMBERS.map((m) => (
                 <div
                   key={m.id}
-                  className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white border border-[#EAE0CE]"
+                  className="flex items-center gap-3.5 p-3.5 rounded-xl bg-white border border-[#EEE5D7]"
                 >
                   {m.image && (
                     <img
@@ -688,20 +688,20 @@ export function DoctorModal({
                     />
                   )}
                   <div>
-                    <p className="text-sm font-semibold text-[#2B2217]">
-                      {m.name} · <span className="font-normal text-[#8F6B28]">{m.role}</span>
+                    <p className="text-sm font-semibold text-[#2D2D2D]">
+                      {m.name} · <span className="font-normal text-[#8C7444]">{m.role}</span>
                     </p>
-                    <p className="text-xs text-[#665B4E] mt-0.5">{m.summary}</p>
+                    <p className="text-xs text-[#6B5C4E] mt-0.5">{m.summary}</p>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div className="mt-5 pt-5 border-t border-[#E8DFCE] grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div className="mt-5 pt-5 border-t border-[#EEE5D7] grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {MULTIDISCIPLINARY_TEAM.map((area) => (
-                <div key={area.area} className="p-3.5 rounded-xl bg-[#F2EADF] border border-[#E5DAC6]">
-                  <p className="text-xs font-semibold text-[#2B2217]">{area.area}</p>
-                  <p className="text-xs text-[#5C5246] mt-1 leading-relaxed">{area.description}</p>
+                <div key={area.area} className="p-3.5 rounded-xl bg-[#F7F0EB] border border-[#EEE5D7]">
+                  <p className="text-xs font-semibold text-[#2D2D2D]">{area.area}</p>
+                  <p className="text-xs text-[#6B5C4E] mt-1 leading-relaxed">{area.description}</p>
                 </div>
               ))}
             </div>
@@ -712,7 +712,7 @@ export function DoctorModal({
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2.5 rounded-md text-sm font-medium text-[#5C5246] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-md text-sm font-medium text-[#6B5C4E] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
           >
             Cerrar
           </button>
@@ -722,7 +722,7 @@ export function DoctorModal({
               onClose();
               onBookAssessment();
             }}
-            className="px-5 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
+            className="px-5 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
           >
             Reservar valoración inicial
           </button>
@@ -756,54 +756,54 @@ export function BiomarkerCasesModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1C160E]/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-2xl rounded-2xl bg-[#FBF8F3] border border-[#E5DCCB] shadow-2xl p-6 sm:p-7 max-h-[85vh] overflow-y-auto">
+      <div className="relative w-full max-w-2xl rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl p-6 sm:p-7 max-h-[85vh] overflow-y-auto">
         <button
           type="button"
           onClick={onClose}
           aria-label="Cerrar casos"
-          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#7A6F61] hover:text-[#2B2217] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#8D8D8D] hover:text-[#2D2D2D] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
 
-        <p className="text-xs font-medium text-[#8F6B28]">Resultados medibles</p>
-        <h3 className="font-display text-2xl font-semibold text-[#2B2217] mt-1 tracking-tight">
+        <p className="text-xs font-medium text-[#8C7444]">Resultados medibles</p>
+        <h3 className="font-display text-2xl font-semibold text-[#2D2D2D] mt-1 tracking-tight">
           Casos de éxito con biomarcadores antes y después
         </h3>
-        <p className="text-sm text-[#5C5246] mt-2 leading-relaxed">
+        <p className="text-sm text-[#6B5C4E] mt-2 leading-relaxed">
           Ejemplos ilustrativos de evolución clínica medida en analíticas. Cada organismo responde
           de forma distinta según el punto de partida y la constancia.
         </p>
 
         <div className="mt-6 space-y-5">
           {BIOMARKER_CASES.map((c) => (
-            <div key={c.id} className="rounded-xl bg-white border border-[#E6DAC4] p-5">
-              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#EFE6D7]">
+            <div key={c.id} className="rounded-xl bg-white border border-[#EEE5D7] p-5">
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#EEE5D7]">
                 <div>
-                  <p className="text-sm font-semibold text-[#2B2217]">{c.patientLabel}</p>
-                  <p className="text-xs text-[#8F6B28] mt-0.5">{c.program}</p>
+                  <p className="text-sm font-semibold text-[#2D2D2D]">{c.patientLabel}</p>
+                  <p className="text-xs text-[#8C7444] mt-0.5">{c.program}</p>
                 </div>
-                <span className="text-xs font-medium text-[#665B4E]">{c.duration}</span>
+                <span className="text-xs font-medium text-[#6B5C4E]">{c.duration}</span>
               </div>
 
-              <div className="mt-3 divide-y divide-[#F3ECDF]">
+              <div className="mt-3 divide-y divide-[#F7F0EB]">
                 {c.metrics.map((m) => (
                   <div
                     key={m.label}
                     className="py-2.5 flex items-center justify-between gap-4 text-sm"
                   >
-                    <span className="text-[#4A4035]">{m.label}</span>
+                    <span className="text-[#3A3A36]">{m.label}</span>
                     <div className="flex items-center gap-3 tabular-nums shrink-0">
-                      <span className="text-[#8E816F] line-through">{m.before}</span>
-                      <ArrowRight className="w-3.5 h-3.5 text-[#C29843]" />
-                      <span className="font-semibold text-[#2B2217]">{m.after}</span>
+                      <span className="text-[#8D8D8D] line-through">{m.before}</span>
+                      <ArrowRight className="w-3.5 h-3.5 text-[#C9AB72]" />
+                      <span className="font-semibold text-[#2D2D2D]">{m.after}</span>
                     </div>
                   </div>
                 ))}
@@ -816,7 +816,7 @@ export function BiomarkerCasesModal({
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2.5 rounded-md text-sm font-medium text-[#5C5246] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+            className="px-4 py-2.5 rounded-md text-sm font-medium text-[#6B5C4E] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
           >
             Cerrar
           </button>
@@ -826,7 +826,7 @@ export function BiomarkerCasesModal({
               onClose();
               onBookAssessment();
             }}
-            className="px-5 py-2.5 rounded-md bg-[#C29843] hover:bg-[#A88134] text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
+            className="px-5 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors cursor-pointer whitespace-nowrap"
           >
             Reservar valoración inicial
           </button>
@@ -861,27 +861,27 @@ export function LegalModal({ docType, onClose }: LegalModalProps) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1C160E]/65 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1A1A1A]/65 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-lg rounded-2xl bg-[#FBF8F3] border border-[#E5DCCB] shadow-2xl p-6 sm:p-7">
+      <div className="relative w-full max-w-lg rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl p-6 sm:p-7">
         <button
           type="button"
           onClick={onClose}
           aria-label="Cerrar"
-          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#7A6F61] hover:text-[#2B2217] hover:bg-[#F2EADF] transition-colors cursor-pointer"
+          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-[#8D8D8D] hover:text-[#2D2D2D] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
         >
           <X className="w-5 h-5" />
         </button>
-        <p className="text-xs font-medium text-[#8F6B28]">Información legal</p>
-        <h3 className="font-display text-xl font-semibold text-[#2B2217] mt-1">
+        <p className="text-xs font-medium text-[#8C7444]">Información legal</p>
+        <h3 className="font-display text-xl font-semibold text-[#2D2D2D] mt-1">
           {titles[docType]}
         </h3>
-        <div className="mt-4 space-y-3 text-sm text-[#5C5246] leading-relaxed">
+        <div className="mt-4 space-y-3 text-sm text-[#6B5C4E] leading-relaxed">
           {docType === 'legal' && (
             <>
               <p>
@@ -924,7 +924,7 @@ export function LegalModal({ docType, onClose }: LegalModalProps) {
           <button
             type="button"
             onClick={onClose}
-            className="px-5 py-2 rounded-md bg-[#2F2518] hover:bg-[#3F3221] text-white text-sm font-medium transition-colors cursor-pointer"
+            className="px-5 py-2 rounded-md bg-[#2D2D2D] hover:bg-[#2D2D2D] text-white text-sm font-medium transition-colors cursor-pointer"
           >
             Entendido
           </button>

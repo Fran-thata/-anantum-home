@@ -5,25 +5,38 @@
   --font-display: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
 
-  --color-ivory: #FBF8F3;
-  --color-beige-50: #F8F4EC;
-  --color-beige-100: #F2EADF;
-  --color-beige-200: #E6DAC4;
-  --color-beige-300: #D8CBB4;
-  --color-gold-400: #E2C073;
-  --color-gold-500: #C29843;
-  --color-gold-600: #A88134;
-  --color-gold-700: #8F6B28;
-  --color-espresso-800: #2F2518;
-  --color-espresso-900: #231B11;
-  --color-espresso-950: #19140E;
+  --color-ivory: #FAFAF8;
+  --color-beige-50: #F7F0EB;
+  --color-beige-100: #F7F0EB;
+  --color-beige-200: #EEE5D7;
+  --color-beige-300: #D4C4B0;
+  --color-gold-400: #E8D4A8;
+  --color-gold-500: #C9AB72;
+  --color-gold-600: #B39558;
+  --color-gold-700: #8C7444;
+  --color-espresso-800: #2D2D2D;
+  --color-espresso-900: #1A1A1A;
+  --color-espresso-950: #111111;
+
+  /* Paleta oficial ANANTUM (anantumclinics.com) */
+  --color-anantum-dark: #2D2D2D;
+  --color-anantum-dark-deep: #1A1A1A;
+  --color-anantum-gold: #C9AB72;
+  --color-anantum-gold-light: #E8D4A8;
+  --color-anantum-cream: #F7F0EB;
+  --color-anantum-beige: #EEE5D7;
+  --color-anantum-peach: #F5E3D0;
+  --color-anantum-blue: #95B2C3;
+  --color-anantum-muted: #8D8D8D;
+  --color-anantum-white: #FAFAF8;
+  --color-anantum-border: #D4C4B0;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    color: #2B2217;
-    background-color: #FBF8F3;
+    color: #2D2D2D;
+    background-color: #FAFAF8;
   }
 
   h1, h2 {
