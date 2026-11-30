@@ -214,7 +214,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'shape',
     panelText:
       'Si acumulas grasa en el abdomen aunque cuides lo que comes, puede haber una resistencia a la insulina detrás. En SHAPE medimos tus marcadores metabólicos y diseñamos nutrición y ejercicio a tu medida para mejorar tu composición corporal sin perder músculo, con resultados que se pueden medir.',
-    image: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077417/Serene_Wellness_Stretch_by_the_Window_hagjsq.png',
   },
   {
     id: 'prevent',
