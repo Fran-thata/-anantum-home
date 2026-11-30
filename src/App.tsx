@@ -261,33 +261,33 @@ export default function App() {
 
           <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
             <div className="max-w-2xl lg:max-w-[50%] [text-shadow:0_1px_12px_rgba(0,0,0,0.35)]">
-              <h1 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
+              <h1 className="font-serif text-[clamp(2.3rem,3.8vw,3.4rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
                 Clínica de longevidad y medicina antienvejecimiento
               </h1>
 
-              <p className="text-[15px] sm:text-base text-[#F7F0EB] leading-[1.65] mt-4">
+              <p className="text-base sm:text-lg text-[#F7F0EB] leading-[1.65] mt-5">
                 Te ayudamos a sumar años de vida con salud: más energía, autonomía y claridad mental
                 a cualquier edad. Estudiamos tu biología y diseñamos un plan médico de longevidad a
                 tu medida, con seguimiento continuo.
               </p>
 
-              <p className="text-[15px] sm:text-base text-[#F7F0EB] leading-[1.65] mt-3">
+              <p className="text-base sm:text-lg text-[#F7F0EB] leading-[1.65] mt-4">
                 La longevidad no es solo vivir más años: es aumentar tu esperanza de vida saludable,
                 el tiempo que vives con autonomía, vitalidad y buenas facultades físicas y mentales.
               </p>
 
-              <div className="mt-6 flex flex-wrap items-center gap-4">
+              <div className="mt-8 flex flex-wrap items-center gap-4">
                 <button
                   type="button"
                   onClick={() => openBooking('Valoración inicial')}
-                  className="px-6 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8]"
+                  className="px-7 py-3.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-base font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8]"
                 >
                   Reservar valoración inicial
                 </button>
                 <button
                   type="button"
                   onClick={() => setBioTestOpen(true)}
-                  className="px-6 py-3 rounded-md border border-white/45 text-white hover:bg-white/10 text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap"
+                  className="px-7 py-3.5 rounded-md border border-white/45 text-white hover:bg-white/10 text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap"
                 >
                   Test de edad biológica gratis
                 </button>
