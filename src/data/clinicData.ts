@@ -184,7 +184,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'reset',
     panelText:
       'Hinchazón, digestiones pesadas, cansancio o inflamación que no se va suelen tener su origen en el intestino. En RESET estudiamos tu microbiota y tu digestión para reequilibrarla, reforzar la barrera intestinal y reducir la inflamación que afecta a todo tu organismo.',
-    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077081/microbiota_s1ysgo.png',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796123492/dolor_de_estomago_inflamacion_disbiosis_2_sjcfma.jpg',
   },
   {
     id: 'serenity',
@@ -202,7 +202,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'serenity',
     panelText:
       'El estrés mantenido y el mal descanso aceleran el envejecimiento y afectan a tu energía, tu humor y tu salud. En SERENITY analizamos tu cortisol y tu ritmo de sueño, y combinamos apoyo médico y psicológico para que vuelvas a dormir bien y gestionar el estrés con más calma.',
-    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077813/Serene_Moonlit_Bedroom_Rest_x2onvc.png',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796123416/Estr%C3%A9s_e_insomnio_ramjwd.jpg',
   },
   {
     id: 'shape',
@@ -238,7 +238,7 @@ export const LONGEVITY_MODULES: LongevityModule[] = [
     iconType: 'prevent',
     panelText:
       'La mejor medicina es la que se adelanta. En PREVENT analizamos tus biomarcadores, tu genética y tu epigenética para detectar a tiempo qué factores están acelerando tu envejecimiento y actuar sobre ellos antes de que aparezcan los síntomas.',
-    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796077550/Serene_Coastal_Sunset_Portrait_moqwtf.png',
+    image: 'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796123325/Youthful_and_Aged_Skin_Comparison_tuj85h.png',
   },
 ];
 
