@@ -732,16 +732,17 @@ export default function App() {
                 <button
                   type="button"
                   onClick={() => openBooking('Valoración inicial')}
-                  className="px-6 py-3.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
+                  className="w-full sm:w-auto lg:w-64 px-6 py-3.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap shadow-sm"
                 >
                   Reservar valoración inicial
                 </button>
                 <a
                   href="tel:+34613807963"
-                  className="inline-flex items-center gap-2.5 text-sm font-medium text-[#E8D4A8] hover:text-white transition-colors tabular-nums"
+                  aria-label="Llamar a ANANTUM Clinics al +34 613 80 79 63"
+                  className="w-full sm:w-auto lg:w-64 inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-md border border-white/60 bg-white/5 hover:bg-white hover:text-[#2D2D2D] text-white text-sm font-medium transition-colors duration-150 whitespace-nowrap tabular-nums backdrop-blur-[2px]"
                 >
                   <Phone className="w-4 h-4" />
-                  <span>Teléfono +34 613 80 79 63</span>
+                  <span>Llamar al +34 613 80 79 63</span>
                 </a>
               </div>
             </div>
