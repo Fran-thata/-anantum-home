@@ -25,6 +25,9 @@ import {
   TrendingUp,
   Dna,
   ArrowUpRight,
+  Building,
+  Users,
+  Laptop,
 } from 'lucide-react';
 import {
   ANANTUM_IMAGES,
@@ -873,89 +876,66 @@ export default function App() {
         ===================================================================== */}
         <section id="como-te-atendemos" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-              {/* Left Copy + 3 Attendance Modalities */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               <div className="lg:col-span-7">
-                <p className="text-sm font-medium text-[#8C7444]">Atención flexible</p>
-                <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
-                  Cómo te atendemos: en clínica, en centros colaboradores u online
+                <div className="flex items-center gap-4">
+                  <span className="h-px w-12 bg-[#C9AB72]" aria-hidden="true" />
+                  <p className="text-xs font-semibold tracking-[0.2em] uppercase text-[#8C7444]">
+                    Atención flexible
+                  </p>
+                </div>
+                <h2 className="font-serif text-[clamp(2rem,3.6vw,3rem)] font-semibold text-[#2D2D2D] leading-[1.12] tracking-tight mt-3">
+                  Cómo te atendemos
                 </h2>
-                <p className="text-[15px] text-[#6B5C4E] leading-[1.7] mt-4">
+                <p className="text-[16px] text-[#3A3A36] leading-[1.65] mt-4 max-w-xl">
                   El mismo equipo médico y el mismo seguimiento, estés en Alicante o en cualquier
                   punto de España.
                 </p>
 
-                <div className="mt-8 space-y-5">
-                  {ATTENDANCE_MODALITIES.map((mod, idx) => (
-                    <div
-                      key={mod.id}
-                      className="p-6 rounded-2xl bg-white border border-[#EEE5D7] flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-[#C9AB72] transition-colors"
-                    >
-                      <div className="flex items-start gap-4">
-                        <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0 mt-0.5">
-                          {idx === 0 && <Building2 className="w-5 h-5" />}
-                          {idx === 1 && <MapPinned className="w-5 h-5" />}
-                          {idx === 2 && <Video className="w-5 h-5" />}
-                        </div>
-                        <div>
-                          <h3 className="font-display text-base font-semibold text-[#2D2D2D]">
-                            {mod.title}
-                          </h3>
-                          <p className="text-sm text-[#6B5C4E] leading-relaxed mt-1">
-                            {mod.description}
-                          </p>
-                          <button
-                            type="button"
-                            onClick={() => {
-                              if (mod.action === 'scroll-contact') {
-                                scrollToSection('pide-informacion');
-                              } else if (mod.action === 'book-center') {
-                                openBooking(
-                                  'Valoración inicial',
-                                  'Centros colaboradores en España',
-                                );
-                              } else {
-                                openBooking('Valoración inicial', 'Online en toda España');
-                              }
-                            }}
-                            className="inline-flex items-center gap-1.5 text-sm font-medium text-[#8C7444] hover:text-[#2D2D2D] mt-2.5 transition-colors cursor-pointer"
-                          >
-                            <span>{mod.linkLabel}</span>
-                            <ArrowRight className="w-3.5 h-3.5" />
-                          </button>
-                        </div>
-                      </div>
-                    </div>
-                  ))}
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-8">
+                  {ATTENDANCE_MODALITIES.map((mod, idx) => {
+                    const Icon = idx === 0 ? Building : idx === 1 ? Users : Laptop;
+                    return (
+                      <button
+                        key={mod.id}
+                        type="button"
+                        onClick={() => {
+                          if (mod.action === 'scroll-contact') {
+                            scrollToSection('pide-informacion');
+                          } else if (mod.action === 'book-center') {
+                            openBooking('Valoración inicial', 'Centros colaboradores en España');
+                          } else {
+                            openBooking('Valoración inicial', 'Online en toda España');
+                          }
+                        }}
+                        className="group text-left p-5 rounded-2xl bg-[#FFF9F3] border border-[#EEE5D7] flex flex-col hover:border-[#C9AB72] hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-14px_rgba(45,45,45,0.25)] transition-all duration-200 cursor-pointer"
+                      >
+                        <span className="w-11 h-11 rounded-full bg-[#F5E3D0] text-[#8C7444] flex items-center justify-center">
+                          <Icon className="w-5 h-5" strokeWidth={1.6} />
+                        </span>
+                        <h3 className="font-display text-[17px] font-semibold text-[#2D2D2D] leading-snug mt-4">
+                          {mod.title}
+                        </h3>
+                        <p className="text-[13.5px] text-[#6B5C4E] leading-relaxed mt-1.5 flex-1">
+                          {mod.description}
+                        </p>
+                        <span className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#8C7444] group-hover:text-[#2D2D2D] mt-4 transition-colors">
+                          {mod.linkLabel}
+                          <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
+                        </span>
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
 
-              {/* Right: Signature Staggered Luxury Clinic Photography */}
               <div className="lg:col-span-5">
-                <div className="space-y-5">
-                  <div className="rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
-                    <SafeImage
-                      src={ANANTUM_IMAGES.therapyNad}
-                      alt="Sala privada de terapias intravenosas NAD+ en ANANTUM Clinics Alicante"
-                      className="w-full aspect-[4/3] object-cover object-center"
-                    />
-                  </div>
-                  <div className="grid grid-cols-12 gap-4 items-center">
-                    <div className="col-span-7 rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
-                      <SafeImage
-                        src={ANANTUM_IMAGES.consultationSuite}
-                        alt="Consulta médica integrativa en Playa de San Juan, Alicante"
-                        className="w-full aspect-[4/3] object-cover object-center"
-                      />
-                    </div>
-                    <div className="col-span-5 rounded-2xl bg-[#2D2D2D] text-white p-5 border border-[#E8D4A8]/25">
-                      <p className="text-xs font-medium text-[#E8D4A8]">Playa de San Juan</p>
-                      <p className="font-display text-lg font-semibold mt-1">Alicante</p>
-                      <p className="text-xs text-[#D4C4B0] mt-1.5 leading-relaxed">
-                        Atención presencial, centros en España y videoconsulta online.
-                      </p>
-                    </div>
-                  </div>
+                <div className="rounded-2xl overflow-hidden shadow-md bg-[#F7F0EB]">
+                  <SafeImage
+                    src={ANANTUM_IMAGES.therapyNad}
+                    alt="Sala de tratamientos de ANANTUM Clinics en Playa de San Juan, Alicante"
+                    className="w-full aspect-[4/3.4] object-cover object-center"
+                  />
                 </div>
               </div>
             </div>

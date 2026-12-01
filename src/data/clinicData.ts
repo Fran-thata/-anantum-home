@@ -479,25 +479,23 @@ export const BIOMARKER_CASES: BiomarkerCase[] = [
 export const ATTENDANCE_MODALITIES = [
   {
     id: 'alicante',
-    title: 'Presencial en Alicante',
-    description:
-      'Clínica en Playa de San Juan para la valoración, las pruebas y los tratamientos.',
-    linkLabel: 'Ver clínica en Alicante',
+    title: 'En clínica (Alicante)',
+    description: 'Valoración, pruebas y tratamientos.',
+    linkLabel: 'Ver clínica',
     action: 'scroll-contact' as const,
   },
   {
     id: 'centros',
-    title: 'Centros colaboradores en España',
-    description:
-      'Pruebas y tratamientos en centros colaboradores de otras ciudades, con el mismo equipo médico.',
-    linkLabel: 'Consultar el centro más cercano',
+    title: 'Centros colaboradores',
+    description: 'Tratamientos y pruebas en otras ciudades.',
+    linkLabel: 'Consultar centros',
     action: 'book-center' as const,
   },
   {
     id: 'online',
     title: 'Online en toda España',
-    description: 'Consulta médica y seguimiento por videollamada, estés donde estés.',
-    linkLabel: 'Reservar consulta online',
+    description: 'Consulta y seguimiento por videollamada.',
+    linkLabel: 'Reservar online',
     action: 'book-online' as const,
   },
 ];
