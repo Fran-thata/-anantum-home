@@ -1023,18 +1023,6 @@ export default function App() {
                 <div className="mt-8 space-y-5 pt-7 border-t border-[#EEE5D7]">
                   <div className="flex items-start gap-3.5">
                     <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0">
-                      <MapPin className="w-4 h-4" />
-                    </div>
-                    <div className="text-sm text-[#3A3A36] leading-relaxed">
-                      <p className="font-semibold text-[#2D2D2D]">
-                        C/ Maestro José Garberí Serrano, 15, B
-                      </p>
-                      <p>03540 Alicante (Playa de San Juan)</p>
-                    </div>
-                  </div>
-
-                  <div className="flex items-start gap-3.5">
-                    <div className="w-10 h-10 rounded-full bg-[#F7F0EB] text-[#8C7444] flex items-center justify-center shrink-0">
                       <Phone className="w-4 h-4" />
                     </div>
                     <div className="text-sm">
