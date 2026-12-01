@@ -772,7 +772,7 @@ export default function App() {
                 <article
                   key={member.id}
                   onClick={() => setSelectedDoctor(member)}
-                  className="group relative flex flex-col cursor-pointer"
+                  className="group relative flex flex-col cursor-pointer rounded-2xl"
                 >
                   <div className="relative aspect-[5/4.2] rounded-t-2xl overflow-hidden bg-[#EEE5D7]">
                     {member.image && (
@@ -783,7 +783,7 @@ export default function App() {
                       />
                     )}
                   </div>
-                  <div className="relative -mt-8 mx-0.5 flex-1 rounded-2xl bg-[#FFF9F3] border border-[#EEE5D7] shadow-[0_8px_24px_-12px_rgba(45,45,45,0.18)] p-5 lg:p-6 flex items-start gap-4 transition-shadow duration-200 group-hover:shadow-[0_14px_32px_-14px_rgba(45,45,45,0.28)]">
+                  <div className="relative flex-1 rounded-b-2xl bg-[#FFF9F3] border border-t-0 border-[#EEE5D7] shadow-[0_8px_24px_-12px_rgba(45,45,45,0.18)] p-5 lg:p-6 flex items-start gap-4 transition-shadow duration-200 group-hover:shadow-[0_14px_32px_-14px_rgba(45,45,45,0.28)]">
                     <div className="flex-1 min-w-0">
                       <h3 className="font-serif text-[1.3rem] lg:text-[1.4rem] font-semibold text-[#2D2D2D] leading-tight">
                         {member.name}
