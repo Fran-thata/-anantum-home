@@ -1072,6 +1072,28 @@ export default function App() {
                     </div>
                   </div>
                 </div>
+
+                <div className="mt-8">
+                  <div className="rounded-2xl overflow-hidden border border-[#EEE5D7] shadow-sm bg-[#F7F0EB]">
+                    <iframe
+                      title="Mapa de ANANTUM Clinics en Playa de San Juan, Alicante"
+                      src="https://www.google.com/maps?q=ANANTUM+Clinics,+Calle+Maestro+Jos%C3%A9+Garber%C3%AD+Serrano+15,+03540+Alicante&hl=es&z=16&output=embed"
+                      className="w-full h-[260px] block border-0"
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                      allowFullScreen
+                    />
+                  </div>
+                  <a
+                    href="https://www.google.com/maps?cid=5610888417213050749"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 mt-3 text-sm font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors"
+                  >
+                    Cómo llegar
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
+                </div>
               </div>
 
               {/* Right: Complete Contact Form */}
