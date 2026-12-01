@@ -750,45 +750,62 @@ export default function App() {
         ===================================================================== */}
         <section id="equipo" className="py-20 lg:py-28 bg-[#FAFAF8]">
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
-            <div className="text-center max-w-2xl mx-auto">
-              <p className="text-sm font-medium text-[#8C7444]">Nuestro equipo</p>
-              <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
-                Equipo médico experto en longevidad
+            <div className="text-center max-w-3xl mx-auto">
+              <div className="flex items-center justify-center gap-4">
+                <span className="h-px w-10 sm:w-16 bg-[#C9AB72]" aria-hidden="true" />
+                <p className="text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase text-[#8C7444]">
+                  Nuestro equipo
+                </p>
+                <span className="h-px w-10 sm:w-16 bg-[#C9AB72]" aria-hidden="true" />
+              </div>
+              <h2 className="font-serif text-[clamp(2rem,3.6vw,3rem)] font-semibold text-[#2D2D2D] leading-[1.12] tracking-tight mt-3 text-balance">
+                Especialistas en longevidad
               </h2>
-              <p className="text-[15px] text-[#6B5C4E] leading-relaxed mt-3.5">
-                Médicos especialistas en medicina antienvejecimiento, integrativa y preventiva que
-                coordinan tu plan.
+              <p className="text-[16px] text-[#3A3A36] leading-relaxed mt-3">
+                Un equipo médico multidisciplinar, con experiencia en salud integrativa y medicina
+                preventiva.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-7 mt-12">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7 mt-12">
               {TEAM_MEMBERS.map((member) => (
                 <article
                   key={member.id}
                   onClick={() => setSelectedDoctor(member)}
-                  className="group relative rounded-2xl overflow-hidden bg-[#F7F0EB] border border-[#EEE5D7] shadow-sm transition-transform duration-200 hover:-translate-y-1 cursor-pointer flex flex-col"
+                  className="group relative flex flex-col cursor-pointer"
                 >
-                  <div className="relative aspect-[4/4.6] overflow-hidden bg-[#EEE5D7]">
+                  <div className="relative aspect-[5/4.2] rounded-t-2xl overflow-hidden bg-[#EEE5D7]">
                     {member.image && (
                       <SafeImage
                         src={member.image}
-                        alt={`${member.name} — ${member.role}`}
-                        className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
+                        alt={`${member.name}, ${member.role} en ANANTUM Clinics Alicante`}
+                        className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                       />
                     )}
-                    {/* Signature Floating White Nameplate Card */}
-                    <div className="absolute inset-x-4 bottom-4 rounded-xl bg-white/95 backdrop-blur-sm p-4 shadow-sm border border-[#EEE5D7]">
-                      <h3 className="font-display text-base font-semibold text-[#2D2D2D] leading-tight">
+                  </div>
+                  <div className="relative -mt-8 mx-0.5 flex-1 rounded-2xl bg-[#FFF9F3] border border-[#EEE5D7] shadow-[0_8px_24px_-12px_rgba(45,45,45,0.18)] p-5 lg:p-6 flex items-start gap-4 transition-shadow duration-200 group-hover:shadow-[0_14px_32px_-14px_rgba(45,45,45,0.28)]">
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-serif text-[1.3rem] lg:text-[1.4rem] font-semibold text-[#2D2D2D] leading-tight">
                         {member.name}
                       </h3>
-                      <p className="text-xs font-medium text-[#8C7444] mt-0.5">{member.role}</p>
-                      <p className="text-xs text-[#6B5C4E] leading-relaxed mt-2">
+                      <p className="text-[11.5px] font-semibold tracking-[0.12em] uppercase text-[#8C7444] mt-1.5 leading-snug">
+                        {member.role}
+                      </p>
+                      <p className="text-[14px] text-[#3A3A36] leading-relaxed mt-2.5">
                         {member.summary}
                       </p>
-                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#2D2D2D] group-hover:text-[#8C7444] mt-3 transition-colors">
-                        <span>Ver perfil →</span>
-                      </span>
                     </div>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setSelectedDoctor(member);
+                      }}
+                      aria-label={`Ver perfil de ${member.name}`}
+                      className="shrink-0 mt-6 w-10 h-10 rounded-full bg-[#F5E3D0] text-[#2D2D2D] flex items-center justify-center transition-colors group-hover:bg-[#C9AB72] group-hover:text-white cursor-pointer"
+                    >
+                      <ArrowRight className="w-4 h-4" />
+                    </button>
                   </div>
                 </article>
               ))}

@@ -308,45 +308,51 @@ export const LONGEVITY_TREATMENTS: LongevityTreatment[] = [
 
 export const TEAM_MEMBERS: TeamMember[] = [
   {
-    id: 'cristina-sanchez',
-    name: 'Cristina Sánchez',
-    role: 'Fundadora y CEO',
-    summary: 'Creó ANANTUM a partir de su propia historia de salud y longevidad.',
-    image: ANANTUM_IMAGES.cristina,
-    initials: 'CS',
-    bio: 'Impulsora y fundadora de ANANTUM Clinics. Tras vivir en primera persona el valor de una medicina preventiva, personalizada y medible, creó un espacio médico enfocado en ampliar los años de vida con salud y plenitud.',
+    id: 'erika-brand',
+    name: 'Dra. Erika Tatiana Brand Alarcón',
+    role: 'Directora Abordaje Familiar · Medicina Integrativa Familiar',
+    summary:
+      'Integra medicina familiar, microbiota, inmunología, medicina ambiental y prevención sistémica.',
+    image:
+      'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796122834/Friendly_Medical_Professional_Portrait_y7ipkk.png',
+    initials: 'EB',
+    bio: 'Directora del abordaje familiar de ANANTUM Clinics. Integra medicina familiar, microbiota, inmunología, medicina ambiental y prevención sistémica para acompañar la salud de cada paciente y de su familia en todas las etapas de la vida.',
     specialties: [
-      'Dirección estratégica y experiencia del paciente',
-      'Visión integrativa de longevidad saludable',
-      'Coordinación del modelo Care Manager',
+      'Medicina integrativa familiar',
+      'Microbiota e inmunología',
+      'Medicina ambiental y prevención sistémica',
     ],
   },
   {
     id: 'victor-soler',
-    name: 'Dr. Víctor M. Soler',
-    role: 'Director médico',
-    summary: 'Dirige el equipo médico y supervisa cada plan de longevidad.',
-    image: ANANTUM_IMAGES.drVictor,
+    name: 'Dr. Víctor M. Soler Molina',
+    role: 'Director Médico · Medicina Integrativa y Longevidad',
+    summary:
+      'Lidera la estrategia clínica, prevención, longevidad, optimización de biomarcadores y planes longitudinales.',
+    image:
+      'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796122767/Professional_Portrait_in_Navy_Suit_tvfvfx.png',
     initials: 'VS',
-    bio: 'Director médico de ANANTUM Clinics. Lidera el equipo multidisciplinar y supervisa personalmente la interpretación de biomarcadores, la indicación de terapias y la evolución clínica de cada paciente.',
+    bio: 'Director médico de ANANTUM Clinics. Lidera la estrategia clínica de la clínica: prevención, longevidad, optimización de biomarcadores y diseño de planes longitudinales para cada paciente.',
     specialties: [
-      'Medicina de longevidad y antienvejecimiento',
-      'Interpretación avanzada de biomarcadores y epigenética',
-      'Supervisión clínica de programas personalizados',
+      'Medicina integrativa y longevidad',
+      'Optimización de biomarcadores',
+      'Planes clínicos longitudinales',
     ],
   },
   {
-    id: 'erika-brand',
-    name: 'Dra. Erika Brand',
-    role: 'Medicina integrativa familiar',
-    summary: 'Medicina integrativa para cada etapa de la vida de la familia.',
-    image: ANANTUM_IMAGES.draErika,
-    initials: 'EB',
-    bio: 'Especialista en medicina integrativa y preventiva orientada al acompañamiento cercano en las distintas etapas vitales, integrando salud metabólica, hormonal, descanso y bienestar familiar.',
+    id: 'estefania-gutierrez',
+    name: 'Estefanía Gutiérrez Rodríguez',
+    role: 'Directora de Nutrición · Nutrición de Precisión',
+    summary:
+      'Especializada en nutrición de precisión, microbiota intestinal y psiconeuroinmunología digestiva.',
+    image:
+      'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796122863/Warm_Professional_Curly-Haired_Headshot_vyaqnm.png',
+    initials: 'EG',
+    bio: 'Directora de nutrición de ANANTUM Clinics. Especializada en nutrición de precisión, microbiota intestinal y psiconeuroinmunología digestiva, diseña pautas nutricionales basadas en tus analíticas y objetivos.',
     specialties: [
-      'Medicina integrativa y preventiva',
-      'Acompañamiento clínico familiar',
-      'Equilibrio hormonal, metabólico y digestivo',
+      'Nutrición de precisión',
+      'Microbiota intestinal',
+      'Psiconeuroinmunología digestiva',
     ],
   },
 ];
