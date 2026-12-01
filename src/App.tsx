@@ -690,8 +690,26 @@ export default function App() {
         {/* =====================================================================
             CTA INTERMEDIA — Deep Warm Bronze Banner #2D2D2D
         ===================================================================== */}
-        <section className="py-16 lg:py-20 bg-[#2D2D2D]">
-          <div className="max-w-6xl mx-auto px-5 sm:px-8">
+        <section className="relative py-16 lg:py-20 bg-[#2D2D2D] overflow-hidden">
+          <video
+            className="absolute inset-0 w-full h-full object-cover"
+            src="https://res.cloudinary.com/ddpujsrsg/video/upload/v1796122367/gemini_generated_video_dddd034d_yn7y0t.mp4"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            aria-hidden="true"
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                'linear-gradient(90deg, rgba(26,26,26,0.72) 0%, rgba(45,45,45,0.55) 55%, rgba(45,45,45,0.4) 100%)',
+            }}
+            aria-hidden="true"
+          />
+          <div className="relative max-w-6xl mx-auto px-5 sm:px-8 [text-shadow:0_1px_10px_rgba(0,0,0,0.3)]">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-8">
                 <h2 className="font-serif text-[clamp(1.75rem,3vw,2.45rem)] font-semibold text-white leading-[1.2] tracking-tight text-balance">
