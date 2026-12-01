@@ -858,16 +858,6 @@ export default function App() {
               <ReviewsCarousel reviews={PATIENT_REVIEWS} />
             </div>
 
-            <div className="mt-10 text-center">
-              <button
-                type="button"
-                onClick={() => setCasesOpen(true)}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-white border border-[#D4C4B0] hover:border-[#C9AB72] text-sm font-medium text-[#2D2D2D] hover:text-[#8C7444] transition-colors cursor-pointer shadow-xs"
-              >
-                <span>Ver casos de éxito con biomarcadores antes y después</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
-            </div>
           </div>
         </section>
 
