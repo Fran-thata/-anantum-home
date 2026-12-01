@@ -65,6 +65,7 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // FAQ state: todas cerradas al cargar; se abren una a una o todas con el botón
+  const [heroVideoPlaying, setHeroVideoPlaying] = useState(false);
   const [activeModuleId, setActiveModuleId] = useState<string>('focus');
   const [openFaqIds, setOpenFaqIds] = useState<string[]>([]);
 
@@ -309,19 +310,50 @@ export default function App() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="relative rounded-2xl overflow-hidden border border-white/15 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)] bg-[#1A1A1A] aspect-video">
-                <iframe
-                  src="https://fast.wistia.net/embed/iframe/fg7pir5101?videoFoam=false&playerColor=C9AB72"
-                  title="Cristina Sánchez, fundadora de ANANTUM Clinics, presenta la clínica"
-                  allow="autoplay; fullscreen"
-                  allowFullScreen
-                  className="absolute inset-0 w-full h-full border-0"
-                />
+              <div className="relative rounded-[22px] overflow-hidden border border-white/15 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.6)] bg-[#1A1A1A] aspect-[16/9.1]">
+                {heroVideoPlaying ? (
+                  <iframe
+                    src="https://fast.wistia.net/embed/iframe/fg7pir5101?videoFoam=false&autoPlay=true&playerColor=C9AB72"
+                    title="Cristina Sánchez, fundadora de ANANTUM Clinics, presenta la clínica"
+                    allow="autoplay; fullscreen"
+                    allowFullScreen
+                    className="absolute inset-0 w-full h-full border-0"
+                  />
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setHeroVideoPlaying(true)}
+                    aria-label="Reproducir vídeo de Cristina Sánchez, fundadora de ANANTUM Clinics"
+                    className="group absolute inset-0 w-full h-full text-left cursor-pointer"
+                  >
+                    <SafeImage
+                      src="https://anantumclinics.com/assets/media/home-cristina-preview.png"
+                      alt="Cristina Sánchez, fundadora de ANANTUM Clinics"
+                      className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.02]"
+                    />
+                    <span
+                      aria-hidden="true"
+                      className="absolute inset-0 bg-[linear-gradient(180deg,rgba(26,26,26,0.05)_0%,rgba(26,26,26,0.18)_45%,rgba(26,26,26,0.55)_100%)]"
+                    />
+                    <span className="absolute inset-x-6 top-1/2 -translate-y-1/2 text-center font-serif text-[clamp(1.15rem,2vw,1.6rem)] text-white leading-snug [text-shadow:0_2px_14px_rgba(0,0,0,0.45)]">
+                      Tu biología puede volver a estar a tu favor.
+                    </span>
+                    <span className="absolute left-5 sm:left-7 bottom-5 sm:bottom-6 [text-shadow:0_1px_10px_rgba(0,0,0,0.45)]">
+                      <span className="block font-serif text-[clamp(1.15rem,1.9vw,1.55rem)] font-semibold text-white leading-tight">
+                        Cristina Sánchez
+                      </span>
+                      <span className="block text-[11px] sm:text-xs font-semibold tracking-[0.16em] uppercase text-[#E8D4A8] mt-1">
+                        Founder ANANTUM
+                      </span>
+                    </span>
+                    <span className="absolute right-5 sm:right-6 bottom-5 sm:bottom-6 w-14 h-14 sm:w-[72px] sm:h-[72px] rounded-2xl bg-[#C9AB72]/90 group-hover:bg-[#C9AB72] flex items-center justify-center shadow-lg transition-all duration-200 group-hover:scale-105">
+                      <svg viewBox="0 0 24 24" className="w-6 h-6 sm:w-7 sm:h-7 fill-white ml-1" aria-hidden="true">
+                        <path d="M7 4.5v15a1 1 0 0 0 1.53.85l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 7 4.5Z" />
+                      </svg>
+                    </span>
+                  </button>
+                )}
               </div>
-              <p className="mt-3 text-sm text-[#F7F0EB] [text-shadow:0_1px_8px_rgba(0,0,0,0.4)]">
-                <span className="font-semibold text-white">Cristina Sánchez</span> · Fundadora de
-                ANANTUM Clinics
-              </p>
             </div>
            </div>
           </div>
