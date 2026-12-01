@@ -471,7 +471,7 @@ export default function App() {
                       <button
                         type="button"
                         onClick={openDetail}
-                        className="mt-5 inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer group/link"
+                        className="mt-5 self-start inline-flex items-center gap-2 px-6 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-[15px] font-medium shadow-sm transition-colors duration-150 cursor-pointer whitespace-nowrap group/link focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8]"
                       >
                         Descubrir programa
                         <ArrowRight className="w-4 h-4 transition-transform group-hover/link:translate-x-1" />
@@ -596,7 +596,7 @@ export default function App() {
                         <button
                           type="button"
                           onClick={openDetail}
-                          className="inline-flex items-center gap-2 text-[16px] font-semibold text-[#8C7444] hover:text-[#2D2D2D] transition-colors cursor-pointer group/link"
+                          className="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-[15px] font-medium shadow-sm transition-colors duration-150 cursor-pointer whitespace-nowrap group/link focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8]"
                         >
                           Descubrir {shortName}
                           <ArrowUpRight className="w-4 h-4 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
