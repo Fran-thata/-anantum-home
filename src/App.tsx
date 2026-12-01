@@ -36,6 +36,7 @@ import {
   LONGEVITY_PROGRAMS,
   LONGEVITY_TREATMENTS,
   PATIENT_REVIEWS,
+  GOOGLE_REVIEWS_SUMMARY,
   TEAM_MEMBERS,
   TeamMember,
 } from './data/clinicData';
@@ -45,6 +46,7 @@ import {
   TreatmentLineIcon,
 } from './components/DentalIcons';
 import { SafeImage } from './components/SafeImage';
+import { ReviewsCarousel } from './components/ReviewsCarousel';
 import {
   BioAgeTestModal,
   BiomarkerCasesModal,
@@ -814,49 +816,26 @@ export default function App() {
               <h2 className="font-serif text-[clamp(1.85rem,3vw,2.6rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                 Opiniones de pacientes
               </h2>
+              <a
+                href={GOOGLE_REVIEWS_SUMMARY.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 mt-4 text-[15px] text-[#2D2D2D] hover:text-[#8C7444] transition-colors"
+              >
+                <span className="font-semibold">{GOOGLE_REVIEWS_SUMMARY.rating}</span>
+                <span className="flex items-center gap-0.5 text-[#C9AB72]" aria-hidden="true">
+                  {Array.from({ length: 5 }).map((_, i) => (
+                    <Star key={i} className="w-4 h-4 fill-current" />
+                  ))}
+                </span>
+                <span className="text-[#6B5C4E] underline underline-offset-4 decoration-[#D4C4B0]">
+                  {GOOGLE_REVIEWS_SUMMARY.total} reseñas en Google
+                </span>
+              </a>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
-              {PATIENT_REVIEWS.map((review) => (
-                <article
-                  key={review.id}
-                  className="bg-white rounded-2xl p-8 border border-[#EEE5D7] relative text-center flex flex-col items-center justify-between shadow-sm"
-                >
-                  <span
-                    aria-hidden="true"
-                    className="absolute top-5 left-6 font-display text-4xl leading-none font-bold text-[#C9AB72] select-none"
-                  >
-                    “
-                  </span>
-
-                  <div className="flex flex-col items-center">
-                    <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-[#E8D4A8] bg-[#F7F0EB] mt-1 shrink-0">
-                      <SafeImage
-                        src={review.avatar}
-                        alt={`Foto de ${review.author}`}
-                        className="w-full h-full object-cover object-top"
-                      />
-                    </div>
-
-                    <div
-                      className="flex items-center gap-0.5 text-[#C9AB72] mt-3.5"
-                      aria-label="5 de 5 estrellas en Google"
-                    >
-                      {Array.from({ length: 5 }).map((_, i) => (
-                        <Star key={i} className="w-3.5 h-3.5 fill-current" />
-                      ))}
-                    </div>
-
-                    <p className="text-sm text-[#3A3A36] leading-relaxed mt-4">
-                      «{review.quote}»
-                    </p>
-                  </div>
-
-                  <p className="text-xs font-medium text-[#8D8D8D] mt-6 pt-4 border-t border-[#F7F0EB] w-full">
-                    {review.author}, {review.city}, reseña en Google
-                  </p>
-                </article>
-              ))}
+            <div className="mt-12">
+              <ReviewsCarousel reviews={PATIENT_REVIEWS} />
             </div>
 
             <div className="mt-10 text-center">

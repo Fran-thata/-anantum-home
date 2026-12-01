@@ -50,9 +50,15 @@ export interface PatientReview {
   id: string;
   quote: string;
   author: string;
-  city: string;
-  avatar: string;
+  date: string;
+  rating: number;
 }
+
+export const GOOGLE_REVIEWS_SUMMARY = {
+  rating: '5,0',
+  total: 10,
+  url: 'https://www.google.com/maps?cid=5610888417213050749',
+};
 
 export interface BiomarkerCase {
   id: string;
@@ -367,27 +373,75 @@ export const MULTIDISCIPLINARY_TEAM = [
 export const PATIENT_REVIEWS: PatientReview[] = [
   {
     id: 'rev-1',
+    author: "Eduardo Orozco",
+    date: "Hace un mes",
+    rating: 5,
     quote:
-      'Desde la valoración inicial entendí por qué me faltaba energía. Con mis analíticas y el acompañamiento continuo he recuperado descanso y claridad mental.',
-    author: 'Javier M.',
-    city: 'Alicante',
-    avatar: ANANTUM_IMAGES.avatar1,
+      "La verdad es que ANANTUM me ha sorprendido para bien. Sobre todo por el equipo y por la forma que tienen de entender la medicina.\n\nHe tenido contacto con el psicólogo, nutricionista, doctor y care manager, y todos tienen algo que para mí marca la diferencia: entienden perfectamente hacia dónde va la medicina moderna y, sobre todo, entienden de verdad el concepto de biohacking.\n\nY digo “de verdad” porque muchas veces se utiliza la palabra biohacking como un simple anglicismo y poco más. Aquí lo convierten en algo operativo, práctico y personalizado. No se trata de hacer cosas porque estén de moda, sino de entender cómo funciona tu cuerpo, analizarlo y tomar decisiones con criterio para mejorar salud, rendimiento y calidad de vida.\n\nMe ha gustado mucho esa visión global y que todos los profesionales estén alineados. Se nota que hay conocimiento, coordinación y una filosofía de trabajo detrás.\n\nY, por supuesto, detrás de todo esto está la líder de este proyecto, todo un referente y una persona con una visión muy clara de hacia dónde va la medicina. Ese tipo de proyectos no se construyen solamente con conocimiento, sino también con mucha visión, capacidad y ganas de hacer las cosas de otra manera. Y eso se nota.\n\nPara mí, ANANTUM representa bastante bien hacia dónde debería evolucionar la medicina: más preventiva, más personalizada y apoyada en datos, pero sin perder la parte humana.",
   },
   {
     id: 'rev-2',
+    author: "Rosana Pérez Navarro",
+    date: "Hace un mes",
+    rating: 5,
     quote:
-      'Un equipo médico riguroso y muy cercano. Seguí el programa online con mi Care Manager y mis biomarcadores mejoraron de forma medible en seis meses.',
-    author: 'Carlos R.',
-    city: 'Madrid',
-    avatar: ANANTUM_IMAGES.avatar2,
+      "En estado de perimenopausia, no dormía bien, digestiones pesadas, sudores nocturnos. Conocí esta clínica por una amiga y estoy encantada. El médico no solamente estudia tu historia clínica. Te hacen analíticas muy específicas y crean un tratamiento concreto a tu situación personal en cada tramo de tu tratamiento. Estoy encantada y mejorando muchísimo!!! La recomiendo 100%",
   },
   {
     id: 'rev-3',
+    author: "Yolanda Martin-albo",
+    date: "Hace un mes",
+    rating: 5,
     quote:
-      'Nada de soluciones genéricas: estudiaron mis hormonas, mi microbiota y mi estrés al detalle. Hoy me siento con más vitalidad que hace diez años.',
-    author: 'Roberto L.',
-    city: 'Valencia',
-    avatar: ANANTUM_IMAGES.avatar3,
+      "Descubrí ANANTUM Clinics hace poco y ha sido todo un acierto. Desde el primer momento te hacen sentir en casa. El equipo es muy profesional, te explican todo con calma y sin prisas. La clínica es una pasada, moderna, tranquila y con un gusto exquisito. Se nota que apuestan por la calidad y la medicina bien hecha. Sin duda, mi clínica de referencia en Alicante.",
+  },
+  {
+    id: 'rev-4',
+    author: "Leyla",
+    date: "Hace un mes",
+    rating: 5,
+    quote:
+      "ANANTUM Clinics ofrece un trabajo de excelente calidad. Se nota el profesionalismo, la dedicación y el cuidado de todo el equipo. Cristina es una profesional muy preparada, comprometida y apasionada por su trabajo. Me encanta la atención y la confianza que transmite todo el equipo. ¡Totalmente recomendable!",
+  },
+  {
+    id: 'rev-5',
+    author: "Nadia Lanero",
+    date: "Hace un mes",
+    rating: 5,
+    quote:
+      "La calidad en el trato es excelente y los grandes profesionales que te atienden, como el Dr Soler y el resto del equipo son excepcionales. El resultado es una transformación  única.",
+  },
+  {
+    id: 'rev-6',
+    author: "Miriam Gomez Garrido",
+    date: "Hace un mes",
+    rating: 5,
+    quote:
+      "Son especialistas en optimización biológica y muy recomendables si tu objetivo es tener un bien estado de salud y longevidad, trato excelente y precios razonables",
+  },
+  {
+    id: 'rev-7',
+    author: "Alicia Lopez",
+    date: "Hace un mes",
+    rating: 5,
+    quote:
+      "Me ha gustado mucho el trato profesional y humano, valoro mucho saber que estoy en buenas manos y ante las dudas y preguntas tengo respuestas y espectativas reales.",
+  },
+  {
+    id: 'rev-8',
+    author: "Fernando Carlos Abadía Domínguez",
+    date: "Hace una semana",
+    rating: 5,
+    quote:
+      "Confianza 100 %, en síntesis",
+  },
+  {
+    id: 'rev-9',
+    author: "Francisco Zamorano Martin",
+    date: "Hace un mes",
+    rating: 5,
+    quote:
+      "Un trato excepcional!",
   },
 ];
 
