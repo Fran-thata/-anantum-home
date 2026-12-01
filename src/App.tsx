@@ -350,18 +350,25 @@ export default function App() {
           <div className="max-w-6xl mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
               {/* Left: Staggered Portrait of Cristina Sánchez + Clinic Consultation Suite */}
-              <div className="lg:col-span-5">
-                <div className="rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
-                  <SafeImage
-                    src="https://res.cloudinary.com/ddpujsrsg/image/upload/v1796068501/Gemini_Generated_Image_b2hfpdb2hfpdb2hf_h9w9q4.jpg"
-                    alt="ANANTUM Clinics, clínica de longevidad en Alicante"
-                    className="w-full aspect-[4/5] object-cover object-center"
+              <div className="lg:col-span-6">
+                <div className="relative rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#2D2D2D] aspect-video">
+                  <iframe
+                    src="https://fast.wistia.net/embed/iframe/fg7pir5101?videoFoam=false&playerColor=C9AB72"
+                    title="Cristina Sánchez, fundadora de ANANTUM Clinics, presenta la clínica"
+                    allow="autoplay; fullscreen"
+                    allowFullScreen
+                    loading="lazy"
+                    className="absolute inset-0 w-full h-full border-0"
                   />
                 </div>
+                <p className="mt-3 text-sm text-[#6B5C4E]">
+                  <span className="font-semibold text-[#2D2D2D]">Cristina Sánchez</span> · Fundadora
+                  de ANANTUM Clinics
+                </p>
               </div>
 
               {/* Right: Complete Verbatim Copy */}
-              <div className="lg:col-span-7">
+              <div className="lg:col-span-6">
                 <p className="text-sm font-medium text-[#8C7444]">Sobre ANANTUM</p>
                 <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
                   Expertos en longevidad con 25 años en el sector salud
