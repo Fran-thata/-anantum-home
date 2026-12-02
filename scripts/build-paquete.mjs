@@ -8,6 +8,8 @@ const BASE = '/home-nueva/';
 const out = path.resolve('paquete/home-nueva');
 fs.rmSync('paquete', { recursive: true, force: true });
 execSync(`npx vite build --base=${BASE} --outDir ${out} --emptyOutDir`, { stdio: 'inherit' });
+// Pre-render: el texto de la home va dentro del HTML (Google y las IA lo leen sin JavaScript)
+execSync(`node scripts/prerender.mjs ${out} ${BASE}`, { stdio: 'inherit' });
 
 const indexPath = path.join(out, 'index.html');
 let html = fs.readFileSync(indexPath, 'utf8');

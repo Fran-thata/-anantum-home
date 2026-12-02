@@ -523,6 +523,7 @@ export default function App() {
                 LONGEVITY_MODULES.findIndex((m) => m.id === activeModuleId),
               );
               const mod = LONGEVITY_MODULES[idx];
+              const activeIdx = idx;
               const shortName = mod.programTag.replace(/^Programa\s+/i, '');
               const openDetail = () =>
                 setActiveDetail({
@@ -568,9 +569,23 @@ export default function App() {
                     })}
                   </div>
 
+                  {/* Todos los módulos van en el HTML (Google y las IA los leen); solo se muestra el activo */}
+                  {LONGEVITY_MODULES.map((mod, idx) => {
+                    const shortName = mod.programTag.replace(/^Programa\s+/i, '');
+                    const openDetail = () =>
+                      setActiveDetail({
+                        kicker: mod.programTag,
+                        title: mod.title,
+                        description: mod.description,
+                        extra: mod.details,
+                        bullets: mod.focusPoints,
+                        interestPreset: 'Programas y módulos',
+                      });
+                    return (
                   <div
                     key={mod.id}
                     role="tabpanel"
+                    hidden={idx !== activeIdx}
                     className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center mt-7 animate-[fadeIn_0.35s_ease]"
                   >
                     <div className="overflow-hidden rounded-lg bg-[#EEE5D7]">
@@ -615,6 +630,8 @@ export default function App() {
                       </div>
                     </div>
                   </div>
+                    );
+                  })}
                 </div>
               );
             })()}
@@ -990,13 +1007,15 @@ export default function App() {
                           }`}
                         />
                       </button>
-                      {isOpen && (
-                        <div className="pb-6 pr-4 space-y-3 text-sm sm:text-[15px] text-[#3A3A36] leading-[1.72]">
-                          {faq.paragraphs.map((paragraph, pIdx) => (
-                            <p key={pIdx}>{paragraph}</p>
-                          ))}
-                        </div>
-                      )}
+                      {/* Siempre en el HTML (Google y las IA leen las respuestas); oculto si está cerrado */}
+                      <div
+                        hidden={!isOpen}
+                        className="pb-6 pr-4 space-y-3 text-sm sm:text-[15px] text-[#3A3A36] leading-[1.72]"
+                      >
+                        {faq.paragraphs.map((paragraph, pIdx) => (
+                          <p key={pIdx}>{paragraph}</p>
+                        ))}
+                      </div>
                     </div>
                   );
                 })}
