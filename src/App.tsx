@@ -44,7 +44,6 @@ import {
   TeamMember,
 } from './data/clinicData';
 import {
-  BrandLogoMark,
   ModuleLineIcon,
   TreatmentLineIcon,
 } from './components/DentalIcons';
@@ -156,12 +155,23 @@ export default function App() {
           {/* Zone 1: Brand */}
           <a
             href="#inicio"
-            className={`flex items-center gap-2.5 ${scrolled ? 'text-[#2D2D2D]' : 'text-white'} whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8] rounded-md`}
+            className={`flex items-center gap-3 ${scrolled ? 'text-[#2D2D2D]' : 'text-white'} whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8] rounded-md`}
           >
-            <BrandLogoMark className={`w-7 h-7 ${scrolled ? 'text-[#C9AB72]' : 'text-[#E8D4A8]'}`} />
-            <span className="font-display text-lg sm:text-xl font-semibold tracking-tight">
-              ANANTUM Clinics
-            </span>
+            <img
+              src={scrolled ? '/brand/isotipo-dorado.png' : '/brand/isotipo-blanco.png'}
+              alt=""
+              aria-hidden="true"
+              width={36}
+              height={37}
+              className="w-8 h-8 sm:w-9 sm:h-9 object-contain"
+            />
+            <img
+              src={scrolled ? '/brand/logotipo-dorado.png' : '/brand/logotipo-blanco.png'}
+              alt="ANANTUM Clinics"
+              width={150}
+              height={15}
+              className="h-[13px] sm:h-[15px] w-auto"
+            />
           </a>
 
           {/* Zone 2: 5 Single-Line Navigation Links */}
@@ -1257,12 +1267,23 @@ export default function App() {
             <div className="md:col-span-5">
               <a
                 href="#inicio"
-                className="inline-flex items-center gap-2.5 text-white whitespace-nowrap"
+                className="inline-flex items-center gap-3 text-white whitespace-nowrap"
               >
-                <BrandLogoMark className="w-7 h-7 text-[#E8D4A8]" />
-                <span className="font-display text-xl font-semibold tracking-tight">
-                  ANANTUM Clinics
-                </span>
+                <img
+                  src="/brand/isotipo-blanco.png"
+                  alt=""
+                  aria-hidden="true"
+                  width={40}
+                  height={41}
+                  className="w-10 h-10 object-contain"
+                />
+                <img
+                  src="/brand/logotipo-blanco.png"
+                  alt="ANANTUM Clinics"
+                  width={160}
+                  height={16}
+                  className="h-4 w-auto"
+                />
               </a>
 
               <div className="mt-5 space-y-2 text-sm text-[#D4C4B0]">
