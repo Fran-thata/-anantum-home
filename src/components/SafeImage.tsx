@@ -17,7 +17,7 @@ export function SafeImage({ src, alt, className = '', fallbackLabel }: SafeImage
         role="img"
         aria-label={alt}
       >
-        <img src="/brand/isotipo-dorado.png" alt="" aria-hidden="true" className="w-10 h-10 mb-2 object-contain" />
+        <img src={`${import.meta.env.BASE_URL}brand/isotipo-dorado.png`} alt="" aria-hidden="true" className="w-10 h-10 mb-2 object-contain" />
         <span className="text-xs font-medium tracking-wide">{fallbackLabel || alt}</span>
       </div>
     );

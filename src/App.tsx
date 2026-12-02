@@ -48,6 +48,7 @@ import {
   TreatmentLineIcon,
 } from './components/DentalIcons';
 import { SafeImage } from './components/SafeImage';
+import { goToAgenda, goToBioTest } from './lib/tracking';
 import { ReviewsCarousel } from './components/ReviewsCarousel';
 import {
   BioAgeTestModal,
@@ -97,11 +98,10 @@ export default function App() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const openBooking = (interest = 'Valoración inicial', modality = 'Presencial en Alicante') => {
-    setBookingInterest(interest);
-    setBookingModality(modality);
-    setBookingOpen(true);
+  // Reserva real: lleva a /agenda de anantumclinics.com con las UTM (ver src/lib/tracking.ts)
+  const openBooking = (_interest = 'Valoración inicial', _modality = 'Presencial en Alicante') => {
     setMobileMenuOpen(false);
+    goToAgenda();
   };
 
   const toggleFaq = (id: string) => {
@@ -158,7 +158,7 @@ export default function App() {
             className={`flex items-center gap-3 ${scrolled ? 'text-[#2D2D2D]' : 'text-white'} whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E8D4A8] rounded-md`}
           >
             <img
-              src={scrolled ? '/brand/isotipo-dorado.png' : '/brand/isotipo-blanco.png'}
+              src={scrolled ? `${import.meta.env.BASE_URL}brand/isotipo-dorado.png` : `${import.meta.env.BASE_URL}brand/isotipo-blanco.png`}
               alt=""
               aria-hidden="true"
               width={36}
@@ -166,7 +166,7 @@ export default function App() {
               className="w-8 h-8 sm:w-9 sm:h-9 object-contain"
             />
             <img
-              src={scrolled ? '/brand/logotipo-dorado.png' : '/brand/logotipo-blanco.png'}
+              src={scrolled ? `${import.meta.env.BASE_URL}brand/logotipo-dorado.png` : `${import.meta.env.BASE_URL}brand/logotipo-blanco.png`}
               alt="ANANTUM Clinics"
               width={150}
               height={15}
@@ -309,7 +309,7 @@ export default function App() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setBioTestOpen(true)}
+                  onClick={() => goToBioTest()}
                   className="px-6 py-3 rounded-md border border-white/45 text-white hover:bg-white/10 text-[15.5px] font-medium transition-colors duration-150 cursor-pointer whitespace-nowrap"
                 >
                   Test de edad biológica gratis
@@ -332,8 +332,8 @@ export default function App() {
                   type="button"
                   onClick={() => {
                     if (pillar.action === 'scroll-about') scrollToSection('sobre-anantum');
-                    if (pillar.action === 'open-cases') setCasesOpen(true);
-                    if (pillar.action === 'open-biotest') setBioTestOpen(true);
+                    if (pillar.action === 'open-cases') scrollToSection('casos-exito');
+                    if (pillar.action === 'open-biotest') goToBioTest();
                   }}
                   className="flex items-start gap-3.5 p-5 lg:p-5 text-left group cursor-pointer bg-[#FFF9F3] border border-[#EEE5D7] rounded-2xl shadow-[0_18px_40px_-20px_rgba(45,45,45,0.35)] hover:-translate-y-0.5 hover:shadow-[0_22px_44px_-18px_rgba(45,45,45,0.4)] transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9AB72]"
                 >
@@ -644,7 +644,7 @@ export default function App() {
                   key={item.id}
                   onClick={() => {
                     if (item.opensBioTest) {
-                      setBioTestOpen(true);
+                      goToBioTest();
                     } else {
                       setActiveDetail({
                         kicker: 'Tratamientos y pruebas de longevidad',
@@ -679,7 +679,7 @@ export default function App() {
                       onClick={(e) => {
                         e.stopPropagation();
                         if (item.opensBioTest) {
-                          setBioTestOpen(true);
+                          goToBioTest();
                         } else {
                           setActiveDetail({
                             kicker: 'Tratamientos y pruebas de longevidad',
@@ -1018,8 +1018,8 @@ export default function App() {
                   Pide información
                 </h2>
                 <p className="text-[15px] text-[#6B5C4E] leading-[1.7] mt-3.5">
-                  Déjanos tus datos y el equipo médico te contacta para resolver tus dudas o
-                  reservar tu valoración inicial.
+                  Reserva en nuestra agenda o llámanos: el equipo médico resolverá tus dudas antes de
+                  tu valoración inicial.
                 </p>
 
                 <div className="mt-8 space-y-5 pt-7 border-t border-[#EEE5D7]">
@@ -1086,169 +1086,48 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Right: Complete Contact Form */}
+              {/* Right: Reserva conectada a la agenda real (Booking Calendar → Sheets → Kommo) */}
               <div className="lg:col-span-7">
-                <div className="bg-white rounded-2xl p-7 sm:p-9 border border-[#EEE5D7] shadow-sm">
-                  {contactSubmitted ? (
-                    <div className="py-10 text-center">
-                      <div className="w-14 h-14 mx-auto rounded-full bg-[#F7F0EB] border border-[#D4C4B0] flex items-center justify-center text-[#8C7444] mb-4">
-                        <Check className="w-7 h-7" />
-                      </div>
-                      <h3 className="font-display text-xl font-semibold text-[#2D2D2D]">
-                        Mensaje enviado correctamente
-                      </h3>
-                      <p className="text-sm text-[#6B5C4E] mt-2 max-w-md mx-auto leading-relaxed">
-                        Gracias, <span className="font-medium text-[#2D2D2D]">{contactName}</span>.
-                        Hemos recibido tu consulta sobre{' '}
-                        <span className="font-medium text-[#2D2D2D]">{contactInterest}</span> y el
-                        equipo médico de ANANTUM Clinics te contactará muy pronto.
-                      </p>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setContactSubmitted(false);
-                          setContactName('');
-                          setContactPhone('');
-                          setContactEmail('');
-                          setContactMessage('');
-                          setContactPrivacy(false);
-                        }}
-                        className="mt-6 px-5 py-2.5 rounded-md border border-[#D4C4B0] text-sm font-medium text-[#3A3A36] hover:bg-[#F7F0EB] transition-colors cursor-pointer"
-                      >
-                        Enviar otra consulta
-                      </button>
-                    </div>
-                  ) : (
-                    <form onSubmit={handleContactSubmit} className="space-y-4" noValidate>
-                      {contactError && (
-                        <div className="px-4 py-3 rounded-lg bg-[#F5E3D0] border border-[#F5E3D0] text-xs font-medium text-[#8B3E1E]">
-                          {contactError}
-                        </div>
-                      )}
-
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div>
-                          <label
-                            htmlFor="c-name"
-                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
-                          >
-                            Nombre
-                          </label>
-                          <input
-                            id="c-name"
-                            type="text"
-                            value={contactName}
-                            onChange={(e) => setContactName(e.target.value)}
-                            placeholder="Tu nombre"
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
-                          />
-                        </div>
-
-                        <div>
-                          <label
-                            htmlFor="c-phone"
-                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
-                          >
-                            Teléfono
-                          </label>
-                          <input
-                            id="c-phone"
-                            type="tel"
-                            value={contactPhone}
-                            onChange={(e) => setContactPhone(e.target.value)}
-                            placeholder="+34 600 000 000"
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
-                          />
-                        </div>
-                      </div>
-
-                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        <div>
-                          <label
-                            htmlFor="c-email"
-                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
-                          >
-                            Email
-                          </label>
-                          <input
-                            id="c-email"
-                            type="email"
-                            value={contactEmail}
-                            onChange={(e) => setContactEmail(e.target.value)}
-                            placeholder="tu@email.com"
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
-                          />
-                        </div>
-
-                        <div>
-                          <label
-                            htmlFor="c-interest"
-                            className="block text-xs font-medium text-[#3A3A36] mb-1.5"
-                          >
-                            ¿Qué te interesa?
-                          </label>
-                          <select
-                            id="c-interest"
-                            value={contactInterest}
-                            onChange={(e) => setContactInterest(e.target.value)}
-                            className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20"
-                          >
-                            {INTEREST_OPTIONS.map((opt) => (
-                              <option key={opt} value={opt}>
-                                {opt}
-                              </option>
-                            ))}
-                          </select>
-                        </div>
-                      </div>
-
-                      <div>
-                        <label
-                          htmlFor="c-message"
-                          className="block text-xs font-medium text-[#3A3A36] mb-1.5"
-                        >
-                          Mensaje
-                        </label>
-                        <textarea
-                          id="c-message"
-                          rows={4}
-                          value={contactMessage}
-                          onChange={(e) => setContactMessage(e.target.value)}
-                          placeholder="Cuéntanos en qué podemos ayudarte..."
-                          className="w-full px-3.5 py-2.5 text-sm rounded-lg bg-[#FAFAF8] border border-[#EEE5D7] text-[#2D2D2D] placeholder:text-[#8D8D8D] focus:outline-none focus:bg-white focus:border-[#C9AB72] focus:ring-2 focus:ring-[#C9AB72]/20 resize-none"
-                        />
-                      </div>
-
-                      <div className="flex items-start gap-2.5 pt-1">
-                        <input
-                          id="c-privacy"
-                          type="checkbox"
-                          checked={contactPrivacy}
-                          onChange={(e) => setContactPrivacy(e.target.checked)}
-                          className="mt-1 rounded border-[#D4C4B0] accent-[#C9AB72] cursor-pointer"
-                        />
-                        <label htmlFor="c-privacy" className="text-xs text-[#6B5C4E] leading-relaxed cursor-pointer">
-                          He leído y acepto la{' '}
-                          <button
-                            type="button"
-                            onClick={() => setLegalDoc('privacy')}
-                            className="underline text-[#8C7444] hover:text-[#2D2D2D] cursor-pointer"
-                          >
-                            política de privacidad
-                          </button>
-                        </label>
-                      </div>
-
-                      <div className="pt-2">
-                        <button
-                          type="submit"
-                          className="px-8 py-3 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors duration-150 cursor-pointer shadow-sm whitespace-nowrap"
-                        >
-                          Enviar
-                        </button>
-                      </div>
-                    </form>
-                  )}
+                <div className="bg-white rounded-2xl p-7 sm:p-10 border border-[#EEE5D7] shadow-sm">
+                  <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#8C7444]">
+                    Valoración inicial
+                  </p>
+                  <h3 className="font-serif text-[clamp(1.5rem,2.4vw,1.9rem)] font-semibold text-[#2D2D2D] leading-tight mt-2">
+                    Reserva tu valoración y te llamamos
+                  </h3>
+                  <p className="text-[15px] text-[#3A3A36] leading-[1.7] mt-3">
+                    Elige el día que mejor te venga en nuestra agenda. El equipo de ANANTUM te
+                    contactará para confirmar la cita y resolver tus dudas antes de venir.
+                  </p>
+                  <ul className="mt-5 space-y-2.5">
+                    {[
+                      'Valoración médica de tus síntomas, analíticas y objetivos',
+                      'Presencial en Alicante u online en toda España',
+                      'Sin compromiso: sales sabiendo qué hacer',
+                    ].map((point) => (
+                      <li key={point} className="flex items-start gap-2.5 text-[14.5px] text-[#3A3A36]">
+                        <Check className="w-4 h-4 text-[#C9AB72] shrink-0 mt-[3px]" />
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="mt-7 flex flex-col sm:flex-row gap-3">
+                    <button
+                      type="button"
+                      onClick={() => openBooking('Valoración inicial')}
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-[15px] font-medium shadow-sm transition-colors duration-150 cursor-pointer whitespace-nowrap"
+                    >
+                      Reservar valoración inicial
+                      <ArrowRight className="w-4 h-4" />
+                    </button>
+                    <a
+                      href="tel:+34613807963"
+                      className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-md border border-[#D4C4B0] hover:border-[#C9AB72] text-[#2D2D2D] hover:text-[#8C7444] text-[15px] font-medium transition-colors whitespace-nowrap tabular-nums"
+                    >
+                      <Phone className="w-4 h-4" />
+                      Llamar al +34 613 80 79 63
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1270,7 +1149,7 @@ export default function App() {
                 className="inline-flex items-center gap-3 text-white whitespace-nowrap"
               >
                 <img
-                  src="/brand/isotipo-blanco.png"
+                  src={`${import.meta.env.BASE_URL}brand/isotipo-blanco.png`}
                   alt=""
                   aria-hidden="true"
                   width={40}
@@ -1278,7 +1157,7 @@ export default function App() {
                   className="w-10 h-10 object-contain"
                 />
                 <img
-                  src="/brand/logotipo-blanco.png"
+                  src={`${import.meta.env.BASE_URL}brand/logotipo-blanco.png`}
                   alt="ANANTUM Clinics"
                   width={160}
                   height={16}

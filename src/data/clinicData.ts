@@ -79,15 +79,15 @@ export interface FaqItem {
 }
 
 export const ANANTUM_IMAGES = {
-  heroClinic: '/src/assets/images/anantum_hero_clinic_1796045447426.jpg',
-  cristina: '/src/assets/images/anantum_about_cristina_1796045448203.jpg',
-  drVictor: '/src/assets/images/anantum_doctor_victor_1796045455440.jpg',
-  draErika: '/src/assets/images/anantum_doctor_erika_1796045451065.jpg',
-  therapyNad: '/src/assets/images/anantum_therapy_nad_1796045459191.jpg',
-  consultationSuite: '/src/assets/images/anantum_hyperbaric_wellness_1796045460316.jpg',
-  avatar1: '/src/assets/images/avatar_bryan_1796038235694.jpg',
-  avatar2: '/src/assets/images/avatar_michael_1796038235565.jpg',
-  avatar3: '/src/assets/images/avatar_robert_1796038236096.jpg',
+  heroClinic: `${import.meta.env.BASE_URL}src/assets/images/anantum_hero_clinic_1796045447426.jpg`,
+  cristina: `${import.meta.env.BASE_URL}src/assets/images/anantum_about_cristina_1796045448203.jpg`,
+  drVictor: `${import.meta.env.BASE_URL}src/assets/images/anantum_doctor_victor_1796045455440.jpg`,
+  draErika: `${import.meta.env.BASE_URL}src/assets/images/anantum_doctor_erika_1796045451065.jpg`,
+  therapyNad: `${import.meta.env.BASE_URL}src/assets/images/anantum_therapy_nad_1796045459191.jpg`,
+  consultationSuite: `${import.meta.env.BASE_URL}src/assets/images/anantum_hyperbaric_wellness_1796045460316.jpg`,
+  avatar1: `${import.meta.env.BASE_URL}src/assets/images/avatar_bryan_1796038235694.jpg`,
+  avatar2: `${import.meta.env.BASE_URL}src/assets/images/avatar_michael_1796038235565.jpg`,
+  avatar3: `${import.meta.env.BASE_URL}src/assets/images/avatar_robert_1796038236096.jpg`,
 };
 
 export const HERO_PILLARS = [
