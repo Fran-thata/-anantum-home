@@ -2,8 +2,8 @@
 
 @theme {
   --font-serif: "Playfair Display", Georgia, serif;
-  --font-display: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
 
   --color-ivory: #FAFAF8;
   --color-beige-50: #F7F0EB;
