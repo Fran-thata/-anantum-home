@@ -60,6 +60,17 @@ import {
   LegalModal,
 } from './components/ClinicModals';
 
+// Menú principal (orden: oferta → complementos → herramientas → prueba social → contenido).
+// Cuando existan las páginas propias, cambiar los href por sus URL (/programas-longevidad, etc.).
+const MAIN_NAV = [
+  { href: '#sobre-anantum', label: 'Sobre ANANTUM' },
+  { href: '#programas', label: 'Programas' },
+  { href: '#modulos', label: 'Módulos' },
+  { href: '#tratamientos', label: 'Tratamientos' },
+  { href: '#casos-exito', label: 'Casos de éxito' },
+  { href: '#preguntas', label: 'Blog' },
+];
+
 export default function App() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -179,36 +190,15 @@ export default function App() {
             aria-label="Menú principal"
             className={`hidden lg:flex items-center gap-6 text-sm font-medium ${scrolled ? 'text-[#2D2D2D]' : 'text-white/90'}`}
           >
-            <a
-              href="#sobre-anantum"
-              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
-            >
-              Sobre ANANTUM
-            </a>
-            <a
-              href="#programas"
-              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
-            >
-              Programas
-            </a>
-            <a
-              href="#tratamientos"
-              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
-            >
-              Tratamientos
-            </a>
-            <a
-              href="#casos-exito"
-              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
-            >
-              Casos de éxito
-            </a>
-            <a
-              href="#preguntas"
-              className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
-            >
-              Blog
-            </a>
+            {MAIN_NAV.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className={`${scrolled ? 'hover:text-[#8C7444]' : 'hover:text-[#E8D4A8]'} transition-colors whitespace-nowrap shrink-0`}
+              >
+                {item.label}
+              </a>
+            ))}
           </nav>
 
           {/* Zone 3: Primary CTA Button + Mobile Drawer Toggle */}
@@ -236,11 +226,7 @@ export default function App() {
         {mobileMenuOpen && (
           <div className="lg:hidden bg-[#FFF9F3] border-t border-[#D4C4B0] px-6 py-5 space-y-3">
             {[
-              { href: '#sobre-anantum', label: 'Sobre ANANTUM' },
-              { href: '#programas', label: 'Programas' },
-              { href: '#tratamientos', label: 'Tratamientos' },
-              { href: '#casos-exito', label: 'Casos de éxito' },
-              { href: '#preguntas', label: 'Blog' },
+              ...MAIN_NAV,
               { href: '#pide-informacion', label: 'Pide información' },
             ].map((item) => (
               <a
@@ -1219,31 +1205,13 @@ export default function App() {
             <div className="md:col-span-3">
               <h3 className="font-display text-sm font-semibold text-white mb-4">Navegación</h3>
               <ul className="space-y-2 text-sm text-[#D4C4B0]">
-                <li>
-                  <a href="#sobre-anantum" className="hover:text-[#E8D4A8] transition-colors">
-                    Sobre ANANTUM
-                  </a>
-                </li>
-                <li>
-                  <a href="#programas" className="hover:text-[#E8D4A8] transition-colors">
-                    Programas
-                  </a>
-                </li>
-                <li>
-                  <a href="#tratamientos" className="hover:text-[#E8D4A8] transition-colors">
-                    Tratamientos
-                  </a>
-                </li>
-                <li>
-                  <a href="#casos-exito" className="hover:text-[#E8D4A8] transition-colors">
-                    Casos de éxito
-                  </a>
-                </li>
-                <li>
-                  <a href="#preguntas" className="hover:text-[#E8D4A8] transition-colors">
-                    Preguntas frecuentes
-                  </a>
-                </li>
+                {[...MAIN_NAV.filter((i) => i.label !== 'Blog'), { href: '#preguntas', label: 'Preguntas frecuentes' }].map((item) => (
+                  <li key={item.href + item.label}>
+                    <a href={item.href} className="hover:text-[#E8D4A8] transition-colors">
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
