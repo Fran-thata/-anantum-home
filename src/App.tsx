@@ -361,12 +361,12 @@ export default function App() {
               <div className="lg:col-span-7">
                 <p className="text-sm font-medium text-[#8C7444]">Sobre ANANTUM</p>
                 <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
-                  Médicos expertos en longevidad
+                  Médicos especializados en longevidad
                 </h2>
 
                 <div className="mt-5 space-y-4 text-[15px] text-[#6B5C4E] leading-[1.72]">
                   <p>
-                    En ANANTUM somos médicos expertos en longevidad y medicina integrativa. Nuestro
+                    En ANANTUM somos médicos especializados en longevidad y medicina integrativa. Nuestro
                     objetivo es que vivas más años conservando tu energía, tu autonomía y tu
                     claridad mental. A diferencia del antiaging estético, la medicina de longevidad
                     no trata la apariencia: es preventiva, personalizada y medible.
