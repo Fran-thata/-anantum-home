@@ -361,7 +361,7 @@ export default function App() {
               <div className="lg:col-span-7">
                 <p className="text-sm font-medium text-[#8C7444]">Sobre ANANTUM</p>
                 <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
-                  Médicos especializados en longevidad
+                  25 años de experiencia en salud y longevidad
                 </h2>
 
                 <div className="mt-5 space-y-4 text-[15px] text-[#6B5C4E] leading-[1.72]">
