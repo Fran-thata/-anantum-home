@@ -178,7 +178,7 @@ export default function App() {
             />
             <img
               src={scrolled ? `${import.meta.env.BASE_URL}brand/logotipo-dorado.png` : `${import.meta.env.BASE_URL}brand/logotipo-blanco.png`}
-              alt="ANANTUM Clinics"
+              alt="ANANTUM"
               width={150}
               height={15}
               className="h-[13px] sm:h-[15px] w-auto"
@@ -271,7 +271,7 @@ export default function App() {
           <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 w-full">
             <div className="max-w-2xl lg:max-w-[50%] [text-shadow:0_1px_12px_rgba(0,0,0,0.35)]">
               <h1 className="font-serif text-[clamp(2.2rem,3.55vw,3.2rem)] font-semibold text-white leading-[1.12] tracking-tight text-balance">
-                Clínica de longevidad y medicina antienvejecimiento
+                Medicina de longevidad y antienvejecimiento
               </h1>
 
               <p className="text-base sm:text-[17.5px] text-[#F7F0EB] leading-[1.62] mt-4">
@@ -351,7 +351,7 @@ export default function App() {
                 <div className="rounded-2xl overflow-hidden shadow-md border border-[#EEE5D7] bg-[#F7F0EB]">
                   <SafeImage
                     src="https://res.cloudinary.com/ddpujsrsg/image/upload/v1796068501/Gemini_Generated_Image_b2hfpdb2hfpdb2hf_h9w9q4.jpg"
-                    alt="ANANTUM Clinics, clínica de longevidad en Alicante"
+                    alt="Consulta de ANANTUM, medicina de longevidad en Alicante"
                     className="w-full aspect-[4/5] object-cover object-center"
                   />
                 </div>
@@ -361,12 +361,12 @@ export default function App() {
               <div className="lg:col-span-7">
                 <p className="text-sm font-medium text-[#8C7444]">Sobre ANANTUM</p>
                 <h2 className="font-serif text-[clamp(1.85rem,3vw,2.55rem)] font-semibold text-[#2D2D2D] leading-[1.18] tracking-tight mt-2 text-balance">
-                  Expertos en longevidad con 25 años en el sector salud
+                  Médicos expertos en longevidad
                 </h2>
 
                 <div className="mt-5 space-y-4 text-[15px] text-[#6B5C4E] leading-[1.72]">
                   <p>
-                    ANANTUM Clinics es una clínica de medicina integrativa y longevidad. Nuestro
+                    En ANANTUM somos médicos expertos en longevidad y medicina integrativa. Nuestro
                     objetivo es que vivas más años conservando tu energía, tu autonomía y tu
                     claridad mental. A diferencia del antiaging estético, la medicina de longevidad
                     no trata la apariencia: es preventiva, personalizada y medible.
@@ -439,7 +439,7 @@ export default function App() {
                     >
                       <SafeImage
                         src={program.image}
-                        alt={`Programa ${program.title} en ANANTUM Clinics, Alicante`}
+                        alt={`Programa ${program.title} en ANANTUM, Alicante`}
                         className="w-full aspect-[16/9] object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                       />
                     </button>
@@ -577,7 +577,7 @@ export default function App() {
                     <div className="overflow-hidden rounded-lg bg-[#EEE5D7]">
                       <SafeImage
                         src={mod.image || ANANTUM_IMAGES.heroClinic}
-                        alt={`${mod.title} — ${mod.programTag} en ANANTUM Clinics, Alicante`}
+                        alt={`${mod.title} — ${mod.programTag} en ANANTUM, Alicante`}
                         className="w-full aspect-[9/8] object-cover"
                       />
                     </div>
@@ -752,7 +752,7 @@ export default function App() {
                 </button>
                 <a
                   href="tel:+34613807963"
-                  aria-label="Llamar a ANANTUM Clinics al +34 613 80 79 63"
+                  aria-label="Llamar a ANANTUM al +34 613 80 79 63"
                   className="w-full sm:w-auto lg:w-64 inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-md border border-white/60 bg-white/5 hover:bg-white hover:text-[#2D2D2D] text-white text-sm font-medium transition-colors duration-150 whitespace-nowrap tabular-nums backdrop-blur-[2px]"
                 >
                   <Phone className="w-4 h-4" />
@@ -796,7 +796,7 @@ export default function App() {
                     {member.image && (
                       <SafeImage
                         src={member.image}
-                        alt={`${member.name}, ${member.role} en ANANTUM Clinics Alicante`}
+                        alt={`${member.name}, ${member.role} en ANANTUM Alicante`}
                         className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
                       />
                     )}
@@ -938,7 +938,7 @@ export default function App() {
                 <div className="rounded-2xl overflow-hidden shadow-md bg-[#F7F0EB]">
                   <SafeImage
                     src={ANANTUM_IMAGES.therapyNad}
-                    alt="Sala de tratamientos de ANANTUM Clinics en Playa de San Juan, Alicante"
+                    alt="Sala de tratamientos de ANANTUM en Playa de San Juan, Alicante"
                     className="w-full aspect-[4/3.4] object-cover object-center"
                   />
                 </div>
@@ -1071,7 +1071,7 @@ export default function App() {
                 <div className="mt-8">
                   <div className="rounded-2xl overflow-hidden border border-[#EEE5D7] shadow-sm bg-[#F7F0EB]">
                     <iframe
-                      title="Mapa de ANANTUM Clinics en Playa de San Juan, Alicante"
+                      title="Mapa de ANANTUM en Playa de San Juan, Alicante"
                       src="https://www.google.com/maps?q=ANANTUM+Clinics,+Calle+Maestro+Jos%C3%A9+Garber%C3%AD+Serrano+15,+03540+Alicante&hl=es&z=16&output=embed"
                       className="w-full h-[260px] block border-0"
                       loading="lazy"
@@ -1147,7 +1147,7 @@ export default function App() {
       <footer className="bg-[#2D2D2D] text-[#D4C4B0] pt-16 pb-8">
         <div className="max-w-6xl mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-            {/* Column 1: ANANTUM Clinics Contact */}
+            {/* Column 1: ANANTUM Contact */}
             <div className="md:col-span-5">
               <a
                 href="#inicio"
@@ -1163,7 +1163,7 @@ export default function App() {
                 />
                 <img
                   src={`${import.meta.env.BASE_URL}brand/logotipo-blanco.png`}
-                  alt="ANANTUM Clinics"
+                  alt="ANANTUM"
                   width={160}
                   height={16}
                   className="h-4 w-auto"
@@ -1218,7 +1218,7 @@ export default function App() {
 
           {/* Bottom Legal Row */}
           <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8D8D8D]">
-            <p>© 2026 ANANTUM Clinics</p>
+            <p>© 2026 ANANTUM</p>
             <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
               <span className="text-[#D4C4B0]">Información legal:</span>
               <button

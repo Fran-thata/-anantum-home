@@ -316,7 +316,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     image:
       'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796122834/Friendly_Medical_Professional_Portrait_y7ipkk.png',
     initials: 'EB',
-    bio: 'Directora del abordaje familiar de ANANTUM Clinics. Integra medicina familiar, microbiota, inmunología, medicina ambiental y prevención sistémica para acompañar la salud de cada paciente y de su familia en todas las etapas de la vida.',
+    bio: 'Directora del abordaje familiar de ANANTUM. Integra medicina familiar, microbiota, inmunología, medicina ambiental y prevención sistémica para acompañar la salud de cada paciente y de su familia en todas las etapas de la vida.',
     specialties: [
       'Medicina integrativa familiar',
       'Microbiota e inmunología',
@@ -332,7 +332,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     image:
       'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796122767/Professional_Portrait_in_Navy_Suit_tvfvfx.png',
     initials: 'VS',
-    bio: 'Director médico de ANANTUM Clinics. Lidera la estrategia clínica de la clínica: prevención, longevidad, optimización de biomarcadores y diseño de planes longitudinales para cada paciente.',
+    bio: 'Director médico de ANANTUM. Lidera la estrategia clínica: prevención, longevidad, optimización de biomarcadores y diseño de planes longitudinales para cada paciente.',
     specialties: [
       'Medicina integrativa y longevidad',
       'Optimización de biomarcadores',
@@ -348,7 +348,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     image:
       'https://res.cloudinary.com/ddpujsrsg/image/upload/v1796122863/Warm_Professional_Curly-Haired_Headshot_vyaqnm.png',
     initials: 'EG',
-    bio: 'Directora de nutrición de ANANTUM Clinics. Especializada en nutrición de precisión, microbiota intestinal y psiconeuroinmunología digestiva, diseña pautas nutricionales basadas en tus analíticas y objetivos.',
+    bio: 'Directora de nutrición de ANANTUM. Especializada en nutrición de precisión, microbiota intestinal y psiconeuroinmunología digestiva, diseña pautas nutricionales basadas en tus analíticas y objetivos.',
     specialties: [
       'Nutrición de precisión',
       'Microbiota intestinal',

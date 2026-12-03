@@ -109,7 +109,7 @@ export function BookingModal({
       <div className="relative w-full max-w-lg rounded-2xl bg-[#FAFAF8] border border-[#EEE5D7] shadow-2xl overflow-hidden">
         <div className="flex items-center justify-between px-6 py-5 bg-[#2D2D2D] text-white">
           <div>
-            <p className="text-xs font-medium text-[#E8D4A8]">ANANTUM Clinics</p>
+            <p className="text-xs font-medium text-[#E8D4A8]">ANANTUM</p>
             <h3 id="booking-modal-title" className="text-xl font-semibold tracking-tight mt-0.5">
               Reservar valoración inicial
             </h3>
@@ -141,7 +141,7 @@ export function BookingModal({
                 onClick={resetAndClose}
                 className="mt-6 px-6 py-2.5 rounded-md bg-[#C9AB72] hover:bg-[#8C7444] text-white text-sm font-medium transition-colors cursor-pointer"
               >
-                Volver a ANANTUM Clinics
+                Volver a ANANTUM
               </button>
             </div>
           ) : (
@@ -666,7 +666,7 @@ export function DoctorModal({
           <>
             <p className="text-xs font-medium text-[#8C7444]">Equipo multidisciplinar</p>
             <h3 className="font-display text-2xl font-semibold text-[#2D2D2D] mt-1 tracking-tight">
-              Todo el equipo de ANANTUM Clinics
+              Todo el equipo de ANANTUM
             </h3>
             <p className="text-sm text-[#6B5C4E] leading-relaxed mt-2">
               Dirección médica coordinada junto a especialistas en nutrición, psicología, preparación
@@ -885,7 +885,7 @@ export function LegalModal({ docType, onClose }: LegalModalProps) {
           {docType === 'legal' && (
             <>
               <p>
-                ANANTUM Clinics — C/ Maestro José Garberí Serrano, 15, B, 03540 Alicante (Playa de
+                ANANTUM — C/ Maestro José Garberí Serrano, 15, B, 03540 Alicante (Playa de
                 San Juan). Teléfono: +34 613 80 79 63.
               </p>
               <p>
